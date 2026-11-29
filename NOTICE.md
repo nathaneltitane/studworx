@@ -4,6 +4,7 @@
   <summary>2026-11-29</summary>
 
   - Tools: Move, Rotate, Pan and every other tool act only while the mouse button is held and once the mouse moves, so a click never shifts selected parts
+  - Submodels: deleting a part inside an opened submodel no longer closes StudWorx
 
   </details>
 

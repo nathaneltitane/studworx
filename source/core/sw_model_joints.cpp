@@ -393,7 +393,12 @@ void swModel::AddHoverOutline(swScene* Scene, const swMatrix44& Transform, std::
 
 	const auto IsPart = [&](const std::unique_ptr<swPart>& Part) { return !Chain.empty() && Part.get() == Chain[0]; };
 
-	if (Chain.empty() || !Chain.back()->mPartData->IsModel() || std::none_of(mParts.begin(), mParts.end(), IsPart) || !swIsChainLinked(Chain))
+	// check live parts before reading them
+
+	if (Chain.empty() || std::none_of(mParts.begin(), mParts.end(), IsPart) || !swIsChainLinked(Chain))
+		return;
+
+	if (!Chain.back()->mPartData->IsModel())
 		return;
 
 	Scene->SetAddHover(true);
