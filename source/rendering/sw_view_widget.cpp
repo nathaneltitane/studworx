@@ -572,6 +572,7 @@ void swViewWidget::mousePressEvent(QMouseEvent* MouseEvent)
 
 	mView->SetMousePosition(MouseEvent->x() * DeviceScale, mView->GetHeight() - MouseEvent->y() * DeviceScale - 1);
 	mView->SetMouseModifiers(MouseEvent->modifiers());
+	mView->SetMouseButtons(MouseEvent->buttons());
 
 	switch (MouseEvent->button())
 	{
@@ -606,6 +607,7 @@ void swViewWidget::mouseReleaseEvent(QMouseEvent* MouseEvent)
 
 	mView->SetMousePosition(MouseEvent->x() * DeviceScale, mView->GetHeight() - MouseEvent->y() * DeviceScale - 1);
 	mView->SetMouseModifiers(MouseEvent->modifiers());
+	mView->SetMouseButtons(MouseEvent->buttons());
 
 	switch (MouseEvent->button())
 	{
@@ -640,6 +642,7 @@ void swViewWidget::mouseDoubleClickEvent(QMouseEvent* MouseEvent)
 
 	mView->SetMousePosition(MouseEvent->x() * DeviceScale, mView->GetHeight() - MouseEvent->y() * DeviceScale - 1);
 	mView->SetMouseModifiers(MouseEvent->modifiers());
+	mView->SetMouseButtons(MouseEvent->buttons());
 
 	switch (MouseEvent->button())
 	{
@@ -664,6 +667,7 @@ void swViewWidget::mouseMoveEvent(QMouseEvent* MouseEvent)
 
 	mView->SetMousePosition(MouseEvent->x() * DeviceScale, mView->GetHeight() - MouseEvent->y() * DeviceScale - 1);
 	mView->SetMouseModifiers(MouseEvent->modifiers());
+	mView->SetMouseButtons(MouseEvent->buttons());
 
 	mView->OnMouseMove();
 }
@@ -767,6 +771,7 @@ void swViewWidget::dragMoveEvent(QDragMoveEvent* DragMoveEvent)
 
 		mView->SetMousePosition(DragMoveEvent->pos().x() * DeviceScale, mView->GetHeight() - DragMoveEvent->pos().y() * DeviceScale - 1);
 		mView->SetMouseModifiers(DragMoveEvent->keyboardModifiers());
+		mView->SetMouseButtons(DragMoveEvent->mouseButtons());
 
 		mView->OnMouseMove();
 

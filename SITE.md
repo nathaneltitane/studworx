@@ -259,7 +259,7 @@ Pick a part in the Parts panel, drop it in the model view, then move, rotate, pa
 
 [//]: # (tools | TOOLS // MOUSE, LIGHTS AND CAMERAS)
 
-The Tools toolbar sets what the mouse does in the model view. Every tool has a keyboard shortcut, and mouse buttons with modifier keys can start any tool for one drag. The right button orbits only once the mouse moves, so a plain right click opens the right-click menu.
+The Tools toolbar sets what the mouse does in the model view. Every tool has a keyboard shortcut, and mouse buttons with modifier keys can start any tool for one drag. A tool acts only while its mouse button is held and once the mouse moves, so a click never shifts the selection, and a plain right click opens the right-click menu.
 
 [//]: # (gallery two)
 

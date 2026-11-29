@@ -1,6 +1,13 @@
 ### NOTICE
 
   <details open>
+  <summary>2026-11-29</summary>
+
+  - Tools: Move, Rotate, Pan and every other tool act only while the mouse button is held and once the mouse moves, so a click never shifts selected parts
+
+  </details>
+
+  <details>
   <summary>2026-11-27</summary>
 
   - File managers: model previews in Dolphin stay sharp at large icon sizes

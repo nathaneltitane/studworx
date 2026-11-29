@@ -414,6 +414,11 @@ bool swViewCube::OnMouseMove()
 	if (!mSize || !mEnabled)
 		return false;
 
+	// a released button ends the press
+
+	if (!(mView->GetMouseButtons() & Qt::LeftButton))
+		mMouseDown = false;
+
 	if (IsDragging())
 	{
 		mIntersectionFlags.reset();

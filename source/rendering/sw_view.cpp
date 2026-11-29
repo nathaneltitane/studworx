@@ -203,6 +203,11 @@ void swView::SetMouseModifiers(Qt::KeyboardModifiers MouseModifiers)
 	mMouseModifiers = MouseModifiers;
 }
 
+void swView::SetMouseButtons(Qt::MouseButtons MouseButtons)
+{
+	mMouseButtons = MouseButtons;
+}
+
 swModel* swView::GetActiveModel() const
 {
 	return !mActiveSubmodelInstance ? mModel : mActiveSubmodelInstance->mPartData->GetModel();

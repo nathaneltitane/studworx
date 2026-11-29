@@ -765,7 +765,7 @@
 				<h2>TOOLS // MOUSE, LIGHTS AND CAMERAS</h2>
 			</header>
 
-			<p class="lead">The Tools toolbar sets what the mouse does in the model view. Every tool has a keyboard shortcut, and mouse buttons with modifier keys can start any tool for one drag. The right button orbits only once the mouse moves, so a plain right click opens the right-click menu.</p>
+			<p class="lead">The Tools toolbar sets what the mouse does in the model view. Every tool has a keyboard shortcut, and mouse buttons with modifier keys can start any tool for one drag. A tool acts only while its mouse button is held and once the mouse moves, so a click never shifts the selection, and a plain right click opens the right-click menu.</p>
 
 			<div class="gallery two">
 				<figure style="--width-image: 1640; --height-image: 1640">
@@ -2381,6 +2381,14 @@ studworx/tools/studworx-install [prefix] [build directory]</code></pre>
 			<p class="lead">The latest release notices from the StudWorx repository.</p>
 
 			<details open>
+				<summary>2026-11-29</summary>
+
+				<ul>
+					<li><a href="#tools">Tools</a>: Move, Rotate, Pan and every other tool act only while the mouse button is held and once the mouse moves, so a click never shifts selected parts</li>
+				</ul>
+			</details>
+
+			<details>
 				<summary>2026-11-27</summary>
 
 				<ul>
@@ -2499,18 +2507,6 @@ studworx/tools/studworx-install [prefix] [build directory]</code></pre>
 					<li>Instructions: Show Boundaries in the gear menu outlines the outer edge, margin and padding, or every edge of each element in thin red lines, and Layout Areas outlines the content and step areas, parts strips and dividers in blue, the edge, border and layout colors follow the axis colors and change in Preferences, on both pages of a spread, on screen only</li>
 					<li>Window titles: a space before the unsaved changes asterisk, like KDE apps</li>
 					<li>Command line: --resave &lt;outfile.ldr&gt; loads the instruction settings and saves the model, to check how older files load</li>
-				</ul>
-			</details>
-
-			<details>
-				<summary>2026-11-22</summary>
-
-				<ul>
-					<li>Instructions: header, footer, left and right bands repeat their text and images on every step page, and %page and %title fill in the page number and the model title</li>
-					<li>Instructions: the Bands properties set each band&#x27;s size and color, and Reserve Space keeps the page content clear of a band</li>
-					<li>Instructions: right click the page to add watermark text or a watermark image behind the page content, with its own opacity</li>
-					<li>Instructions: Show On in a notice&#x27;s right click menu moves it between its page, a band and the watermark</li>
-					<li>Instructions: a page can have its own bands or hide the watermark, and Apply to All Pages copies its bands to every page</li>
 				</ul>
 			</details>
 

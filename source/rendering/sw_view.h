@@ -211,6 +211,11 @@ public:
 		return mMouseY;
 	}
 
+	Qt::MouseButtons GetMouseButtons() const
+	{
+		return mMouseButtons;
+	}
+
 	int GetMouseDownX() const
 	{
 		return mMouseDownX;
@@ -288,6 +293,7 @@ public:
 	void SetFocus(bool Focus);
 	void SetMousePosition(int MouseX, int MouseY);
 	void SetMouseModifiers(Qt::KeyboardModifiers MouseModifiers);
+	void SetMouseButtons(Qt::MouseButtons MouseButtons);
 
 	swModel* GetActiveModel() const;
 	std::vector<swModel*> GetModelEditingPath() const;
@@ -469,6 +475,7 @@ protected:
 	bool mTrackballSnapping = false;
 	bool mTrackballHasPendingRotation = false;
 	Qt::KeyboardModifiers mMouseModifiers = Qt::NoModifier;
+	Qt::MouseButtons mMouseButtons = Qt::NoButton;
 
 	bool mTrackUpdated = false;
 	bool mToolClicked = false;

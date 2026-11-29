@@ -2093,6 +2093,22 @@ void swView::OnMouseMove()
 	if (!ActiveModel)
 		return;
 
+	// a released button ends its drag
+
+	if (!(mMouseButtons & Qt::RightButton))
+		mRightButtonPending = false;
+
+	if (mCutawayDragHandle != -1 && !(mMouseButtons & Qt::LeftButton))
+	{
+		mCutawayDragHandle = -1;
+		UpdateCursor();
+	}
+
+	if ((mTrackButton == swTrackButton::Left && !(mMouseButtons & Qt::LeftButton)) ||
+	    (mTrackButton == swTrackButton::Middle && !(mMouseButtons & Qt::MiddleButton)) ||
+	    (mTrackButton == swTrackButton::Right && !(mMouseButtons & Qt::RightButton)))
+		StopTracking(true);
+
 	// right drag starts the bound tool
 
 	if (mRightButtonPending && (mMouseX != mMouseDownX || mMouseY != mMouseDownY))
@@ -2160,6 +2176,11 @@ void swView::OnMouseMove()
 
 		return;
 	}
+
+	// tools wait for the pointer to move
+
+	if (!mTrackUpdated && mMouseX == mMouseDownX && mMouseY == mMouseDownY)
+		return;
 
 	mTrackUpdated = true;
 	const float MouseSensitivity = 0.5f / (21.0f - swGetPreferences().mMouseSensitivity);
