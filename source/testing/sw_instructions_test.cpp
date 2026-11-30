@@ -242,9 +242,9 @@ void swTests::InstructionsLayoutIsAlwaysWritten()
 
 	// header and file block layout
 
-	const QByteArray Layout = SaveText("layout", "0 FILE main.ldr\n0 Main\n0 Name: main.ldr\n0 Author: A\n0 !LICENSE L\n0 !SW PROPERTY INSTRUCTION COVER SHOW_BACK TRUE\n1 16 0 0 0 1 0 0 0 1 0 0 0 1 sub.ldr\n0 FILE sub.ldr\n0\n0 Name: sub.ldr\n1 16 0 0 0 1 0 0 0 1 0 0 0 1 3001.dat\n");
+	const QByteArray Layout = SaveText("layout", "0 FILE main.ldr\n0 Main\n0 Name: main.ldr\n0 Author: A\n0 !LICENSE L\n0 !SW URL MODEL U\n0 !SW PROPERTY INSTRUCTION COVER SHOW_BACK TRUE\n1 16 0 0 0 1 0 0 0 1 0 0 0 1 sub.ldr\n0 FILE sub.ldr\n0\n0 Name: sub.ldr\n1 16 0 0 0 1 0 0 0 1 0 0 0 1 3001.dat\n");
 
-	QVERIFY(Layout.startsWith("0 FILE main.ldr\n0 Main\n0\n0 Name: main.ldr\n0 Author: A\n0\n0 !LICENSE L\n0\n0 !SW "));
+	QVERIFY(Layout.startsWith("0 FILE main.ldr\n0 Main\n0\n0 Name: main.ldr\n0 Author: A\n0\n0 !LICENSE L\n0\n0 !SW URL MODEL U\n0\n0 !SW "));
 	QVERIFY(Layout.contains("sub.ldr\n0 NOFILE\n\n0 FILE sub.ldr\n"));
 	QVERIFY(Layout.endsWith("3001.dat\n0 NOFILE\n"));
 	QCOMPARE(SaveText("layouttwice", Layout), Layout);
@@ -437,11 +437,17 @@ void swTests::ModelPublicationRoundTrip()
 
 	const QStringList SavedLines = QString::fromUtf8(Saved.readAll()).split("\r\n");
 
-	for (const QString& Line : Lines)
-		QVERIFY2(SavedLines.count(Line) == 1, qPrintable(Line + "\nsaved:\n" + SavedLines.join("\n")));
+	// separators repeat, the rest is saved once
 
-	// the lone 0 sits right after the header
-	QCOMPARE(SavedLines.indexOf(QStringLiteral("0")), SavedLines.indexOf(Lines.first()) + 1);
+	for (const QString& Line : Lines)
+		if (Line != QStringLiteral("0"))
+			QVERIFY2(SavedLines.count(Line) == 1, qPrintable(Line + "\nsaved:\n" + SavedLines.join("\n")));
+
+	// the lone 0 sits right after the license
+	QCOMPARE(SavedLines.value(SavedLines.indexOf(Lines.first()) + 1), QStringLiteral("0"));
+
+	// and another one ends the publication
+	QCOMPARE(SavedLines.value(SavedLines.indexOf(Lines.last()) + 1), QStringLiteral("0"));
 }
 
 // Applies a template with a front cover, a back cover and a footer notice and two cover text drags, set as the default template, to a fresh model with the StudWorx binary. All must come back as saved lines, a drag saved from another model must fit this one, and the covers must draw the notices. Save Template maps cover page notices to these lines in sw_instructions_file.cpp, the dialog is not reachable here.

@@ -78,16 +78,27 @@ void swModelProperties::SaveLDraw(QTextStream& Stream) const
 	if (!mCopyright.isEmpty())
 		Stream << QLatin1String("0 !LICENSE ") << mCopyright << LineEnding << QLatin1String("0") << LineEnding;
 
+	bool Publication = false;
+
 	for (const auto& Text : gModelTexts)
 		if (!(this->*Text.Member).isEmpty())
+		{
 			Stream << QLatin1String("0 !SW ") << Text.Name << QLatin1String(" MODEL ") << this->*Text.Member << LineEnding;
+			Publication = true;
+		}
 
 	if (!mComments.isEmpty())
 	{
 		const QStringList Comments = mComments.split('\n');
 		for (const QString& Comment : Comments)
 			Stream << QLatin1String("0 !SW COMMENT MODEL ") << Comment << LineEnding;
+		Publication = true;
 	}
+
+	// separator ends the publication
+
+	if (Publication)
+		Stream << QLatin1String("0") << LineEnding;
 
 //	swVector3 mAmbientColor;
 }
@@ -526,6 +537,7 @@ void swModel::LoadLDraw(QIODevice& Device, Project* Project)
 	bool ReadingHeader = true;
 	bool FirstLine = true;
 	bool AfterInstructions = false;
+	bool AfterPublication = false;
 
 	while (!Device.atEnd())
 	{
@@ -541,6 +553,11 @@ void swModel::LoadLDraw(QIODevice& Device, Project* Project)
 
 		const bool InstructionsSeparator = AfterInstructions && Line.trimmed() == QLatin1String("0");
 		AfterInstructions = false;
+
+		// only right after the publication
+
+		const bool PublicationSeparator = AfterPublication && Line.trimmed() == QLatin1String("0");
+		AfterPublication = false;
 
 		if (Token == QLatin1String("0"))
 		{
@@ -571,6 +588,11 @@ void swModel::LoadLDraw(QIODevice& Device, Project* Project)
 			// instructions separator too
 
 			if (InstructionsSeparator)
+				continue;
+
+			// publication separator too
+
+			if (PublicationSeparator)
 				continue;
 
 			if (ReadingHeader)
@@ -682,6 +704,7 @@ void swModel::LoadLDraw(QIODevice& Device, Project* Project)
 					QString PropertiesLine = Token + LineStream.readAll();
 					QTextStream PropertiesStream(&PropertiesLine, QIODevice::ReadOnly);
 					mProperties.ParseLDrawLine(PropertiesStream);
+					AfterPublication = true;
 				}
 			}
 			else if (Token == QLatin1String("PART"))

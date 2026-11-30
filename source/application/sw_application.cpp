@@ -526,7 +526,9 @@ swStartupMode swApplication::Initialize(const QList<QPair<QString, bool>>& Libra
 		{
 			mProject->GetMainModel()->FlattenModel();
 
-			const swResult<void> FlattenResult = mProject->SaveCopy(Options.SaveFlattenName);
+			// rewritten even with nothing to flatten
+
+			const swResult<void> FlattenResult = mProject->SaveCopy(Options.SaveFlattenName, true);
 
 			if (FlattenResult)
 				StdOut << tr("Saved '%1'.\n").arg(Options.SaveFlattenName);

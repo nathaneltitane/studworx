@@ -2386,6 +2386,8 @@ studworx/tools/studworx-install [prefix] [build directory]</code></pre>
 				<ul>
 					<li><a href="#tools">Tools</a>: Move, Rotate, Pan and every other tool act only while the mouse button is held and once the mouse moves, so a click never shifts selected parts</li>
 					<li>Submodels: deleting a part inside an opened submodel no longer closes StudWorx</li>
+					<li>Model <a href="#files">files</a>: a lone 0 line follows the publication details, so they stand apart from the rest of the header</li>
+					<li>Command line: --flatten writes the whole model again, also when it has no submodels to flatten</li>
 				</ul>
 			</details>
 
@@ -2403,7 +2405,7 @@ studworx/tools/studworx-install [prefix] [build directory]</code></pre>
 				<ul>
 					<li><a href="#instructions">Instructions</a>: images linked with ./ are found next to the model file, or from the folder StudWorx was started in</li>
 					<li>Properties: a Case row on the Summary tab turns every publication field UPPERCASE, lowercase, Sentence case or Title Case</li>
-					<li>File managers: hovering a model in Dolphin spins it around in 5 degree <a href="#steps">steps</a>, sharp even at the largest icon size, and the Information panel shows its title, author and how many parts, steps and <a href="#models">models</a> it has; <a href="#preferences">Preferences</a> &gt; <a href="#files">Files</a> &gt; File Manager Previews keeps it still instead</li>
+					<li>File managers: hovering a model in Dolphin spins it around in 5 degree <a href="#steps">steps</a>, sharp even at the largest icon size, and the Information panel shows its title, author and how many parts, steps and <a href="#models">models</a> it has; <a href="#preferences">Preferences</a> &gt; Files &gt; File Manager Previews keeps it still instead</li>
 					<li>Command line: <code>--camera-orbit</code> sets the camera angles around the model center at one distance, so pictures at every angle keep the same center and size</li>
 					<li>Animated GIF: turntables always circle the center at one distance, also with Current View and Next Step, so the model never drifts or zooms</li>
 				</ul>

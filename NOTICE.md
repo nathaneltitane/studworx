@@ -5,6 +5,8 @@
 
   - Tools: Move, Rotate, Pan and every other tool act only while the mouse button is held and once the mouse moves, so a click never shifts selected parts
   - Submodels: deleting a part inside an opened submodel no longer closes StudWorx
+  - Model files: a lone 0 line follows the publication details, so they stand apart from the rest of the header
+  - Command line: --flatten writes the whole model again, also when it has no submodels to flatten
 
   </details>
 

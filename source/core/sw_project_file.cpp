@@ -222,10 +222,13 @@ static void swAppendDocumentBlock(QByteArray& Output, const QByteArray& Bytes, b
 	OpenModel = Model;
 }
 
-QByteArray Project::SerializeStoredModel(const swModel* Model, const QString& Name, const DocumentBlock* Original, bool NeedsHeader, bool SelectedOnly, swStep LastStep)
+QByteArray Project::SerializeStoredModel(const swModel* Model, const QString& Name, const DocumentBlock* Original, bool NeedsHeader, bool SelectedOnly, swStep LastStep, bool RewriteModels)
 {
 	const QByteArray Current = SerializeModelText(Model, SelectedOnly, LastStep);
-	const bool Preserve = Original && !SelectedOnly && !LastStep && Current == Original->Baseline;
+
+	// unchanged models keep their bytes unless rewritten
+
+	const bool Preserve = Original && !RewriteModels && !SelectedOnly && !LastStep && Current == Original->Baseline;
 	QByteArray LineEnding("\n");
 
 	// keep the dos line endings of a model loaded with them
@@ -679,7 +682,7 @@ swResult<void> Project::Save(const QString& FileName)
 
 // use to write the project to another file without taking that file over
 // shortcut: relative asset paths stay as they are, rebase them like Save if copies go to other folders
-swResult<void> Project::SaveCopy(const QString& FileName) const
+swResult<void> Project::SaveCopy(const QString& FileName, bool RewriteModels) const
 {
 	QSaveFile File(FileName);
 
@@ -688,7 +691,7 @@ swResult<void> Project::SaveCopy(const QString& FileName) const
 
 	QByteArray Bytes;
 	QTextStream Stream(&Bytes, QIODevice::WriteOnly);
-	const bool Serialized = Save(Stream);
+	const bool Serialized = Save(Stream, RewriteModels);
 	Stream.flush();
 
 	if (Serialized && Stream.status() == QTextStream::Ok)
@@ -706,7 +709,7 @@ swResult<void> Project::SaveCopy(const QString& FileName) const
 	return swResult<void>();
 }
 
-bool Project::Save(QTextStream& Stream) const
+bool Project::Save(QTextStream& Stream, bool RewriteModels) const
 {
 	swView::StoreCutaways();
 
@@ -763,7 +766,7 @@ bool Project::Save(QTextStream& Stream) const
 			}
 
 			const swModel* Model = Reordered ? mModels[NextModel++].get() : Block.Model;
-			Append(SerializeStoredModel(Model, Model->GetFileName(), OriginalFor(Model), mModels.size() > 1, false, 0));
+			Append(SerializeStoredModel(Model, Model->GetFileName(), OriginalFor(Model), mModels.size() > 1, false, 0, RewriteModels));
 			WrittenModels.insert(Model);
 		}
 		else if (Block.Data)
@@ -780,7 +783,7 @@ bool Project::Save(QTextStream& Stream) const
 		if (WrittenModels.find(Model.get()) != WrittenModels.end())
 			continue;
 
-		Append(SerializeStoredModel(Model.get(), Model->GetFileName(), OriginalFor(Model.get()), MPD || !mDocumentBlocks.empty(), false, 0));
+		Append(SerializeStoredModel(Model.get(), Model->GetFileName(), OriginalFor(Model.get()), MPD || !mDocumentBlocks.empty(), false, 0, RewriteModels));
 	}
 
 	for (const std::shared_ptr<const swEmbeddedData>& Data : mEmbeddedData)

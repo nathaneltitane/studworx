@@ -276,8 +276,8 @@ public:
 	void AddLoadWarning(const QString& Warning);
 	std::vector<QString> GetLoadWarningDetails() const;
 	swResult<void> Save(const QString& FileName);
-	bool Save(QTextStream& Stream) const;
-	swResult<void> SaveCopy(const QString& FileName) const;
+	bool Save(QTextStream& Stream, bool RewriteModels = false) const;
+	swResult<void> SaveCopy(const QString& FileName, bool RewriteModels = false) const;
 	swResult<void> Merge(const std::vector<Project*>& Sources);
 	bool ImportLDD(const QString& FileName);
 	bool ImportInventory(const std::vector<swSetInventoryItem>& SetInventory, const QString& Name, const QString& Description);
@@ -328,7 +328,7 @@ private:
 		bool DuplicateModel = false;
 	};
 	static QByteArray SerializeModelText(const swModel* Model, bool SelectedOnly, swStep LastStep);
-	static QByteArray SerializeStoredModel(const swModel* Model, const QString& Name, const DocumentBlock* Original, bool NeedsHeader, bool SelectedOnly, swStep LastStep);
+	static QByteArray SerializeStoredModel(const swModel* Model, const QString& Name, const DocumentBlock* Original, bool NeedsHeader, bool SelectedOnly, swStep LastStep, bool RewriteModels = false);
 	static bool WriteRaw(QTextStream& Stream, const QByteArray& Bytes);
 	static bool SameEmbeddedData(const swEmbeddedData& First, const swEmbeddedData& Second);
 	static QString NormalizeEmbeddedDataName(const QString& FileName);
