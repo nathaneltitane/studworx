@@ -8,15 +8,17 @@
 
 /* table */
 
-table {
+.table-grid {
 	border-collapse: collapse;
 	min-width: 100%;
 }
 
 /* table cells */
 
-th,
-td {
+:where(
+	.table-heading,
+	.table-cell
+) {
 	text-align: left;
 	vertical-align: top;
 	padding: 10px 15px 10px 15px;
@@ -26,14 +28,16 @@ td {
 
 /* table header */
 
-th {
+:where(
+	.table-heading
+) {
 	color: #222222;
 	background: #eeeeee;
 }
 
 /* wrapping table cells */
 
-.table.wrap td {
+.table.wrap .table-cell {
 	white-space: normal;
 	min-width: 160px;
 }
@@ -53,7 +57,12 @@ th {
 
 /* code block */
 
-pre {
+:where(
+	.code-block,
+	.terminal,
+	.diagram,
+	.command-example
+) {
 	background: #eeeeee;
 	color: #222222;
 	border-radius: 20px 20px 20px 20px;
@@ -63,7 +72,7 @@ pre {
 
 /* text diagram */
 
-pre.diagram {
+.diagram {
 	font-size: 10px;
 	line-height: 1.25;
 }
