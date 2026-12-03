@@ -42,11 +42,3 @@ uic_wrapper.bat
 appdir
 studworx-windows*.exe
 *.snap
-/tools/studworx-bricklink
-/tools/studworx-capture
-/tools/studworx-update
-/tools/studworx-site
-/tools/studworx-social
-/resources/site/
-/index-social.html
-AGENTS.md
