@@ -314,7 +314,7 @@ A texture is ready only when `IsReady()` reports `Loaded` with a nonzero GL
 texture. CPU pixels, `HasImageData()`, and `!NeedsUpload()` do not establish
 readiness. The completion pump uploads through the global shared offscreen
 context without requiring the part to be drawn. Upload failures retry at most
-three times, with 50 ms and 200 ms delays; decoding failures settle immediately.
+three times, with delays of 50 and 200 milliseconds; decoding failures settle immediately.
 Loader-decoded textures receive `SW_TEXTURE_MIPMAPS`.
 
 Textures use the same `Unloaded`, `Loading`, `Loaded`, and `Failed` readiness states
@@ -705,10 +705,10 @@ requiring successful upload or delivering public settlement signals.
 
 The shared-buffer decision has measured support, not just architectural
 preference. September 2026 macOS Debug measurements found a first cold cube
-frame at 219 ms and a first real-mesh frame at 846 ms for a 1,689-reference
-fighter model; its cold repacks took 6–7 ms. On an Apple M4 renderer, a larger
-6,696-instance scene at 1280×720 had synchronized median draw times of 75.59 ms
-uncached versus 35.55 ms with shared buffers, with a 4.43 ms repack.
+frame at 219 milliseconds and a first real-mesh frame at 846 milliseconds for a 1,689-reference
+fighter model; its cold repacks took 6–7 milliseconds. On an Apple M4 renderer, a larger
+6,696-instance scene at 1280×720 had synchronized median draw times of 75.59 milliseconds
+uncached versus 35.55 milliseconds with shared buffers, with a 4.43-millisecond repack.
 These are historical local measurements, not portable performance guarantees.
 GPU timer queries, logical GL texture storage, and process RSS do not establish
 exact physical driver allocation or residency.
