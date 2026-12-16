@@ -1224,6 +1224,12 @@ void swMainWindow::UpdateShadowLibraryAction()
 	mActions[SW_EDIT_SNAP_CONNECTION_JOINT_TOGGLE]->setChecked(Preferences.mConnectionSnapJoint);
 	mActions[SW_EDIT_SNAP_CONNECTION_JOINT_TOGGLE]->setEnabled(Connections && Preferences.mConnectionSnap);
 
+	// the side choice follows connection snapping
+	mActions[SW_EDIT_SNAP_CONNECTION_SIDE_GRAB_AND_POINTER + Preferences.mConnectionSide]->setChecked(true);
+
+	if (mConnectionSideMenu)
+		mConnectionSideMenu->setEnabled(Connections && Preferences.mConnectionSnap);
+
 	int Flags = 0;
 	std::vector<swObject*> Selection;
 	swObject* Focus = nullptr;

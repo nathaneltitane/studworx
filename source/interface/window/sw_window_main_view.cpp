@@ -531,9 +531,15 @@ void swMainWindow::ModelViewOptionsMenuAboutToShow()
 	Menu->addSeparator();
 
 	// editing, in preferences order
+	AddMenuCommand(Menu, tr("Insert First Part at Origin"), SW_PART_TOGGLE_FIRST_AT_ORIGIN, Preferences.mFirstPartAtOrigin);
 	AddMenuCommand(Menu, tr("Part Connections"), SW_EDIT_TOGGLE_SHADOW_LIBRARY, Preferences.mShadowLibraryEnabled)->setEnabled(swShadowLibrary::IsLoaded());
 	AddMenuCommand(Menu, tr("Connection Points"), SW_VIEW_TOGGLE_CONNECTION_POINTS, Preferences.mConnectionPoints)->setEnabled(Preferences.mShadowLibraryEnabled);
-	AddMenuCommand(Menu, tr("Insert First Part at Origin"), SW_PART_TOGGLE_FIRST_AT_ORIGIN, Preferences.mFirstPartAtOrigin);
+
+	QMenu* ConnectionSideMenu = Menu->addMenu(tr("Connection Side"));
+	ConnectionSideMenu->setEnabled(Preferences.mShadowLibraryEnabled && Preferences.mConnectionSnap);
+
+	for (int CommandIndex = SW_EDIT_SNAP_CONNECTION_SIDE_GRAB_AND_POINTER; CommandIndex <= SW_EDIT_SNAP_CONNECTION_SIDE_FRONT_ONLY; CommandIndex++)
+		AddMenuCommand(ConnectionSideMenu, qApp->translate("Menu", gCommands[CommandIndex].MenuName), static_cast<swCommandId>(CommandIndex), Preferences.mConnectionSide == CommandIndex - SW_EDIT_SNAP_CONNECTION_SIDE_GRAB_AND_POINTER);
 
 	Menu->addSeparator();
 

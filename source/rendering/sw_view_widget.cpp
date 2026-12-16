@@ -506,6 +506,18 @@ void swViewWidget::paintGL()
 
 bool swViewWidget::event(QEvent* Event)
 {
+	// keys for the vector connection picks come before the shortcuts
+	if (Event->type() == QEvent::ShortcutOverride)
+	{
+		QKeyEvent* KeyEvent = static_cast<QKeyEvent*>(Event);
+
+		if ((KeyEvent->modifiers() & ~Qt::KeypadModifier) == Qt::NoModifier && mView->HandleVectorConnectionKey(KeyEvent->key(), true))
+		{
+			Event->accept();
+			return true;
+		}
+	}
+
 	if (Event->type() == QEvent::NativeGesture)
 	{
 		QNativeGestureEvent* GestureEvent = static_cast<QNativeGestureEvent*>(Event);
@@ -546,6 +558,9 @@ void swViewWidget::focusOutEvent(QFocusEvent* FocusEvent)
 
 void swViewWidget::keyPressEvent(QKeyEvent* KeyEvent)
 {
+	if ((KeyEvent->modifiers() & ~Qt::KeypadModifier) == Qt::NoModifier && mView->HandleVectorConnectionKey(KeyEvent->key(), false))
+		return;
+
 	if (KeyEvent->key() == Qt::Key_Control || KeyEvent->key() == Qt::Key_Shift)
 	{
 		mView->SetMouseModifiers(KeyEvent->modifiers());

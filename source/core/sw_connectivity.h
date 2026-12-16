@@ -95,6 +95,18 @@ struct swConnectionCylinder
 // The shapes of each library part.
 typedef std::vector<std::pair<const std::vector<swConnectionCylinder>*, swMatrix44>> swConnectionShapes;
 
+// Which way a dragged part goes into a connection.
+enum class swConnectionSide
+{
+	// the grabbed end into the opening under the pointer
+	GrabAndPointer,
+	// whichever side needs the smaller turn
+	LeastTurn,
+	// always from the front of the target shape
+	FrontOnly,
+	Count
+};
+
 // A connection point shown on the hovered part.
 struct swConnectionMarker
 {
@@ -117,6 +129,17 @@ struct swConnectionMarker
 	}
 };
 
+// An opening picked for a vector connection.
+struct swConnectionEnd
+{
+	const swConnectionCylinder* Cylinder = nullptr;
+
+	// The transform of the shape list it came from.
+	swMatrix44 Transform;
+	bool AtStart = false;
+	swConnectionMarker Marker;
+};
+
 // A seat found for a moving part.
 struct swConnectionSnap
 {
@@ -136,7 +159,7 @@ class swConnectivity
 {
 public:
 	// The open ends within Range of Point, at most Count of each gender, nearest first.
-	static std::vector<swConnectionMarker> GetMarkers(const swConnectionShapes& Shapes, const swVector3& Point, float Range, size_t Count);
+	static std::vector<swConnectionMarker> GetMarkers(const swConnectionShapes& Shapes, const swVector3& Point, float Range, size_t Count, const std::function<bool(const swConnectionEnd&)>& Accept = nullptr);
 
 	static bool AreCompatible(const swConnectionCylinder& a, const swConnectionCylinder& b);
 
@@ -152,12 +175,23 @@ public:
 
 	// Seats a part shape on the target shape nearest Point, within Range, turned to fit in quarter turns.
 	static const swConnectionCylinder* FindGrabbed(const swConnectionShapes& Shapes, const swVector3& Grab);
-	static bool FindSnap(const swConnectionShapes& MovingShapes, const swMatrix44& MovingTransform, const swConnectionShapes& TargetShapes, const swVector3& Point, float Range, swConnectionSnap& Snap, const std::optional<swVector3>& Grab = std::nullopt);
+	static bool FindSnap(const swConnectionShapes& MovingShapes, const swMatrix44& MovingTransform, const swConnectionShapes& TargetShapes, const swVector3& Point, float Range, swConnectionSnap& Snap, const std::optional<swVector3>& Grab = std::nullopt, swConnectionSide Side = swConnectionSide::FrontOnly);
 
 	// The offsets where a male shape fits.
 	static std::vector<std::pair<float, float>> GetInsertRanges(const swConnectionCylinder& Male, const swConnectionCylinder& Female);
 
+	// The opening nearest Point within Range that Accept takes.
+	static bool FindEnd(const swConnectionShapes& Shapes, const swVector3& Point, float Range, swConnectionEnd& End, const std::function<bool(const swConnectionEnd&)>& Accept = nullptr);
+
+	// Seats the moving opening, part local, into the target opening, turned by quarter turns.
+	static bool SeatEnd(const swConnectionShapes& MovingShapes, const swMatrix44& MovingTransform, const swConnectionEnd& Moving, const swConnectionShapes& TargetShapes, const swConnectionEnd& Target, int QuarterTurns, swConnectionSnap& Snap);
+
+	// The same shape seen from its other end.
+	static swConnectionCylinder GetReversed(const swConnectionCylinder& Cylinder);
+	static swMatrix44 GetReversedFrame(const swConnectionCylinder& Cylinder, const swMatrix44& Frame);
+
 private:
+	static void SetHinge(const swConnectionShapes& MovingShapes, const swConnectionShapes& TargetShapes, swConnectionSnap& Snap);
 	static bool AreSectionsCompatible(const swConnectionSection& Male, const swConnectionSection& Female);
 	static bool FitsAt(const swConnectionCylinder& Male, const swConnectionCylinder& Female, float Offset);
 	static bool FindSeat(const std::vector<swConnectionCylinder>& Cylinders, const swMatrix44& Transform, const std::vector<swConnectionCylinder>& OtherCylinders, const swMatrix44& OtherTransform, swMatrix44* SeatFrame);

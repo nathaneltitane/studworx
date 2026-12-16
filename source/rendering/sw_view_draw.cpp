@@ -106,7 +106,7 @@ void swView::OnDraw()
 
 	mScene->SetDrawInterface(DrawInterface && !(DrawJoint && JointsModel->IsJointPick()));
 
-	bool DrawInsertPreview = DrawInterface && std::any_of(mViews.begin(), mViews.end(), [](swView* View){ return View->mTrackTool == swTrackTool::Insert; });
+	bool DrawInsertPreview = DrawInterface && std::any_of(mViews.begin(), mViews.end(), [](swView* View){ return View->mTrackTool == swTrackTool::Insert || View->mTrackTool == swTrackTool::VectorConnection; });
 	mScene->SetDrawInsertPreview(DrawInsertPreview);
 	
 	// step effects belong to the main view
@@ -125,6 +125,18 @@ void swView::OnDraw()
 
 	if (DrawInterface && mViewType == swViewType::View && JointsModel && Preferences.mHoverOutline && mTrackButton == swTrackButton::None)
 		JointsModel->AddHoverOutline(mScene.get(), JointsModel != mModel ? mActiveSubmodelTransform : swMatrix44Identity(), mHoverChain);
+
+	// the vector connection outlines the picked and hovered parts
+	if (DrawInterface && mViewType == swViewType::View && JointsModel && mTrackTool == swTrackTool::VectorConnection)
+	{
+		std::vector<const swPart*> Parts;
+
+		for (const std::optional<swVectorConnectionPick>* Pick : { &mVectorSource, &mVectorTarget, &mVectorHover })
+			if (*Pick)
+				Parts.push_back((*Pick)->Part);
+
+		JointsModel->AddPartsHoverOutline(mScene.get(), JointsModel != mModel ? mActiveSubmodelTransform : swMatrix44Identity(), Parts);
+	}
 
 	mScene->End();
 
@@ -244,6 +256,7 @@ void swView::OnDraw()
 	{
 		DrawExplodeLines();
 		DrawConnectionMarkers();
+		DrawVectorConnection();
 		DrawJointRings();
 	}
 
@@ -849,6 +862,113 @@ void swView::DrawExplodeLines() const
 }
 
 // use to show the joints to pick as rings
+// use to draw the vector connection picks and the line between them
+void swView::DrawVectorConnection() const
+{
+	if (mTrackTool != swTrackTool::VectorConnection || (!mVectorSource && !mVectorHover))
+		return;
+
+	const auto IsLive = [this](const std::optional<swVectorConnectionPick>& Pick) { return Pick && IsVectorConnectionPartLive(Pick->Part); };
+
+	if ((mVectorSource && !IsLive(mVectorSource)) || (mVectorTarget && !IsLive(mVectorTarget)) || (mVectorHover && !IsLive(mVectorHover)))
+		return;
+
+	const swPreferences& Preferences = swGetPreferences();
+	const swModel* ActiveModel = GetActiveModel();
+	const swMatrix44 ModelWorld = ActiveModel != mModel ? mActiveSubmodelTransform : swMatrix44Identity();
+	const swMatrix44 CameraWorld = swMatrix44AffineInverse(mCamera->mWorldView);
+	const swVector3 Right = swNormalize(swMultiply30(swVector3(1.0f, 0.0f, 0.0f), CameraWorld));
+	const swVector3 Up = swNormalize(swMultiply30(swVector3(0.0f, 1.0f, 0.0f), CameraWorld));
+	const swVector4 Color = swVector4FromColor(Preferences.mVectorConnectionColor);
+
+	// square size in pixels, guide length in LDraw units
+	const float SquarePixels = 5.0f * GetUIScale();
+	const float GuideLength = 40.0f;
+
+	const auto GetPosition = [&ModelWorld](const swVectorConnectionPick& Pick)
+	{
+		return swMultiply31(Pick.End.Marker.Position, swMultiply(Pick.Part->mModelWorld, ModelWorld));
+	};
+
+	const auto GetDirection = [&ModelWorld](const swVectorConnectionPick& Pick)
+	{
+		return swNormalize(swMultiply30(Pick.End.Marker.Direction, swMultiply(Pick.Part->mModelWorld, ModelWorld)));
+	};
+
+	std::vector<swVector3> Triangles, Lines;
+
+	const auto AddSquare = [&](const swVector3& Position)
+	{
+		swVector3 Screen = ProjectPoint(Position);
+		Screen.x += 1.0f;
+		const float Size = swLength(UnprojectPoint(Screen) - Position) * SquarePixels;
+		const swVector3 Corners[4] = { Position + (-Right - Up) * Size, Position + (Right - Up) * Size, Position + (Right + Up) * Size, Position + (-Right + Up) * Size };
+
+		Triangles.insert(Triangles.end(), { Corners[0], Corners[1], Corners[2], Corners[0], Corners[2], Corners[3] });
+	};
+
+	const std::optional<swVectorConnectionPick>& Target = mVectorTarget ? mVectorTarget : mVectorHover;
+
+	if (mVectorSource)
+	{
+		const swVector3 Source = GetPosition(*mVectorSource);
+		swVector3 End;
+
+		AddSquare(Source);
+
+		// the guide runs out of the picked opening
+		Lines.insert(Lines.end(), { Source, Source + GetDirection(*mVectorSource) * GuideLength });
+
+		if (Target)
+		{
+			End = GetPosition(*Target);
+			AddSquare(End);
+		}
+		else
+		{
+			// the pointer at the depth of the pick
+			const swVector3 Screen = ProjectPoint(Source);
+			End = UnprojectPoint(swVector3(static_cast<float>(mMouseX), static_cast<float>(mMouseY), Screen.z));
+		}
+
+		Lines.insert(Lines.end(), { Source, End });
+	}
+	else
+		AddSquare(GetPosition(*mVectorHover));
+
+	mContext->SetLineWidth(Preferences.mLineWidth);
+	mContext->SetMaterial(swMaterialType::UnlitColor);
+	mContext->SetWorldMatrix(swMatrix44Identity());
+	mContext->SetViewMatrix(mCamera->mWorldView);
+	mContext->SetProjectionMatrix(GetProjectionMatrix());
+	mContext->EnableColorBlend(true);
+	mContext->SetDepthWrite(false);
+
+	// always on top of the parts
+
+	mContext->EnableDepthTest(false);
+	mContext->SetColor(Color);
+
+	if (!Triangles.empty())
+	{
+		mContext->SetVertexBufferPointer(Triangles.data());
+		mContext->SetVertexFormatPosition(3);
+		mContext->DrawPrimitives(GL_TRIANGLES, 0, static_cast<GLsizei>(Triangles.size()));
+	}
+
+	if (!Lines.empty())
+	{
+		mContext->SetVertexBufferPointer(Lines.data());
+		mContext->SetVertexFormatPosition(3);
+		mContext->DrawPrimitives(GL_LINES, 0, static_cast<GLsizei>(Lines.size()));
+	}
+
+	mContext->EnableDepthTest(true);
+	mContext->SetDepthWrite(true);
+	mContext->EnableColorBlend(false);
+	mContext->SetLineWidth(Preferences.mLineWidth);
+}
+
 void swView::DrawJointRings() const
 {
 	const std::vector<swJointRing> Rings = GetJointRings();
@@ -1375,7 +1495,7 @@ void swView::DrawGrid()
 	swVector3 Min(FLT_MAX, FLT_MAX, FLT_MAX), Max(-FLT_MAX, -FLT_MAX, -FLT_MAX);
 
 	bool GridSizeValid = mModel->GetVisiblePartsBoundingBox(Min, Max);
-	bool DrawInsertPreview = std::any_of(mViews.begin(), mViews.end(), [](swView* View){ return View->mTrackTool == swTrackTool::Insert; });
+	bool DrawInsertPreview = std::any_of(mViews.begin(), mViews.end(), [](swView* View){ return View->mTrackTool == swTrackTool::Insert || View->mTrackTool == swTrackTool::VectorConnection; });
 
 	if (DrawInsertPreview)
 	{

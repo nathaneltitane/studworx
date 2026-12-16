@@ -406,6 +406,19 @@ void swModel::AddHoverOutline(swScene* Scene, const swMatrix44& Transform, std::
 	Scene->SetAddHover(false);
 }
 
+// use to outline whole parts of this model
+void swModel::AddPartsHoverOutline(swScene* Scene, const swMatrix44& Transform, const std::vector<const swPart*>& Parts) const
+{
+	Scene->SetAddHover(true);
+
+	// check live parts before reading them
+	for (const swPart* Part : Parts)
+		if (Part && std::any_of(mParts.begin(), mParts.end(), [Part](const std::unique_ptr<swPart>& Owned) { return Owned.get() == Part; }))
+			swAddChainMeshes(Scene, { Part }, Transform, swRenderMeshState::Default);
+
+	Scene->SetAddHover(false);
+}
+
 // use to extend a joint chain to what the joint moves
 static bool swFindJointChainLeaf(std::vector<const swPart*>& Chain, size_t JointIndex)
 {

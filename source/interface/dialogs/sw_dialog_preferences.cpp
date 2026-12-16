@@ -444,6 +444,7 @@ swPreferencesDialog::swPreferencesDialog(QWidget* Parent, swPreferencesDialogOpt
 	connect(ui->TextHaloColorButton, &QToolButton::clicked, this, &swPreferencesDialog::ColorButtonClicked);
 	connect(ui->TextColorButton, &QToolButton::clicked, this, &swPreferencesDialog::ColorButtonClicked);
 	connect(ui->ConnectionPointColorButton, &QToolButton::clicked, this, &swPreferencesDialog::ColorButtonClicked);
+	connect(ui->VectorConnectionColorButton, &QToolButton::clicked, this, &swPreferencesDialog::ColorButtonClicked);
 	connect(ui->MarqueeBorderColorButton, &QToolButton::clicked, this, &swPreferencesDialog::ColorButtonClicked);
 	connect(ui->MarqueeFillColorButton, &QToolButton::clicked, this, &swPreferencesDialog::ColorButtonClicked);
 	connect(ui->OverlayColorButton, &QToolButton::clicked, this, &swPreferencesDialog::ColorButtonClicked);
@@ -498,7 +499,13 @@ swPreferencesDialog::swPreferencesDialog(QWidget* Parent, swPreferencesDialogOpt
 	ui->ShadowLibraryEdit->setText(mOptions->ShadowLibraryPath);
 	ui->ShadowLibraryEnabled->setChecked(mOptions->Preferences.mShadowLibraryEnabled);
 	ui->ConnectionPoints->setChecked(mOptions->Preferences.mConnectionPoints);
+	ui->ConnectionSide->setCurrentIndex(mOptions->Preferences.mConnectionSide);
 	ShadowLibraryEnabledToggled(mOptions->Preferences.mShadowLibraryEnabled);
+
+	// settings that need part connections sit one step in
+	const int DependentIndent = 2 * swGetLayoutSpacing(this, Qt::Horizontal);
+	ui->ConnectionPointsLabel->setIndent(DependentIndent);
+	ui->ConnectionSideLabel->setIndent(DependentIndent);
 	ui->ColorConfigEdit->setText(mOptions->ColorConfigPath);
 	ui->ColorConfigAlternateEdit->setText(mOptions->ColorConfigAlternatePath);
 
@@ -767,6 +774,7 @@ swPreferencesDialog::swPreferencesDialog(QWidget* Parent, swPreferencesDialogOpt
 	SetButtonPixmap(mOptions->Preferences.mBackgroundSolidColor, ui->BackgroundSolidColorButton);
 	SetButtonPixmap(mOptions->Preferences.mTextColor, ui->TextColorButton);
 	SetButtonPixmap(mOptions->Preferences.mConnectionPointColor, ui->ConnectionPointColorButton);
+	SetButtonPixmap(mOptions->Preferences.mVectorConnectionColor, ui->VectorConnectionColorButton);
 	SetButtonPixmap(mOptions->Preferences.mTextHaloColor, ui->TextHaloColorButton);
 	SetButtonPixmap(mOptions->Preferences.mMarqueeBorderColor, ui->MarqueeBorderColorButton);
 	SetButtonPixmap(mOptions->Preferences.mMarqueeFillColor, ui->MarqueeFillColorButton);
@@ -946,6 +954,7 @@ void swPreferencesDialog::accept()
 	mOptions->ShadowLibraryPath = ui->ShadowLibraryEdit->text();
 	mOptions->Preferences.mShadowLibraryEnabled = ui->ShadowLibraryEnabled->isChecked();
 	mOptions->Preferences.mConnectionPoints = ui->ConnectionPoints->isChecked();
+	mOptions->Preferences.mConnectionSide = ui->ConnectionSide->currentIndex();
 	mOptions->MinifigureBuilderSettingsPath = ui->MinifigureBuilderSettingsEdit->text();
 	mOptions->BrickLinkMappingPath = ui->BrickLinkMappingEdit->text();
 	mOptions->ColorConfigPath = ui->ColorConfigEdit->text();
@@ -1181,7 +1190,10 @@ void swPreferencesDialog::ShadowLibraryEnabledToggled(bool Checked)
 {
 	ui->ShadowLibraryEdit->setEnabled(Checked);
 	ui->ShadowLibraryBrowseButton->setEnabled(Checked);
+	ui->ConnectionPointsLabel->setEnabled(Checked);
 	ui->ConnectionPoints->setEnabled(Checked);
+	ui->ConnectionSideLabel->setEnabled(Checked);
+	ui->ConnectionSide->setEnabled(Checked);
 }
 
 void swPreferencesDialog::ColorConfigBrowseButtonClicked()
@@ -1426,6 +1438,12 @@ void swPreferencesDialog::ColorButtonClicked()
 	{
 		Color = &mOptions->Preferences.mConnectionPointColor;
 		Title = tr("Select Connection Points Color");
+		DialogOptions = QColorDialog::ShowAlphaChannel;
+	}
+	else if (Button == ui->VectorConnectionColorButton)
+	{
+		Color = &mOptions->Preferences.mVectorConnectionColor;
+		Title = tr("Select Vector Connection Color");
 		DialogOptions = QColorDialog::ShowAlphaChannel;
 	}
 	else if (Button == ui->TextHaloColorButton)

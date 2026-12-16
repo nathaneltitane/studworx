@@ -118,6 +118,12 @@ void swView::RedrawWithMarkers()
 	if (!mConnectionMarkers.empty())
 		UpdateConnectionMarkers();
 
+	// picks on removed parts go
+	const auto IsGone = [this](const std::optional<swVectorConnectionPick>& Pick) { return Pick && !IsVectorConnectionPartLive(Pick->Part); };
+
+	if (IsGone(mVectorSource) || IsGone(mVectorTarget) || IsGone(mVectorHover))
+		ResetVectorConnection();
+
 	Redraw();
 }
 

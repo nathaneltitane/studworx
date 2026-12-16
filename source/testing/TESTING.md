@@ -7,6 +7,14 @@ randomized undo/redo and merge transitions, and how the connection shapes of
 the LDCad shadow library are read and fit together and along which axis, on made-up parts.
 A brick with studs on top and sides, dragged beside a side hole, must seat the
 facing side stud, and its top stud when grabbed there.
+For the Vector Connection tool, a picked anti stud under a far away brick must seat
+on a picked plate stud, a quarter turn more must still seat, two studs must never
+seat, a shape turned end over end must keep its place, and a pin picked at its open
+end must go into whichever side of a through hole was picked and count as connected.
+For Connection Side, a pin dragged by its open end must go into the opening pointed at
+with Grab and Pointer however it is held, keep how it is held with Least Turn, and line
+up the same way from both sides with Front Only, and a brick dragged onto a plate must
+seat exactly the same with all three.
 Clip, finger and sphere shapes must be read as joints, a round shape in a placed
 sub-file must keep its pivot and axis, and poses must blend a hinge along its axis
 and a ball along the shortest turn. With `SW_TEST_BINARY` set, a model with a

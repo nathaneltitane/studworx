@@ -3049,9 +3049,9 @@ int swInstructionsPageWidget::FindResizeHandle(const QPoint& Position, QGraphics
 
 	for (QGraphicsItem* Item : scene()->selectedItems())
 	{
-		const swInstructionsBoxBase* Box = dynamic_cast<const swInstructionsBoxBase*>(Item);
+		const swInstructionsBoxBase* SelectedBox = dynamic_cast<const swInstructionsBoxBase*>(Item);
 
-		if (!Box || !Box->GetBoxSize().isValid())
+		if (!SelectedBox || !SelectedBox->GetBoxSize().isValid())
 			continue;
 
 		// edges grab within a few pixels
@@ -3200,9 +3200,9 @@ void swInstructionsPageWidget::mouseMoveEvent(QMouseEvent* Event)
 	if (mResizeItem)
 	{
 		// grabbed edges follow the pointer
-		swInstructionsBoxBase* Box = dynamic_cast<swInstructionsBoxBase*>(mResizeItem);
+		swInstructionsBoxBase* ResizeBox = dynamic_cast<swInstructionsBoxBase*>(mResizeItem);
 		const QPointF Pointer = mapToScene(Event->pos());
-		const qreal MinimumSize = 2.0 * Box->GetBoxStyle().GetInset() + 4.0;
+		const qreal MinimumSize = 2.0 * ResizeBox->GetBoxStyle().GetInset() + 4.0;
 		QRectF Rect = mResizeStartRect;
 
 		if (mResizeHandle & 1)
@@ -3234,7 +3234,7 @@ void swInstructionsPageWidget::mouseMoveEvent(QMouseEvent* Event)
 				Rect.setBottom(Rect.top() + Size.height());
 		}
 
-		Box->SetBoxSize(Rect.size());
+		ResizeBox->SetBoxSize(Rect.size());
 		mResizeItem->setPos(mResizeStartPosition + Rect.topLeft() - mResizeStartRect.topLeft());
 		return;
 	}
@@ -3605,7 +3605,7 @@ void swInstructionsPageWidget::contextMenuEvent(QContextMenuEvent* Event)
 			}
 
 			// a notice can align on its own
-			if (const swInstructionsNotice* Notice = mInstructions->FindNotice(Id))
+			if (const swInstructionsNotice* AlignNotice = mInstructions->FindNotice(Id))
 			{
 				QMenu* AlignMenu = Menu.addMenu(tr("Align"));
 				const bool Sized = mInstructions->GetElementSize(Key).isValid();
@@ -3615,7 +3615,7 @@ void swInstructionsPageWidget::contextMenuEvent(QContextMenuEvent* Event)
 
 				QAction* DefaultAction = AlignMenu->addAction(tr("Default"));
 				DefaultAction->setCheckable(true);
-				DefaultAction->setChecked(Notice->Alignment < 0);
+				DefaultAction->setChecked(AlignNotice->Alignment < 0);
 
 				connect(DefaultAction, &QAction::triggered, this, [this, Id]()
 				{
@@ -3634,7 +3634,7 @@ void swInstructionsPageWidget::contextMenuEvent(QContextMenuEvent* Event)
 					const bool Vertical = Choice >= 3;
 					QAction* Action = AlignMenu->addAction(AlignNames[Choice]);
 					Action->setCheckable(true);
-					Action->setChecked(Notice->Alignment >= 0 && (Vertical ? VerticalAlignment == Choice - 3 : Alignment == Choice));
+					Action->setChecked(AlignNotice->Alignment >= 0 && (Vertical ? VerticalAlignment == Choice - 3 : Alignment == Choice));
 					Action->setEnabled(!Vertical || Sized);
 
 					connect(Action, &QAction::triggered, this, [this, Id, Vertical, Choice, Alignment, VerticalAlignment]()
@@ -4195,32 +4195,32 @@ void swInstructionsPageWidget::DrawBoundaries(QPainter* Painter)
 	QPen BorderPen(mInstructions->GetBoundaryBorderColor(), 1.0);
 	BorderPen.setCosmetic(true);
 
-	for (const swInstructionsBoundaryBox& Box : Boxes)
+	for (const swInstructionsBoundaryBox& BoundaryBox : Boxes)
 	{
 		if (Boundaries == swInstructionsBoundaries::Off)
 			break;
 
 		// box model rectangles from the outside in
-		const swInstructionsBoxStyle& BoxStyle = Box.Style;
-		const QRectF BorderRect = Box.Rect.adjusted(BoxStyle.Margin, BoxStyle.Margin, -BoxStyle.Margin, -BoxStyle.Margin);
+		const swInstructionsBoxStyle& BoxStyle = BoundaryBox.Style;
+		const QRectF BorderRect = BoundaryBox.Rect.adjusted(BoxStyle.Margin, BoxStyle.Margin, -BoxStyle.Margin, -BoxStyle.Margin);
 		const QRectF PaddingRect = BorderRect.adjusted(BoxStyle.BorderWidth, BoxStyle.BorderWidth, -BoxStyle.BorderWidth, -BoxStyle.BorderWidth);
 		const QRectF ContentRect = PaddingRect.adjusted(BoxStyle.Padding, BoxStyle.Padding, -BoxStyle.Padding, -BoxStyle.Padding);
 
 		Painter->setPen(ElementPen);
-		Painter->drawPolygon(Box.Transform.map(QPolygonF(Box.Rect)));
+		Painter->drawPolygon(BoundaryBox.Transform.map(QPolygonF(BoundaryBox.Rect)));
 
 		if (Boundaries == swInstructionsBoundaries::MarginPadding)
 		{
 			Painter->setPen(DashedPen);
-			Painter->drawPolygon(Box.Transform.map(QPolygonF(ContentRect)));
+			Painter->drawPolygon(BoundaryBox.Transform.map(QPolygonF(ContentRect)));
 		}
 		else if (Boundaries == swInstructionsBoundaries::EveryEdge)
 		{
-			Painter->drawPolygon(Box.Transform.map(QPolygonF(ContentRect)));
+			Painter->drawPolygon(BoundaryBox.Transform.map(QPolygonF(ContentRect)));
 			Painter->setPen(BorderPen);
 
 			for (const QRectF& EdgeRect : { BorderRect, PaddingRect })
-				Painter->drawPolygon(Box.Transform.map(QPolygonF(EdgeRect)));
+				Painter->drawPolygon(BoundaryBox.Transform.map(QPolygonF(EdgeRect)));
 		}
 	}
 

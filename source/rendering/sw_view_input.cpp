@@ -413,6 +413,7 @@ swTrackTool swView::GetOverrideTrackTool(Qt::MouseButton Button) const
 	    swTrackTool::Select,           // swTool::Select
 	    swTrackTool::MoveXYZ,          // swTool::Move
 	    swTrackTool::RotateTrackBall,  // swTool::Rotate
+	    swTrackTool::VectorConnection, // swTool::VectorConnection
 	    swTrackTool::Erase,           // swTool::Erase
 	    swTrackTool::Paint,            // swTool::Paint
 	    swTrackTool::Joints,             // swTool::Joints
@@ -681,6 +682,7 @@ swCursor swView::GetCursor() const
 		swCursor::Erase,           // swTrackTool::Erase
 		swCursor::Paint,            // swTrackTool::Paint
 		swCursor::Rotate,           // swTrackTool::Joints
+		swCursor::VectorConnection, // swTrackTool::VectorConnection
 		swCursor::ColorPicker,      // swTrackTool::ColorPicker
 		swCursor::Zoom,             // swTrackTool::Zoom
 		swCursor::Pan,              // swTrackTool::Pan
@@ -771,6 +773,7 @@ void swView::SetCursor(swCursor CursorType)
 		{  1,  1, swPaintedIcon::ActionSelect, swPaintedIcon::BadgeAdd },    // swCursor::SelectAdd
 		{  1,  1, swPaintedIcon::ActionSelect, swPaintedIcon::BadgeRemove }, // swCursor::SelectRemove
 		{  1,  1, swPaintedIcon::ActionSelect, swPaintedIcon::ActionJoints }, // swCursor::JointPick
+		{  1,  1, swPaintedIcon::ActionSelect, swPaintedIcon::ActionVectorConnection }, // swCursor::VectorConnection
 		{ 16, 16, swPaintedIcon::CursorMove, swPaintedIcon::Count },         // swCursor::Move
 		{ 16, 16, swPaintedIcon::CursorMoveAxisX, swPaintedIcon::Count },    // swCursor::MoveAxisX
 		{ 16, 16, swPaintedIcon::CursorMoveAxisY, swPaintedIcon::Count },    // swCursor::MoveAxisY
@@ -929,6 +932,7 @@ swTool swView::GetCurrentTool() const
 		swTool::Erase,           // swTrackTool::Erase
 		swTool::Paint,            // swTrackTool::Paint
 		swTool::Joints,             // swTrackTool::Joints
+		swTool::VectorConnection,   // swTrackTool::VectorConnection
 		swTool::ColorPicker,      // swTrackTool::ColorPicker
 		swTool::Zoom,             // swTrackTool::Zoom
 		swTool::Pan,              // swTrackTool::Pan
@@ -1068,6 +1072,10 @@ void swView::UpdateTrackTool()
 		NewTrackTool = swTrackTool::Joints;
 		break;
 
+	case swTool::VectorConnection:
+		NewTrackTool = swTrackTool::VectorConnection;
+		break;
+
 	case swTool::ColorPicker:
 		NewTrackTool = swTrackTool::ColorPicker;
 		break;
@@ -1151,6 +1159,11 @@ void swView::UpdateTrackTool()
 	mTrackTool = NewTrackTool;
 	mTrackToolSection = NewTrackSection;
 
+	// another tool drops the picks
+	if (CurrentTool != swTool::VectorConnection && (mVectorSource || mVectorHover))
+		ResetVectorConnection();
+
+	UpdateVectorConnectionStatus();
 	UpdateCursor();
 
 	if (Redraw)
@@ -1307,6 +1320,7 @@ void swView::StartTracking(swTrackButton TrackButton)
 			}
 			break;
 
+		case swTool::VectorConnection:
 		case swTool::Erase:
 		case swTool::Paint:
 		case swTool::Joints:
@@ -1377,6 +1391,7 @@ void swView::StopTracking(bool Accept)
 		break;
 	}
 
+	case swTool::VectorConnection:
 	case swTool::Erase:
 	case swTool::Paint:
 	case swTool::ColorPicker:
@@ -1442,6 +1457,8 @@ void swView::EndLayerAction(bool ClearSelection)
 
 	if (mPickingFaceNormal)
 		StopFaceNormalPick();
+	else if (HandleVectorConnectionKey(Qt::Key_Escape, false))
+		return;
 	else if (mCutawayPickShape != swCutawayShape::None)
 		StopCutawayPick();
 	else if (mCutawayDragHandle != -1)
@@ -1739,6 +1756,15 @@ void swView::OnButtonDown(swTrackButton TrackButton)
 		mToolClicked = true;
 		break;
 
+	case swTrackTool::VectorConnection:
+		// right click connects on release
+		if (TrackButton == swTrackButton::Left)
+		{
+			ClickVectorConnection();
+			mToolClicked = true;
+		}
+		break;
+
 	case swTrackTool::Zoom:
 	case swTrackTool::Pan:
 	case swTrackTool::OrbitX:
@@ -1828,6 +1854,13 @@ void swView::OnLeftButtonDoubleClick()
 
 	swModel* ActiveModel = GetActiveModel();
 
+	// a double click on the target connects
+	if (mTrackTool == swTrackTool::VectorConnection)
+	{
+		ConfirmVectorConnection();
+		return;
+	}
+
 	if (mTrackTool == swTrackTool::RotateTrainTrackRight || mTrackTool == swTrackTool::RotateTrainTrackLeft)
 	{
 		ActiveModel->RotateFocusedTrainTrack(mTrackTool == swTrackTool::RotateTrainTrackRight ? 1 : -1);
@@ -1893,6 +1926,11 @@ void swView::OnRightButtonUp()
 
 	if (mTrackButton != swTrackButton::None)
 		StopTracking(mTrackButton == swTrackButton::Right);
+
+	// right click connects the picks
+
+	if (ShowMenu && gMainWindow->GetTool() == swTool::VectorConnection && HandleVectorConnectionKey(Qt::Key_Return, false))
+		return;
 
 	// right click leaves the joints tool
 
@@ -2010,14 +2048,32 @@ void swView::UpdateConnectionMarkers()
 
 		if (Object && Object->IsPart())
 		{
+			const swPart* Part = static_cast<const swPart*>(Object);
 			const swMatrix44 Transform = ActiveModel != mModel ? mActiveSubmodelTransform : swMatrix44Identity();
 			const swVector3 Point = ObjectRayTest.Start + swNormalize(ObjectRayTest.End - ObjectRayTest.Start) * ObjectRayTest.Distance;
+			const std::vector<swPart*> MovingParts = GetVectorConnectionMovingParts();
 			swConnectionShapes Shapes;
 
-			swModel::AddPartShapes(static_cast<const swPart*>(Object), Transform, Shapes);
+			swModel::AddPartShapes(Part, Transform, Shapes);
+
+			// after the first pick only what fits it shows
+			const auto Fits = [this, Part, &Transform](const swConnectionEnd& End)
+			{
+				const swMatrix44 ToPart = swMatrix44AffineInverse(swMultiply(Part->mModelWorld, Transform));
+				swConnectionEnd PartEnd = End;
+				PartEnd.Transform = swMultiply(End.Transform, ToPart);
+				swConnectionSnap Snap;
+
+				return FindVectorConnectionSnap({ const_cast<swPart*>(Part), PartEnd }, 0, Snap);
+			};
+
+			const bool Picking = mVectorSource && gMainWindow && gMainWindow->GetTool() == swTool::VectorConnection;
 
 			// a 2x2 stud area around the pointer
-			Markers = swConnectivity::GetMarkers(Shapes, swMultiply31(Point, Transform), 20.0f, 4);
+			if (!Picking)
+				Markers = swConnectivity::GetMarkers(Shapes, swMultiply31(Point, Transform), 20.0f, 4);
+			else if (std::find(MovingParts.begin(), MovingParts.end(), Part) == MovingParts.end())
+				Markers = swConnectivity::GetMarkers(Shapes, swMultiply31(Point, Transform), 20.0f, 4, Fits);
 		}
 	}
 
@@ -2058,7 +2114,7 @@ bool swView::FindConnectionSnap(const swPartData* PartData, const swMatrix44& Tr
 	const swVector3 Point = ObjectRayTest.Start + swNormalize(ObjectRayTest.End - ObjectRayTest.Start) * ObjectRayTest.Distance;
 
 	// a 2x2 stud area around the pointer
-	return swConnectivity::FindSnap(MovingShapes, Transform, TargetShapes, Point, 20.0f, Snap, Grab);
+	return swConnectivity::FindSnap(MovingShapes, Transform, TargetShapes, Point, 20.0f, Snap, Grab, static_cast<swConnectionSide>(Preferences.mConnectionSide));
 }
 
 // use to hinge a submodel seated on a pin
@@ -2078,12 +2134,315 @@ void swView::SetConnectionSnapJoint(swPart* Part)
 	if (swLength(Snap.Transform.GetTranslation() - Part->mModelWorld.GetTranslation()) > 0.5f || !swMatrix33Similar(swMatrix33(Snap.Transform), swMatrix33(Part->mModelWorld)))
 		return;
 
+	AddConnectionSnapJoint(Part, Snap);
+}
+
+// use to hinge a submodel on the seat it was given
+void swView::AddConnectionSnapJoint(swPart* Part, const swConnectionSnap& Snap)
+{
+	swModel* ActiveModel = GetActiveModel();
+
+	if (!ActiveModel || !Part || !Part->mPartData->IsModel() || !swGetPreferences().mConnectionSnapJoint || !Snap.Hinge)
+		return;
+
 	swPartJoint Joint;
 	Joint.Type = swJointType::Hinge;
 	Joint.Pivot = Snap.Frame.GetTranslation();
 	Joint.Axis = swNormalize(swMultiply30(swVector3(0.0f, 0.0f, 1.0f), Snap.Frame));
 
 	ActiveModel->AddJointAction(Part, Joint);
+}
+
+// vector connection picks reach this far around the pointer
+static const float gVectorConnectionPickRange = 15.0f;
+
+// use to gather the shapes of a part in its own space
+static swConnectionShapes swGetPartLocalShapes(const swPart* Part)
+{
+	swConnectionShapes Shapes;
+	swModel::AddPartShapes(Part, swMatrix44AffineInverse(Part->mModelWorld), Shapes);
+
+	return Shapes;
+}
+
+// use to move a part local opening into the model
+static swConnectionEnd swGetModelEnd(const swConnectionEnd& End, const swMatrix44& World)
+{
+	swConnectionEnd ModelEnd = End;
+	ModelEnd.Transform = swMultiply(End.Transform, World);
+	ModelEnd.Marker.Position = swMultiply31(End.Marker.Position, World);
+	ModelEnd.Marker.Direction = swNormalize(swMultiply30(End.Marker.Direction, World));
+
+	return ModelEnd;
+}
+
+static bool swIsSamePick(const std::optional<swVectorConnectionPick>& a, const std::optional<swVectorConnectionPick>& b)
+{
+	if (!a || !b)
+		return !a && !b;
+
+	return a->Part == b->Part && a->End.Cylinder == b->End.Cylinder && a->End.AtStart == b->End.AtStart && a->End.Marker == b->End.Marker;
+}
+
+bool swView::IsVectorConnectionPartLive(const swPart* Part) const
+{
+	const swModel* ActiveModel = GetActiveModel();
+
+	return Part && ActiveModel && std::any_of(ActiveModel->GetParts().begin(), ActiveModel->GetParts().end(), [Part](const std::unique_ptr<swPart>& Owned) { return Owned.get() == Part; });
+}
+
+// use to list the parts the picked part takes along
+std::vector<swPart*> swView::GetVectorConnectionMovingParts() const
+{
+	std::vector<swPart*> Parts;
+
+	if (!mVectorSource || !IsVectorConnectionPartLive(mVectorSource->Part))
+		return Parts;
+
+	if (!mVectorSource->Part->IsSelected())
+		return { mVectorSource->Part };
+
+	for (const std::unique_ptr<swPart>& Part : GetActiveModel()->GetParts())
+		if (Part->IsSelected())
+			Parts.push_back(Part.get());
+
+	return Parts;
+}
+
+bool swView::FindVectorConnectionSnap(const swVectorConnectionPick& Target, int Turns, swConnectionSnap& Snap) const
+{
+	if (!mVectorSource || !IsVectorConnectionPartLive(mVectorSource->Part) || !IsVectorConnectionPartLive(Target.Part))
+		return false;
+
+	const swPart* Moving = mVectorSource->Part;
+	swConnectionShapes TargetShapes;
+	swModel::AddPartShapes(Target.Part, swMatrix44Identity(), TargetShapes);
+
+	return swConnectivity::SeatEnd(swGetPartLocalShapes(Moving), Moving->mModelWorld, mVectorSource->End, TargetShapes, swGetModelEnd(Target.End, Target.Part->mModelWorld), Turns, Snap);
+}
+
+// use to pick the opening under the pointer, on the part to move or then on the target
+void swView::UpdateVectorConnectionHover()
+{
+	std::optional<swVectorConnectionPick> Hover;
+	const swPreferences& Preferences = swGetPreferences();
+	swModel* ActiveModel = GetActiveModel();
+
+	if (ActiveModel && gMainWindow && gMainWindow->GetTool() == swTool::VectorConnection && mViewType == swViewType::View && mTrackButton == swTrackButton::None && Preferences.mShadowLibraryEnabled && swShadowLibrary::IsLoaded())
+	{
+		const swObjectRayTest ObjectRayTest = RayTest(true, false);
+		swPart* Part = ObjectRayTest.ObjectSection.Object && ObjectRayTest.ObjectSection.Object->IsPart() ? static_cast<swPart*>(ObjectRayTest.ObjectSection.Object) : nullptr;
+		const std::vector<swPart*> MovingParts = GetVectorConnectionMovingParts();
+
+		// targets lie off the moving parts
+		if (Part && std::find(MovingParts.begin(), MovingParts.end(), Part) == MovingParts.end())
+		{
+			const swMatrix44 ToPart = swMatrix44AffineInverse(Part->mModelWorld);
+			const swVector3 Point = ObjectRayTest.Start + swNormalize(ObjectRayTest.End - ObjectRayTest.Start) * ObjectRayTest.Distance;
+			const swVector3 Eye = swMultiply31(ObjectRayTest.Start, ToPart);
+
+			const auto Accept = [this, Part, &Eye](const swConnectionEnd& End)
+			{
+				// openings seen from their open side
+				if (!End.Marker.TwoSided && swDot(End.Marker.Direction, Eye - End.Marker.Position) <= 0.0f)
+					return false;
+
+				swConnectionSnap Snap;
+
+				return !mVectorSource || FindVectorConnectionSnap({ Part, End }, 0, Snap);
+			};
+
+			swConnectionEnd End;
+
+			if (swConnectivity::FindEnd(swGetPartLocalShapes(Part), swMultiply31(Point, ToPart), gVectorConnectionPickRange, End, Accept))
+				Hover = swVectorConnectionPick{ Part, End };
+		}
+	}
+
+	// the line follows the pointer
+	if (mVectorSource || !swIsSamePick(Hover, mVectorHover))
+		Redraw();
+
+	mVectorHover = Hover;
+}
+
+// use to show what the next click does
+void swView::UpdateVectorConnectionStatus()
+{
+	if (!gMainWindow || mViewType != swViewType::View || mLastFocusedView != this)
+		return;
+
+	if (gMainWindow->GetTool() != swTool::VectorConnection)
+	{
+		if (mVectorStatusStage != -1)
+			gMainWindow->statusBar()->clearMessage();
+
+		mVectorStatusStage = -1;
+		return;
+	}
+
+	const swPreferences& Preferences = swGetPreferences();
+	const bool Ready = Preferences.mShadowLibraryEnabled && swShadowLibrary::IsLoaded();
+	const int Stage = !Ready ? 3 : mVectorTarget ? 2 : mVectorSource ? 1 : 0;
+
+	if (Stage == mVectorStatusStage)
+		return;
+
+	mVectorStatusStage = Stage;
+
+	const QString Messages[] =
+	{
+		tr("Click a stud or socket on the part to move."),
+		tr("Click the stud or socket it goes into. Right-click, Enter or a double click connects, Esc goes back."),
+		tr("Right-click, Enter or a double click connects. Left and Right turn the part, Esc goes back."),
+		tr("Vector Connection needs the shadow library, set in Preferences.")
+	};
+
+	gMainWindow->statusBar()->showMessage(Messages[Stage]);
+}
+
+// use to show the picked part where it will seat
+void swView::UpdateVectorConnectionPreview()
+{
+	swModel* ActiveModel = GetActiveModel();
+
+	if (!ActiveModel)
+		return;
+
+	std::vector<swInsertPartInformation> Preview;
+	swConnectionSnap Snap;
+
+	if (mVectorSource && mVectorTarget && FindVectorConnectionSnap(*mVectorTarget, mVectorTurns, Snap))
+	{
+		const swMatrix44 Delta = swMultiply(swMatrix44AffineInverse(mVectorSource->Part->mModelWorld), Snap.Transform);
+
+		for (swPart* Part : GetVectorConnectionMovingParts())
+			Preview.push_back({ Part->mPartData.Get(), swMultiply(Part->mModelWorld, Delta), Part->GetColorIndex() });
+	}
+
+	ActiveModel->SetPreviewInsertPartInfo(std::move(Preview));
+}
+
+void swView::ResetVectorConnection()
+{
+	const bool Previewed = mVectorTarget.has_value();
+
+	mVectorSource.reset();
+	mVectorTarget.reset();
+	mVectorHover.reset();
+	mVectorTurns = 0;
+
+	if (Previewed && GetActiveModel())
+		GetActiveModel()->SetPreviewInsertPartInfo(std::vector<swInsertPartInformation>());
+
+	UpdateVectorConnectionStatus();
+	Redraw();
+}
+
+// use to take the first pick, then the target
+bool swView::ClickVectorConnection()
+{
+	swModel* ActiveModel = GetActiveModel();
+
+	UpdateVectorConnectionHover();
+
+	if (!ActiveModel || !mVectorHover)
+		return false;
+
+	if (!mVectorSource)
+	{
+		mVectorSource = mVectorHover;
+		mVectorHover.reset();
+
+		// the picked part moves, with the selection it belongs to
+		if (!mVectorSource->Part->IsSelected())
+			ActiveModel->SetSelectionAndFocusAction(std::vector<swObject*>(), mVectorSource->Part, SW_PART_SECTION_POSITION, gMainWindow->GetSelectionMode());
+
+		UpdateVectorConnectionHover();
+	}
+	else
+	{
+		mVectorTarget = mVectorHover;
+		mVectorTurns = 0;
+		UpdateVectorConnectionPreview();
+	}
+
+	UpdateVectorConnectionStatus();
+	Redraw();
+
+	return true;
+}
+
+// use to seat the picked part on the target, or on the one under the pointer
+bool swView::ConfirmVectorConnection()
+{
+	swModel* ActiveModel = GetActiveModel();
+	const std::optional<swVectorConnectionPick> Target = mVectorTarget ? mVectorTarget : mVectorHover;
+	swConnectionSnap Snap;
+
+	if (!ActiveModel || !mVectorSource || !Target || !FindVectorConnectionSnap(*Target, mVectorTarget ? mVectorTurns : 0, Snap))
+		return false;
+
+	swPart* Part = mVectorSource->Part;
+
+	ResetVectorConnection();
+
+	ActiveModel->ConnectSelectedObjects(Part, Snap.Transform);
+	AddConnectionSnapJoint(Part, Snap);
+
+	UpdateVectorConnectionHover();
+
+	return true;
+}
+
+// use to answer Enter, the arrows and Esc while picking, Test only asks
+bool swView::HandleVectorConnectionKey(int Key, bool Test)
+{
+	if (!gMainWindow || gMainWindow->GetTool() != swTool::VectorConnection || !mVectorSource)
+		return false;
+
+	switch (Key)
+	{
+	case Qt::Key_Return:
+	case Qt::Key_Enter:
+		if (!mVectorTarget && !mVectorHover)
+			return false;
+
+		return Test || ConfirmVectorConnection();
+
+	case Qt::Key_Left:
+	case Qt::Key_Right:
+		if (!mVectorTarget)
+			return false;
+
+		if (!Test)
+		{
+			mVectorTurns = (mVectorTurns + (Key == Qt::Key_Right ? 1 : 3)) % 4;
+			UpdateVectorConnectionPreview();
+		}
+
+		return true;
+
+	case Qt::Key_Escape:
+		if (Test)
+			return true;
+
+		if (mVectorTarget)
+		{
+			mVectorTarget.reset();
+			mVectorTurns = 0;
+			GetActiveModel()->SetPreviewInsertPartInfo(std::vector<swInsertPartInformation>());
+			UpdateVectorConnectionStatus();
+			UpdateVectorConnectionHover();
+			Redraw();
+		}
+		else
+			ResetVectorConnection();
+
+		return true;
+	}
+
+	return false;
 }
 
 void swView::OnMouseMove()
@@ -2155,6 +2514,7 @@ void swView::OnMouseMove()
 		UpdateTrackTool();
 		UpdateHoverOutline();
 		UpdateJointRingHover();
+		UpdateVectorConnectionHover();
 		UpdateConnectionMarkers();
 
 		if (mTrackTool == swTrackTool::Joints)
@@ -2555,6 +2915,7 @@ void swView::OnMouseMove()
 	case swTrackTool::InsertTrainTrack:
 	case swTrackTool::SelectTrainTrack:
 	case swTrackTool::Erase:
+	case swTrackTool::VectorConnection:
 		break;
 
 	case swTrackTool::Paint:

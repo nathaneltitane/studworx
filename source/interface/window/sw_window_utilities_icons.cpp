@@ -366,6 +366,12 @@ static void swDrawPaintedIcon(QPainter* Painter, swPaintedIcon Icon, const QSize
 		Draw.Fill(swCreateIconCircle(19, 14, 2));
 		break;
 
+	case swPaintedIcon::ActionVectorConnection:
+		Draw.Fill(swCreateIconCircle(6, 18, 3.5));
+		Draw.Stroke(swCreateIconCircle(18, 6, 3.5));
+		Draw.Stroke(swCreateIconArrow({ 8.5, 15.5 }, { 14, 10 }, 3.5));
+		break;
+
 	case swPaintedIcon::ActionPickerColor:
 		Draw.Stroke(swCreateIconLine({ { 13, 11 }, { 5, 19 } }));
 		Draw.Fill(swCreateIconCircle(4, 20, 1.5));

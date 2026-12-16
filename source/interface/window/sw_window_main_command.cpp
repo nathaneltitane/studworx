@@ -276,6 +276,14 @@ void swMainWindow::HandleCommand(swCommandId CommandId)
 		UpdateShadowLibraryAction();
 		break;
 
+	case SW_EDIT_SNAP_CONNECTION_SIDE_GRAB_AND_POINTER:
+	case SW_EDIT_SNAP_CONNECTION_SIDE_LEAST_TURN:
+	case SW_EDIT_SNAP_CONNECTION_SIDE_FRONT_ONLY:
+		swGetPreferences().mConnectionSide = CommandId - SW_EDIT_SNAP_CONNECTION_SIDE_GRAB_AND_POINTER;
+		swSetProfileInteger(SW_PROFILE_CONNECTION_SIDE, swGetPreferences().mConnectionSide);
+		UpdateShadowLibraryAction();
+		break;
+
 	case SW_EDIT_SELECT_BY_NAME:
 		ShowSelectDialog();
 		break;
@@ -1496,6 +1504,10 @@ void swMainWindow::HandleCommand(swCommandId CommandId)
 			if (JointMode)
 				ActiveModel->SetJointRotate(true);
 		}
+		break;
+
+	case SW_EDIT_ACTION_VECTOR_CONNECTION:
+		SetTool(swTool::VectorConnection);
 		break;
 
 	case SW_EDIT_ACTION_ERASE:

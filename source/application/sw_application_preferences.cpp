@@ -1,5 +1,6 @@
 #include "sw_global.h"
 #include "sw_application.h"
+#include "sw_connectivity.h"
 #include "sw_dialog_preferences.h"
 
 void swPreferences::LoadDefaults()
@@ -54,6 +55,7 @@ void swPreferences::LoadDefaults()
 	mConnectionPoints = swGetProfileInteger(SW_PROFILE_CONNECTION_POINTS);
 	mConnectionSnap = swGetProfileInteger(SW_PROFILE_CONNECTION_SNAP);
 	mConnectionSnapJoint = swGetProfileInteger(SW_PROFILE_CONNECTION_SNAP_JOINT);
+	mConnectionSide = std::clamp(swGetProfileInteger(SW_PROFILE_CONNECTION_SIDE), 0, static_cast<int>(swConnectionSide::Count) - 1);
 	mHighlightNewParts = swGetProfileInteger(SW_PROFILE_HIGHLIGHT_NEW_PARTS);
 	mHighlightNewPartsColor = swClampStepColorAlpha(swGetProfileUnsignedInteger(SW_PROFILE_HIGHLIGHT_NEW_PARTS_COLOR));
 	mDrawGridStuds = swGetProfileInteger(SW_PROFILE_GRID_STUDS);
@@ -138,6 +140,7 @@ void swPreferences::LoadDefaults()
 	mSpreadHandleColor = swGetProfileUnsignedInteger(SW_PROFILE_SPREAD_HANDLE_COLOR);
 	mExplodeLineColor = swGetProfileUnsignedInteger(SW_PROFILE_EXPLODE_LINE_COLOR);
 	mConnectionPointColor = swGetProfileUnsignedInteger(SW_PROFILE_CONNECTION_POINT_COLOR);
+	mVectorConnectionColor = swGetProfileUnsignedInteger(SW_PROFILE_VECTOR_CONNECTION_COLOR);
 }
 
 void swPreferences::SaveDefaults()
@@ -192,6 +195,7 @@ void swPreferences::SaveDefaults()
 	swSetProfileInteger(SW_PROFILE_CONNECTION_POINTS, mConnectionPoints);
 	swSetProfileInteger(SW_PROFILE_CONNECTION_SNAP, mConnectionSnap);
 	swSetProfileInteger(SW_PROFILE_CONNECTION_SNAP_JOINT, mConnectionSnapJoint);
+	swSetProfileInteger(SW_PROFILE_CONNECTION_SIDE, mConnectionSide);
 	swSetProfileInteger(SW_PROFILE_HIGHLIGHT_NEW_PARTS, mHighlightNewParts);
 	swSetProfileUnsignedInteger(SW_PROFILE_HIGHLIGHT_NEW_PARTS_COLOR, mHighlightNewPartsColor);
 	swSetProfileInteger(SW_PROFILE_GRID_STUDS, mDrawGridStuds);
@@ -276,6 +280,7 @@ void swPreferences::SaveDefaults()
 	swSetProfileUnsignedInteger(SW_PROFILE_SPREAD_HANDLE_COLOR, mSpreadHandleColor);
 	swSetProfileUnsignedInteger(SW_PROFILE_EXPLODE_LINE_COLOR, mExplodeLineColor);
 	swSetProfileUnsignedInteger(SW_PROFILE_CONNECTION_POINT_COLOR, mConnectionPointColor);
+	swSetProfileUnsignedInteger(SW_PROFILE_VECTOR_CONNECTION_COLOR, mVectorConnectionColor);
 }
 
 struct swRenderTargetProfileKeys

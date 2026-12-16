@@ -79,11 +79,11 @@ bool swFilter::Match(const char* String) const
 {
 	bool CurrentMatch = mFilterParts.empty();
 
-	for (const FilterPart& FilterPart : mFilterParts)
+	for (const FilterPart& Part : mFilterParts)
 	{
-		bool Match = FilterPart.Wildcard ? FastWildCompare(String, FilterPart.String.c_str()) : swstrcasestr(String, FilterPart.String.c_str()) != nullptr;
+		bool Match = Part.Wildcard ? FastWildCompare(String, Part.String.c_str()) : swstrcasestr(String, Part.String.c_str()) != nullptr;
 
-		switch (FilterPart.Op)
+		switch (Part.Op)
 		{
 		case FilterOp::And:
 			CurrentMatch &= Match;

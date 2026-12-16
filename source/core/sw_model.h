@@ -558,6 +558,7 @@ public:
 	bool UpdateJointHover(const swVector3& Start, const swVector3& End);
 	void AddJointHighlight(swScene* Scene, const swMatrix44& Transform) const;
 	void AddHoverOutline(swScene* Scene, const swMatrix44& Transform, std::vector<const swPart*> Chain) const;
+	void AddPartsHoverOutline(swScene* Scene, const swMatrix44& Transform, const std::vector<const swPart*>& Parts) const;
 	void SetJointAxisAction(swPart* Part, int Axis);
 	void SetJointLockAction(swPart* Part, size_t Index, bool Locked);
 	bool IsJointLocked() const;
@@ -745,6 +746,7 @@ public:
 	void InsertLightToolClicked(const swVector3& Position, swLightType LightType);
 	void UpdateMoveTool(const swVector3& Distance, bool AllowRelative, bool AlternateButtonDrag);
 	void UpdateFreeMoveTool(swPart* MousePart, const swMatrix44& StartTransform, const swMatrix44& NewTransform, bool IsConnection, bool AlternateButtonDrag);
+	void ConnectSelectedObjects(swPart* Part, const swMatrix44& NewTransform);
 
 	// Moves the focused control point.
 	void UpdateControlPointDragTool(swPart* Part, const swVector3& Position, const swVector3* Point = nullptr);

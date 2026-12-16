@@ -29,6 +29,8 @@ private slots:
 	void ConnectivityConnectsSeatedShapes();
 	void ConnectivityMarksNearbyOpenEnds();
 	void ConnectivitySnapsDraggedParts();
+	void ConnectivitySeatsPickedEnds();
+	void ConnectivityDragsIntoChosenSide();
 	void POVRayRendersExport();
 	void TranslucentImagesKeepColor_data();
 	void TranslucentImagesKeepColor();

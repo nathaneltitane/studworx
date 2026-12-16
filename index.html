@@ -229,17 +229,17 @@
 			</ul>
 
 			<div class="gallery scroll">
-				<figure class="gallery-figure" style="--width-image: 1183; --height-image: 40">
+				<figure class="gallery-figure" style="--width-image: 1214; --height-image: 40">
 					<button class="shot" data-full="resources/images/toolbars-widget-toolbars.png" aria-label="Enlarge Standard, Tools and Time toolbars">
-						<img class="shot-image" src="resources/images/toolbars-widget-toolbars.png" alt="Standard, Tools and Time toolbars" width="1183" height="40" loading="lazy">
+						<img class="shot-image" src="resources/images/toolbars-widget-toolbars.png" alt="Standard, Tools and Time toolbars" width="1214" height="40" loading="lazy">
 					</button>
 
 					<figcaption class="gallery-caption">Standard, Tools and Time toolbars</figcaption>
 				</figure>
 
-				<figure class="gallery-figure" style="--width-image: 572; --height-image: 40">
+				<figure class="gallery-figure" style="--width-image: 603; --height-image: 40">
 					<button class="shot" data-full="resources/images/toolbars-widget-tools.png" aria-label="Enlarge Tools toolbar">
-						<img class="shot-image" src="resources/images/toolbars-widget-tools.png" alt="Tools toolbar" width="572" height="40" loading="lazy">
+						<img class="shot-image" src="resources/images/toolbars-widget-tools.png" alt="Tools toolbar" width="603" height="40" loading="lazy">
 					</button>
 
 					<figcaption class="gallery-caption">Tools toolbar</figcaption>
@@ -672,6 +672,14 @@
 
 					<figcaption class="gallery-caption">Connection Points</figcaption>
 				</figure>
+
+				<figure class="gallery-figure" style="--width-image: 1400; --height-image: 1400">
+					<button class="shot" data-full="resources/images/modeling-feature-vector-connection.png" aria-label="Enlarge Vector Connection">
+						<img class="shot-image" src="resources/images/modeling-feature-vector-connection.png" alt="Vector Connection" width="1400" height="1400" loading="lazy">
+					</button>
+
+					<figcaption class="gallery-caption">Vector Connection</figcaption>
+				</figure>
 			</div>
 
 			<div class="gallery three">
@@ -692,9 +700,10 @@
 			</div>
 
 			<ul class="points">
-				<li class="point"><b class="point-strong">Part connections.</b> With the LDCad shadow library, which StudWorx downloads for you, parts know their studs, holes, axles, clips and hinges. Snap to Connections seats a dragged part on the nearest matching connection, turning it to fit side studs and meshing hinge fingers; hold Alt to move it freely. Joint on Snap turns a submodel snapped on a pin into a hinge right away.</li>
-				<li class="point"><b class="point-strong">Explode.</b> The Explode panel pulls parts apart to show how they fit: each one slides out along the stud or pin that holds it, by as much as you set, with optional lines showing <a class="section-link" href="#where">where</a> it came from. Submodels spread too, Collapse or Undo puts everything back, and Save Copy keeps the exploded model as its own file.</li>
-				<li class="point"><b class="point-strong">Rotation snap.</b> Parts turn in <a class="section-link" href="#steps">steps</a> you choose, from 1 to 180 degrees or a custom angle, so they line up neatly, and the view can turn in the same steps. Turns always land exactly on square angles, so later moves keep whole coordinates.</li>
+				<li class="point"><b class="point-strong">Part connections.</b> With the LDCad shadow library, which StudWorx downloads for you, parts know their studs, holes, axles, clips and hinges. Snap to Connections seats a dragged part on the nearest matching connection, turning it to fit side studs and meshing hinge fingers; hold Alt to move it freely. Connection Side chooses which way it goes in, see below. Joint on Snap turns a submodel snapped on a pin into a hinge right away.</li>
+				<li class="point"><b class="point-strong">Vector Connection.</b> Click a stud or socket on the part to move, then the one it goes into: a line joins the two picks, only connections that fit light up, and the part shows <a class="section-link" href="#where">where</a> it will seat. Right-click, Enter or a double click connects it, the arrow keys turn it a quarter turn first, and Esc <a class="section-link" href="#steps">steps</a> back. A pin goes into either side of a through hole. The line has its own color in <a class="section-link" href="#preferences">Preferences</a>.</li>
+				<li class="point"><b class="point-strong">Explode.</b> The Explode panel pulls parts apart to show how they fit: each one slides out along the stud or pin that holds it, by as much as you set, with optional lines showing where it came from. Submodels spread too, Collapse or Undo puts everything back, and Save Copy keeps the exploded model as its own file.</li>
+				<li class="point"><b class="point-strong">Rotation snap.</b> Parts turn in steps you choose, from 1 to 180 degrees or a custom angle, so they line up neatly, and the view can turn in the same steps. Turns always land exactly on square angles, so later moves keep whole coordinates.</li>
 				<li class="point"><b class="point-strong">Flex Path.</b> Hoses, cables and other flexible parts bend along points you drag, and never stretch past their real length. Drag an end onto a connection and it clicks into place, and other parts can snap onto the ends.</li>
 				<li class="point"><b class="point-strong">Transforms.</b> Move and rotate the selection in model coordinates or relative to the focused part, and turn several parts together or each around its own pivot. The Transform toolbar takes exact values.</li>
 				<li class="point"><b class="point-strong">Find and Replace.</b> A bar over the view finds parts by shape, color or both, steps through or selects the matches, and replaces their color or part, in submodels too if you want.</li>
@@ -757,6 +766,25 @@
 					<figcaption class="gallery-caption">Edit Groups</figcaption>
 				</figure>
 			</div>
+
+			<h3 class="section-subtitle">Connection Side</h3>
+			<p class="section-paragraph">Preferences &gt; Editing &gt; Connection Side, also in the Movement Snap menu and the view gear menu, chooses which way a dragged part goes into a connection. Vector Connection keeps its own picks and ignores it.</p>
+
+			<div class="table">
+				<table class="table-grid">
+					<thead class="table-head">
+						<tr class="table-row"><th class="table-heading">Choice</th><th class="table-heading">What happens when you drag</th><th class="table-heading">Good for</th></tr>
+					</thead>
+
+					<tbody class="table-body">
+						<tr class="table-row"><td class="table-cell">Grab and Pointer (default)</td><td class="table-cell">The end you grab is the end that goes in, and the opening nearest the pointer is where it goes in. The two face each other and the part turns to fit, so a through hole takes the part from whichever side you point at.</td><td class="table-cell">Pins, axles and bars in Technic beams, doing exactly what your hand shows. The same rule as Vector Connection.</td></tr>
+						<tr class="table-row"><td class="table-cell">Least Turn</td><td class="table-cell">The part stays as close as it can to how you hold it, and goes into whichever side of a through hole needs the smaller turn. Where you grab decides which shape seats, not which end.</td><td class="table-cell">Placing many parts quickly without them flipping, like rows of pins already facing the right way.</td></tr>
+						<tr class="table-row"><td class="table-cell">Front Only</td><td class="table-cell">The part always lines up with the direction the target shape is written in, so a through hole only takes parts from its front.</td><td class="table-cell">Keeping the old behavior, or comparing results.</td></tr>
+					</tbody>
+				</table>
+			</div>
+
+			<p class="section-paragraph">Alt still moves freely, parts still turn in quarter turns, and Joint on Snap works with every choice.</p>
 		</section>
 
 		<section id="tools" class="section reveal">
@@ -786,7 +814,7 @@
 			</div>
 
 			<ul class="points">
-				<li class="point"><b class="point-strong">Edit tools.</b> Insert adds the part chosen in the Parts panel, Select picks objects, with Ctrl or a drag for several, Move and Rotate change the selection, Erase removes what you click, Paint colors a part, and Color Picker takes a part&#x27;s color.</li>
+				<li class="point"><b class="point-strong">Edit tools.</b> Insert adds the part chosen in the Parts panel, Select picks objects, with Ctrl or a drag for several, Move and Rotate change the selection, Vector Connection joins a picked stud or socket to another, Erase removes what you click, Paint colors a part, and Color Picker takes a part&#x27;s color.</li>
 				<li class="point"><b class="point-strong">Cancel Action.</b> Esc <a class="section-link" href="#steps">steps</a> back one layer per press: it closes the find bar, cancels a pick, clears the selection, then leaves joint mode, removes the cutaway, and steps out of a submodel edited in place.</li>
 				<li class="point"><b class="point-strong">Exit Mode.</b> Ctrl+Shift+W exits one mode per press, innermost first: a pick, joint mode, the cutaway, then a submodel edited in place. It leaves the selection alone.</li>
 				<li class="point"><b class="point-strong">Lights.</b> Point Light, Spotlight, Directional Light and Area Light tools place lights in the model, with named properties and units, saved in the model file.</li>
@@ -2284,7 +2312,7 @@
 				<h2 class="section-title">WHERE IS IT? // EVERY COMMAND AND ITS MENU</h2>
 			</header>
 
-			<p class="lead">Where to find each of the 417 commands: the menu bar, the <a class="section-link" href="#toolbars">toolbars</a>, the panel gear buttons and every right click menu, with its shortcut. Type part of a command name to find it.</p>
+			<p class="lead">Where to find each of the 421 commands: the menu bar, the <a class="section-link" href="#toolbars">toolbars</a>, the panel gear buttons and every right click menu, with its shortcut. Type part of a command name to find it.</p>
 
 			<div class="search-tools">
 				<input id="menus-search" class="search search-input" type="search" placeholder="Search commands" aria-label="Search commands">
@@ -2299,7 +2327,7 @@
 				<h2 class="section-title">HELP // EVERY &quot;WHAT&#x27;S THIS?&quot; ENTRY</h2>
 			</header>
 
-			<p class="lead">The same help the app shows from Help &gt; &quot;What&#x27;s This?&quot;, the title bar question mark or F1: 488 entries for every menu command, panel and dialog. Search them, or pick an area.</p>
+			<p class="lead">The same help the app shows from Help &gt; &quot;What&#x27;s This?&quot;, the title bar question mark or F1: 492 entries for every menu command, panel and dialog. Search them, or pick an area.</p>
 
 			<div class="search-tools">
 				<input id="search" class="search-input" type="search" placeholder="Search help" aria-label="Search help">
@@ -2381,10 +2409,23 @@ studworx/tools/studworx-install [prefix] [build directory]</code></pre>
 			<p class="lead">The latest release notices from the StudWorx repository.</p>
 
 			<details class="notice" open>
+				<summary class="notice-date">2026-12-15</summary>
+
+				<ul class="notice-list">
+					<li class="notice-item"><a class="section-link" href="#tools">Tools</a>: a new Vector Connection tool (Shift+C) joins a picked stud, socket, pin, hole, clip, bar, ball or hinge to the one it goes into on another part: a line shows the two picks, only fitting connections light up, the part shows <a class="section-link" href="#where">where</a> it will seat, and right-click, Enter or a double click seats it, with the arrow keys turning it first and Esc stepping back</li>
+					<li class="notice-item">Part connections: a pin or bar can seat in a through hole from either side, with Vector Connection or by dragging, and parts put in that way count as connected</li>
+					<li class="notice-item"><a class="section-link" href="#preferences">Preferences</a>: a Vector Connection color under <a class="section-link" href="#steps">Steps</a> and Highlighting sets the color of the line and its picks</li>
+					<li class="notice-item">Dragging: a new Connection Side setting chooses which way a dragged part goes in: Grab and Pointer, the new default, seats the end you grab in the opening under the pointer, so a pin goes into either side of a through hole; Least Turn keeps the part as you hold it; Front Only is the old behavior</li>
+					<li class="notice-item">Preferences: Editing now lists Insert First Part at Origin, then Use Part Connections with Show Connection Points and the new Connection Side set in under it and greyed out while it is off, then Insert Color and Fixed Direction Keys</li>
+					<li class="notice-item">Menus: Connection Side is in the Movement Snap menu under Joint on Snap and in the view gear menu, where Insert First Part at Origin now comes first to match Preferences</li>
+				</ul>
+			</details>
+
+			<details class="notice">
 				<summary class="notice-date">2026-11-29</summary>
 
 				<ul class="notice-list">
-					<li class="notice-item"><a class="section-link" href="#tools">Tools</a>: Move, Rotate, Pan and every other tool act only while the mouse button is held and once the mouse moves, so a click never shifts selected parts</li>
+					<li class="notice-item">Tools: Move, Rotate, Pan and every other tool act only while the mouse button is held and once the mouse moves, so a click never shifts selected parts</li>
 					<li class="notice-item">Submodels: deleting a part inside an opened submodel no longer closes StudWorx</li>
 					<li class="notice-item">Model <a class="section-link" href="#files">files</a>: a lone 0 line follows the publication details, so they stand apart from the rest of the header</li>
 					<li class="notice-item">Command line: --flatten writes the whole model again, also when it has no submodels to flatten</li>
@@ -2405,7 +2446,7 @@ studworx/tools/studworx-install [prefix] [build directory]</code></pre>
 				<ul class="notice-list">
 					<li class="notice-item"><a class="section-link" href="#instructions">Instructions</a>: images linked with ./ are found next to the model file, or from the folder StudWorx was started in</li>
 					<li class="notice-item">Properties: a Case row on the Summary tab turns every publication field UPPERCASE, lowercase, Sentence case or Title Case</li>
-					<li class="notice-item">File managers: hovering a model in Dolphin spins it around in 5 degree <a class="section-link" href="#steps">steps</a>, sharp even at the largest icon size, and the Information panel shows its title, author and how many parts, steps and <a class="section-link" href="#models">models</a> it has; <a class="section-link" href="#preferences">Preferences</a> &gt; Files &gt; File Manager Previews keeps it still instead</li>
+					<li class="notice-item">File managers: hovering a model in Dolphin spins it around in 5 degree steps, sharp even at the largest icon size, and the Information panel shows its title, author and how many parts, steps and <a class="section-link" href="#models">models</a> it has; Preferences &gt; Files &gt; File Manager Previews keeps it still instead</li>
 					<li class="notice-item">Command line: <code class="notice-code">--camera-orbit</code> sets the camera angles around the model center at one distance, so pictures at every angle keep the same center and size</li>
 					<li class="notice-item">Animated GIF: turntables always circle the center at one distance, also with Current View and Next Step, so the model never drifts or zooms</li>
 				</ul>
@@ -2454,62 +2495,6 @@ studworx/tools/studworx-install [prefix] [build directory]</code></pre>
 					<li class="notice-item">Instructions: the Author shows only the Summary author, and the file properties of every instructions setting start with their scope, like COVER FRONT TITLE_FONT or STEP NUMBER_FONT, the old names are no longer read</li>
 					<li class="notice-item">Instructions: templates keep the notices of the covers, bands and watermark, and a model applying one shows them</li>
 					<li class="notice-item">Instructions: texts fill in %title, %author, %id, %version, %date, %url, %contact, %copyright, %notice, %size, %weight and %comments from the model, and the Publication URL shows the model URL by default</li>
-				</ul>
-			</details>
-
-			<details class="notice">
-				<summary class="notice-date">2026-11-23</summary>
-
-				<ul class="notice-list">
-					<li class="notice-item">Instructions: the final model, step areas, bands and watermark are boxes with margin, padding, border, corner radius and background like every other element</li>
-					<li class="notice-item">Instructions: bands now start at the paper edge, not inside the page margins</li>
-					<li class="notice-item">Instructions: Reserve Space only moves the page content when a band reaches past the margin</li>
-					<li class="notice-item">Instructions: the model keeps its own page size, margins and units, opening it no longer brings back the default paper</li>
-					<li class="notice-item">Instructions: Header and Footer, Left Band and Right Band each have their own properties, clicking a band opens its group</li>
-					<li class="notice-item">Instructions: On This Page Only keeps a band on the current page and clears it from the other pages</li>
-					<li class="notice-item">Instructions: Delete hides a selected title, cover <a class="section-link" href="#image">image</a>, part count, step number, parts list or page number and resets its position</li>
-					<li class="notice-item">Instructions: Show Title and Show Model Image turn the cover title and the finished model on and off</li>
-					<li class="notice-item">Instructions: the Publication group shows the title, author, product ID, version, publication date, URL, contact, copyright, notice, measurements, weight and comments on the front or back cover, each with its own font, color, placement and box, empty texts show the model properties</li>
-					<li class="notice-item">Instructions: images grow to 500 percent of the page width and can run past the paper edge</li>
-					<li class="notice-item">Instructions: pointers can be a line, an L, Z or U shape with rounded bends, or a callout wedge, end in an arrow, a dot or a hollow dot, and their bend and reach are dragged on the page</li>
-					<li class="notice-item">Instructions: titles, part counts, step and page numbers and notices line up left, centered or right and top, middle or bottom in a box sized with Edit Size</li>
-					<li class="notice-item">Instructions: Show Final Model Page closes the main model steps with a page showing the finished model, on by default</li>
-					<li class="notice-item">Instructions: the Pages panel names each page after its submodel and marks the assembly pages</li>
-					<li class="notice-item">Instructions: arrow keys move the selection by one grid division, Shift by a whole grid unit, and Reset Position puts a dragged element back on its placement</li>
-					<li class="notice-item">Instructions: a click only selects, an element moves and the pointer changes only once the mouse moves with the button held</li>
-					<li class="notice-item">Instructions: the Properties panel keeps one width, selecting an element no longer shifts or resizes the page</li>
-					<li class="notice-item">Instructions: boxes with a background color no longer show a faint line around the parts list or <a class="section-link" href="#where">where</a> they overlap</li>
-					<li class="notice-item">Preferences: units like px, s, studs and plates sit in a label beside their field, like the page units</li>
-					<li class="notice-item">Instructions: Blank Page Background colors every blank page, the inserted ones and those after the cover and before the bill of materials</li>
-					<li class="notice-item">Instructions: the parts list quantities have their own box, margin, padding, border, corners and background, and stay selected when placed</li>
-					<li class="notice-item">Instructions: band settings grey out while the band is hidden</li>
-					<li class="notice-item">Instructions: the parts list thumbnail fill is one shared fill out to the border, following rounded corners</li>
-					<li class="notice-item">Instructions: box backgrounds fill inside the border with the margin left clear outside, the same for every element</li>
-					<li class="notice-item">Instructions: Model Size is a length in page units, greyed while Fit Model to Box is on</li>
-					<li class="notice-item">Instructions: every element takes clicks and selection only on what it draws, and clicking a divider, a step area or the final model frame opens its properties</li>
-					<li class="notice-item">Instructions: dividers, pointer lines and the final model frame snap to whole screen pixels like box borders, so equal widths draw equal</li>
-					<li class="notice-item">Steps: Add Step View saves the view turned with the view cube into the current step as a ROTSTEP line, absolute, relative or default as picked beside it, absolute by default</li>
-					<li class="notice-item">Steps panel: a step view row always shows its angles and mode, and an end line reads View: 0, 0, 0 relative [default]</li>
-					<li class="notice-item">Steps: step <a class="section-link" href="#views">views</a> taken from the model view are no longer mirrored, the saved angles turn back to exactly the view shown, relative ones included</li>
-					<li class="notice-item">Preferences: End Step Views, on by default, saves an end line in the next step whenever a step view is saved, so a view turns only its own step, and removing the step view removes that end line too</li>
-					<li class="notice-item">Step view dialog: Absolute, Relative or Default, absolute angles from the world zero (the front view) or relative angles from the home view, filled in from the model view and free to change, Default ends a carried view like MLCAD ROTSTEP END; older added step views still load and stay as they are</li>
-					<li class="notice-item">Instructions: Lock to Home View draws every model from the home view, a step view still wins, and pages redraw as soon as the model view turns</li>
-					<li class="notice-item">Instructions: clicking a blank spot of a page opens the properties of that page, the cover, step, bill of materials or blank page settings</li>
-					<li class="notice-item">Instructions: a scaled up cover image no longer covers the cover texts</li>
-					<li class="notice-item">Command line: --export-pdf prints the instruction pages to a PDF file on the page setup paper</li>
-					<li class="notice-item">Command line: --export-pages saves each instruction page as a PNG picture at the page setup size</li>
-					<li class="notice-item">Instructions: the bill of materials has its own title, parts list, quantity and part count settings and boxes, so changing it no longer changes the step pages; older files start from the step values</li>
-					<li class="notice-item">Instructions: Show Final Model leaves out the separate final model page and adds no page after a full last page, the final model background takes the Page Background color, submodel pages included, until you pick your own</li>
-					<li class="notice-item">Instructions: two buttons beside the page number show two pages at once, side by side or one above the other, pages 1 and 2, 3 and 4 and so on, and clicking the other page edits it</li>
-					<li class="notice-item">Instructions: Assembly Background in the Page section colors the pages where two or more models come together, clear follows the page as before</li>
-					<li class="notice-item">Instructions: a main model step placing only a just finished submodel gets no page, its final model already shows it</li>
-					<li class="notice-item">Instructions: At Final Model in the Divider section leaves out the lines along the final model box</li>
-					<li class="notice-item">Instructions: the page of the finished main model is listed as Completion, and Completion Background in the Page section colors its own page, or only its box on a steps page, the Completion box in the Box section has its own margin, padding, border and background</li>
-					<li class="notice-item">Instructions: the mouse wheel over the page runs through the pages, two at a time when two pages show</li>
-					<li class="notice-item">Instructions: Reserve Parts Area in the Parts List section keeps a strip of each step for the parts list and step number, the model fits in the rest</li>
-					<li class="notice-item">Instructions: Show Boundaries in the gear menu outlines the outer edge, margin and padding, or every edge of each element in thin red lines, and Layout Areas outlines the content and step areas, parts strips and dividers in blue, the edge, border and layout colors follow the axis colors and change in Preferences, on both pages of a spread, on screen only</li>
-					<li class="notice-item">Window titles: a space before the unsaved changes asterisk, like KDE apps</li>
-					<li class="notice-item">Command line: --resave &lt;outfile.ldr&gt; loads the instruction settings and saves the model, to check how older files load</li>
 				</ul>
 			</details>
 
@@ -2836,8 +2821,11 @@ studworx/tools/studworx-install [prefix] [build directory]</code></pre>
 				{"group":"Edit Menu","title":"Select Adjacent Parts","paragraphs":["Add every visible part connected directly to a selected part by a stud, anti stud, hole, axle or bar. Repeat to grow the selection one part further each time. Connections come from the LDCad shadow library set as Part Connections in Preferences, parts without shadow data never connect."]},
 				{"group":"Edit Menu","title":"Select Connected Parts","paragraphs":["Add every visible part connected to a selected part, directly or through other parts, by a stud, anti stud, hole, axle or bar. Use it to pick up a whole assembly from one of its parts. Connections come from the LDCad shadow library set as Part Connections in Preferences, parts without shadow data never connect."]},
 				{"group":"Edit Menu","title":"Part Connections","paragraphs":["Use the connection shapes of the LDCad shadow library to find connected parts, for Select Connected Parts, joints and Explode. The shadow library folder is chosen in Preferences."]},
-				{"group":"Edit Menu","title":"Snap to Connections","paragraphs":["While a part is dragged or inserted over another part, seat it on the nearest matching stud, anti stud, hole, axle or bar under the pointer, turned in quarter turns to fit. Hold Alt for a free move. Works while Part Connections is on."]},
+				{"group":"Edit Menu","title":"Snap to Connections","paragraphs":["While a part is dragged or inserted over another part, seat it on the nearest matching stud, anti stud, hole, axle or bar under the pointer, turned in quarter turns to fit. Hold Alt for a free move. Connection Side in Preferences > Editing chooses which way the part goes in. Works while Part Connections is on."]},
 				{"group":"Edit Menu","title":"Joint on Snap","paragraphs":["When a dragged submodel snaps onto another part through round connections on a single axis, like a pin in a hole or a bar in a clip, set a hinge joint on it there, ready to turn. Works while Snap to Connections is on."]},
+				{"group":"Edit Menu","title":"Grab and Pointer","paragraphs":["The end you grab is the end that goes in, and the opening nearest the pointer is where it goes in. The two face each other and the part turns to fit, so a through hole takes the part from whichever side you point at. Good for pins, axles and bars in Technic beams."]},
+				{"group":"Edit Menu","title":"Least Turn","paragraphs":["The part stays as close as it can to how you hold it, and goes into whichever side of a through hole needs the smaller turn. Where you grab decides which shape seats, not which end. Good for placing many parts quickly without flipping them."]},
+				{"group":"Edit Menu","title":"Front Only","paragraphs":["The part always lines up with the direction the target shape is written in, so a through hole only takes parts from its front. This is how dragging worked before Connection Side."]},
 				{"group":"Edit Menu","title":"Select by Name","paragraphs":["Open a checklist of every object in the model and select them by name, with All, None and Invert."]},
 				{"group":"Edit Menu","title":"Single Selection","paragraphs":["A click selects only the part under the pointer."]},
 				{"group":"Edit Menu","title":"Part Selection","paragraphs":["A click selects every part of the same type as the one under the pointer."]},
@@ -2870,6 +2858,7 @@ studworx/tools/studworx-install [prefix] [build directory]</code></pre>
 				{"group":"Tools","title":"Select Tool","paragraphs":["Pick objects in the model view or drag a selection rectangle. Selection Mode controls whether matching part types or colors are included. The focused object provides the reference for relative transforms."]},
 				{"group":"Tools","title":"Move Tool","paragraphs":["Select the objects to move, then drag in the model view. Use the manipulator to constrain movement to an axis or plane. Movement Snap sets the increments, and Transform Options selects the coordinate reference."]},
 				{"group":"Tools","title":"Rotate Tool","paragraphs":["Select objects, then drag a rotation handle in the model view. Rotation Snap sets the angle increments. Transform Options chooses relative or model axes and whether parts rotate together or separately."]},
+				{"group":"Tools","title":"Vector Connection Tool","paragraphs":["Click a stud, socket, pin, hole, bar, clip, ball or hinge on the part to move, then click the connection it goes into on another part. A line shows the pick and the part shows where it will seat. Right-click, Enter or a double click on the target seats it, as one undo step, with the selected parts moving together when the picked part is selected. The Left and Right arrow keys turn the part a quarter turn about the connection before it seats, and Esc drops the target, then the first pick. Only the connections that fit the first pick light up, and a hole open at both ends takes a part from either side. Parts need the shadow library, set in Preferences."]},
 				{"group":"Tools","title":"Erase Tool","paragraphs":["Use this tool to remove objects by clicking them in the model view. This is different from deleting the current selection as a single command. Undo restores an object removed by the tool."]},
 				{"group":"Tools","title":"Paint Tool","paragraphs":["Choose the replacement color in the Colors dock, then click parts in the model view to recolor them. To recolor the current selection together, use the color button above the swatches."]},
 				{"group":"Tools","title":"Joints Tool","paragraphs":["Drag a submodel that has a joint to turn it. Hinges turn about their axis with the horizontal drag, balls turn about the screen up and right directions. Rotation Snap sets the steps and one drag is one undo step. Use Part > Joint > Set Joint to give a submodel a joint."]},
@@ -3163,6 +3152,9 @@ studworx/tools/studworx-install [prefix] [build directory]</code></pre>
 				{"command":"Z 8 Bricks","shortcut":"Alt+9","paths":["Edit > Movement Snap > Snap Z","Standard toolbar > Movement Snap > Snap Z"]},
 				{"command":"Snap to Connections","shortcut":"","paths":["Edit > Movement Snap","Standard toolbar > Movement Snap"]},
 				{"command":"Joint on Snap","shortcut":"","paths":["Edit > Movement Snap","Standard toolbar > Movement Snap"]},
+				{"command":"Grab and Pointer","shortcut":"","paths":["Edit > Movement Snap > Connection Side","Standard toolbar > Movement Snap > Connection Side","Model View Options > Connection Side"]},
+				{"command":"Least Turn","shortcut":"","paths":["Edit > Movement Snap > Connection Side","Standard toolbar > Movement Snap > Connection Side","Model View Options > Connection Side"]},
+				{"command":"Front Only","shortcut":"","paths":["Edit > Movement Snap > Connection Side","Standard toolbar > Movement Snap > Connection Side","Model View Options > Connection Side"]},
 				{"command":"Rotation Snap","shortcut":"Alt+R","paths":["Edit > Rotation Snap","Standard toolbar > Rotation Snap"]},
 				{"command":"No Rotation Snap","shortcut":"Ctrl+0","paths":["Edit > Rotation Snap","Standard toolbar > Rotation Snap"]},
 				{"command":"1 Degree","shortcut":"Ctrl+1","paths":["Edit > Rotation Snap","Standard toolbar > Rotation Snap"]},
@@ -3185,6 +3177,7 @@ studworx/tools/studworx-install [prefix] [build directory]</code></pre>
 				{"command":"Select","shortcut":"Shift+S","paths":["Edit > Tools","Tools toolbar","Right click the model view > Tools"]},
 				{"command":"Move","shortcut":"Shift+M","paths":["Edit > Tools","Tools toolbar","Right click the model view > Tools"]},
 				{"command":"Rotate","shortcut":"Shift+R","paths":["Edit > Tools","Tools toolbar","Right click the model view > Tools"]},
+				{"command":"Vector Connection","shortcut":"Shift+C","paths":["Edit > Tools","Tools toolbar","Right click the model view > Tools"]},
 				{"command":"Joints","shortcut":"Shift+J","paths":["Edit > Tools","Tools toolbar","Right click the model view > Tools"]},
 				{"command":"Erase","shortcut":"Shift+E","paths":["Edit > Tools","Tools toolbar","Right click the model view > Tools"]},
 				{"command":"Paint","shortcut":"P","paths":["Edit > Tools","Tools toolbar","Right click the model view > Tools"]},
@@ -3343,9 +3336,9 @@ studworx/tools/studworx-install [prefix] [build directory]</code></pre>
 				{"command":"X Axis Line","shortcut":"","paths":["Model View Options > Grid"]},
 				{"command":"Y Axis Line","shortcut":"","paths":["Model View Options > Grid"]},
 				{"command":"Z Axis Line","shortcut":"","paths":["Model View Options > Grid"]},
+				{"command":"Insert First Part at Origin","shortcut":"","paths":["Model View Options"]},
 				{"command":"Part Connections","shortcut":"Ctrl+Alt+Shift+C","paths":["Model View Options"]},
 				{"command":"Connection Points","shortcut":"","paths":["Model View Options"]},
-				{"command":"Insert First Part at Origin","shortcut":"","paths":["Model View Options"]},
 				{"command":"Mesh Detail Control","shortcut":"","paths":["Model View Options"]},
 				{"command":"Set Current Step","shortcut":"","paths":["Right click Steps panel"]},
 				{"command":"Insert Step Before","shortcut":"","paths":["Right click Steps panel"]},

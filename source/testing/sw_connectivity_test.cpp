@@ -451,3 +451,164 @@ void swTests::ConnectivitySnapsDraggedParts()
 	QVERIFY(swDot(swMultiply30(swVector3(0.0f, 0.0f, 1.0f), Snap.Frame), StudUp) > 0.99f);
 	QVERIFY(swConnectivity::AreConnected(StudsEverywhere, Snap.Transform, SideHole, swMatrix44Identity()));
 }
+
+void swTests::ConnectivitySeatsPickedEnds()
+{
+	// A shape turned end over end keeps its place: its far end lands where its near end was.
+	const std::vector<swConnectionCylinder> Plate = MakePlate(2, 2);
+	const swConnectionCylinder* Stud = FindShape(Plate, swConnectionGender::Male, 6.0f);
+	const swMatrix44 StudFrame = swMatrix44LDrawToStudWorx(Stud->Transform);
+	const swMatrix44 TurnedFrame = swConnectivity::GetReversedFrame(*Stud, StudFrame);
+	const swConnectionCylinder Turned = swConnectivity::GetReversed(*Stud);
+
+	QVERIFY(swLength(swMultiply31(swVector3(0.0f, 0.0f, 0.0f), TurnedFrame) - swMultiply31(swVector3(0.0f, 0.0f, Stud->GetLength()), StudFrame)) < 0.001f);
+	QVERIFY(swDot(swMultiply30(swVector3(0.0f, 0.0f, 1.0f), TurnedFrame), swMultiply30(swVector3(0.0f, 0.0f, 1.0f), StudFrame)) < -0.999f);
+	QCOMPARE(Turned.ClosedStart, Stud->ClosedEnd);
+	QCOMPARE(Turned.ClosedEnd, Stud->ClosedStart);
+
+	// The anti stud picked under a 1x2 brick far away seats on the picked plate stud.
+	const std::vector<swConnectionCylinder> Brick = MakeBrick1x2();
+	const swConnectionShapes PlateShapes = { { &Plate, swMatrix44Identity() } };
+	const swConnectionShapes BrickShapes = { { &Brick, swMatrix44Identity() } };
+	const auto IsFemale = [](const swConnectionEnd& End) { return End.Marker.Gender == swConnectionGender::Female; };
+	const auto IsMale = [](const swConnectionEnd& End) { return End.Marker.Gender == swConnectionGender::Male; };
+	swConnectionEnd BrickEnd, PlateEnd;
+	swConnectionSnap Snap;
+	swMatrix44 Away = swMatrix44RotationZ(0.3f);
+	Away.SetTranslation(swVector3(200.0f, -150.0f, 90.0f));
+
+	QVERIFY(swConnectivity::FindEnd(BrickShapes, swVector3LDrawToStudWorx(swVector3(10.0f, 24.0f, 0.0f)), 20.0f, BrickEnd, IsFemale));
+	QVERIFY(BrickEnd.Marker.Gender == swConnectionGender::Female && !BrickEnd.Marker.TwoSided);
+	QVERIFY(swConnectivity::FindEnd(PlateShapes, swVector3LDrawToStudWorx(swVector3(10.0f, -4.0f, 10.0f)), 20.0f, PlateEnd, IsMale));
+	QVERIFY(!swConnectivity::FindEnd(PlateShapes, swVector3(500.0f, 0.0f, 0.0f), 20.0f, PlateEnd, IsMale));
+	QVERIFY(swConnectivity::FindEnd(PlateShapes, swVector3LDrawToStudWorx(swVector3(10.0f, -4.0f, 10.0f)), 20.0f, PlateEnd, IsMale));
+	QVERIFY(swConnectivity::SeatEnd(BrickShapes, Away, BrickEnd, PlateShapes, PlateEnd, 0, Snap));
+	QVERIFY(swConnectivity::AreConnected(Brick, Snap.Transform, Plate, swMatrix44Identity()));
+	QVERIFY(swLength(swMultiply31(BrickEnd.Marker.Position, Snap.Transform) - PlateEnd.Marker.Position) < 4.5f);
+
+	// A quarter turn more turns the brick about the stud and still seats it.
+	swConnectionSnap Turn;
+
+	QVERIFY(swConnectivity::SeatEnd(BrickShapes, Away, BrickEnd, PlateShapes, PlateEnd, 1, Turn));
+	QVERIFY(swConnectivity::AreConnected(Brick, Turn.Transform, Plate, swMatrix44Identity()));
+	QVERIFY(fabsf(swDot(swMultiply30(swVector3(1.0f, 0.0f, 0.0f), Turn.Transform), swMultiply30(swVector3(1.0f, 0.0f, 0.0f), Snap.Transform))) < 0.001f);
+
+	// Two studs never seat together.
+	swConnectionEnd BrickStud;
+
+	QVERIFY(swConnectivity::FindEnd(BrickShapes, swVector3LDrawToStudWorx(swVector3(10.0f, -4.0f, 0.0f)), 20.0f, BrickStud, IsMale));
+	QVERIFY(!swConnectivity::SeatEnd(BrickShapes, Away, BrickStud, PlateShapes, PlateEnd, 0, Snap));
+	QVERIFY(!Snap.Cylinder);
+
+	// A pin picked at its open end goes into whichever side of a through hole was picked, and
+	// counts as connected from either side.
+	const std::vector<swConnectionCylinder> Hole = MakePart({ "0 !LDCAD SNAP_CYL [gender=F] [caps=none] [secs=R 4 20] [center=true]" });
+	const std::vector<swConnectionCylinder> Pin = MakePart({ "0 !LDCAD SNAP_CYL [gender=M] [caps=one] [secs=R 4 10]" });
+	const swConnectionShapes HoleShapes = { { &Hole, swMatrix44Identity() } };
+	const swConnectionShapes PinShapes = { { &Pin, swMatrix44Identity() } };
+	swConnectionEnd PinEnd;
+
+	QVERIFY(swConnectivity::FindEnd(PinShapes, swMultiply31(swVector3(0.0f, 0.0f, 0.0f), swMatrix44LDrawToStudWorx(Pin[0].Transform)), 40.0f, PinEnd));
+	QVERIFY(!PinEnd.Marker.TwoSided);
+
+	for (const float Side : { -1.0f, 1.0f })
+	{
+		const swVector3 HoleAxis = swNormalize(swMultiply30(swVector3(0.0f, 0.0f, 1.0f), swMatrix44LDrawToStudWorx(Hole[0].Transform)));
+		swConnectionEnd HoleEnd;
+
+		QVERIFY(swConnectivity::FindEnd(HoleShapes, HoleAxis * (10.0f * Side), 5.0f, HoleEnd));
+		QVERIFY(swConnectivity::SeatEnd(PinShapes, Away, PinEnd, HoleShapes, HoleEnd, 0, Snap));
+		QVERIFY(swConnectivity::AreConnected(Pin, Snap.Transform, Hole, swMatrix44Identity()));
+
+		// the pin body stays outside the picked opening
+		const swVector3 PinAxis = swNormalize(swMultiply30(swVector3(0.0f, 0.0f, 1.0f), swMultiply(swMatrix44LDrawToStudWorx(Pin[0].Transform), Snap.Transform)));
+		QVERIFY(swDot(PinEnd.AtStart ? -PinAxis : PinAxis, HoleEnd.Marker.Direction) < -0.99f);
+	}
+}
+
+void swTests::ConnectivityDragsIntoChosenSide()
+{
+	// A pin dragged by its open end to either opening of a through hole.
+	const std::vector<swConnectionCylinder> Hole = MakePart({ "0 !LDCAD SNAP_CYL [gender=F] [caps=none] [secs=R 4 20] [center=true]" });
+	const std::vector<swConnectionCylinder> Pin = MakePart({ "0 !LDCAD SNAP_CYL [gender=M] [caps=one] [secs=R 4 10]" });
+	const swConnectionShapes HoleShapes = { { &Hole, swMatrix44Identity() } };
+	const swConnectionShapes PinShapes = { { &Pin, swMatrix44Identity() } };
+	const swMatrix44 PinFrame = swMatrix44LDrawToStudWorx(Pin[0].Transform);
+	const swVector3 HoleAxis = swNormalize(swMultiply30(swVector3(0.0f, 0.0f, 1.0f), swMatrix44LDrawToStudWorx(Hole[0].Transform)));
+	swConnectionEnd PinEnd;
+
+	QVERIFY(swConnectivity::FindEnd(PinShapes, PinFrame.GetTranslation(), 40.0f, PinEnd));
+
+	// the open end direction of the seated pin
+	const auto GetPinDirection = [&](const swMatrix44& Transform)
+	{
+		const swVector3 Axis = swNormalize(swMultiply30(swVector3(0.0f, 0.0f, 1.0f), swMultiply(PinFrame, Transform)));
+		return PinEnd.AtStart ? -Axis : Axis;
+	};
+
+	// held upright or turned over, just outside the opening pointed at
+	const auto Drag = [&](float Side, bool TurnedOver, swConnectionSide ConnectionSide, swConnectionSnap& Snap)
+	{
+		swMatrix44 Held = TurnedOver ? swMatrix44RotationX(SW_PI) : swMatrix44Identity();
+		Held.SetTranslation(HoleAxis * (Side * 25.0f));
+
+		return swConnectivity::FindSnap(PinShapes, Held, HoleShapes, HoleAxis * (Side * 10.0f), 20.0f, Snap, PinEnd.Marker.Position, ConnectionSide);
+	};
+
+	swConnectionSnap Snaps[2];
+
+	// grab and pointer: the grabbed end goes in at the opening pointed at, however the pin is held
+	for (const bool TurnedOver : { false, true })
+	{
+		for (int SideIndex = 0; SideIndex < 2; SideIndex++)
+		{
+			const float Side = SideIndex ? 1.0f : -1.0f;
+
+			QVERIFY(Drag(Side, TurnedOver, swConnectionSide::GrabAndPointer, Snaps[SideIndex]));
+			QVERIFY(swConnectivity::AreConnected(Pin, Snaps[SideIndex].Transform, Hole, swMatrix44Identity()));
+			QVERIFY(swDot(GetPinDirection(Snaps[SideIndex].Transform), HoleAxis * Side) < -0.99f);
+		}
+	}
+
+	// least turn: the pin keeps how it is held, whichever side it is dragged to
+	for (const bool TurnedOver : { false, true })
+	{
+		for (const float Side : { -1.0f, 1.0f })
+		{
+			const swMatrix44 Held = TurnedOver ? swMatrix44RotationX(SW_PI) : swMatrix44Identity();
+
+			QVERIFY(Drag(Side, TurnedOver, swConnectionSide::LeastTurn, Snaps[0]));
+			QVERIFY(swConnectivity::AreConnected(Pin, Snaps[0].Transform, Hole, swMatrix44Identity()));
+			QVERIFY(swDot(GetPinDirection(Snaps[0].Transform), GetPinDirection(Held)) > 0.99f);
+		}
+	}
+
+	// front only: the pin always lines up the same way, the old behavior
+	QVERIFY(Drag(-1.0f, false, swConnectionSide::FrontOnly, Snaps[0]));
+	QVERIFY(Drag(1.0f, true, swConnectionSide::FrontOnly, Snaps[1]));
+	QVERIFY(swDot(GetPinDirection(Snaps[0].Transform), GetPinDirection(Snaps[1].Transform)) > 0.99f);
+
+	// studs only fit one way, so a brick dragged onto a plate, grabbed or not, seats the same with every setting
+	const std::vector<swConnectionCylinder> Plate = MakePlate(6, 8);
+	const std::vector<swConnectionCylinder> Brick = MakeBrick1x2();
+	const swVector3 Point = swVector3LDrawToStudWorx(swVector3(-70.0f, 0.0f, -50.0f));
+	swMatrix44 Dragged = swMultiply(swMatrix44RotationX(0.2f), swMatrix44RotationZ(80.0f * SW_DEGREES_TO_RADIANS));
+	Dragged.SetTranslation(swVector3LDrawToStudWorx(swVector3(-66.0f, -30.0f, -38.0f)));
+
+	for (const std::optional<swVector3>& Grab : { std::optional<swVector3>(), std::optional<swVector3>(swVector3LDrawToStudWorx(swVector3(10.0f, 24.0f, 0.0f))) })
+	{
+		swConnectionSnap Front;
+
+		QVERIFY(swConnectivity::FindSnap({ { &Brick, swMatrix44Identity() } }, Dragged, { { &Plate, swMatrix44Identity() } }, Point, 20.0f, Front, Grab, swConnectionSide::FrontOnly));
+
+		for (const swConnectionSide Side : { swConnectionSide::GrabAndPointer, swConnectionSide::LeastTurn })
+		{
+			swConnectionSnap Snap;
+
+			QVERIFY(swConnectivity::FindSnap({ { &Brick, swMatrix44Identity() } }, Dragged, { { &Plate, swMatrix44Identity() } }, Point, 20.0f, Snap, Grab, Side));
+			QVERIFY(swConnectivity::AreConnected(Brick, Snap.Transform, Plate, swMatrix44Identity()));
+			QVERIFY(swLength(Snap.Transform.GetTranslation() - Front.Transform.GetTranslation()) < 0.01f);
+			QVERIFY(swMatrix33Similar(swMatrix33(Snap.Transform), swMatrix33(Front.Transform)));
+		}
+	}
+}

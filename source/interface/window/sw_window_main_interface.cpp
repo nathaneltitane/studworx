@@ -187,6 +187,7 @@ void swMainWindow::CreateActions()
 
 	mActions[SW_EDIT_ACTION_PAINT]->setIcon(swCreatePaintedIcon(swPaintedIcon::ActionPaint));
 	mActions[SW_EDIT_ACTION_JOINTS]->setIcon(swCreatePaintedIcon(swPaintedIcon::ActionJoints));
+	mActions[SW_EDIT_ACTION_VECTOR_CONNECTION]->setIcon(swCreatePaintedIcon(swPaintedIcon::ActionVectorConnection));
 
 	mActions[SW_EDIT_ACTION_COLOR_PICKER]->setIcon(swCreatePaintedIcon(swPaintedIcon::ActionPickerColor));
 
@@ -219,6 +220,15 @@ void swMainWindow::CreateActions()
 	mActions[SW_EDIT_TOGGLE_SHADOW_LIBRARY]->setCheckable(true);
 	mActions[SW_EDIT_SNAP_CONNECTION_TOGGLE]->setCheckable(true);
 	mActions[SW_EDIT_SNAP_CONNECTION_JOINT_TOGGLE]->setCheckable(true);
+
+	QActionGroup* ActionConnectionSideGroup = new QActionGroup(this);
+
+	for (int ActionIndex = SW_EDIT_SNAP_CONNECTION_SIDE_GRAB_AND_POINTER; ActionIndex <= SW_EDIT_SNAP_CONNECTION_SIDE_FRONT_ONLY; ActionIndex++)
+	{
+		mActions[ActionIndex]->setCheckable(true);
+		ActionConnectionSideGroup->addAction(mActions[ActionIndex]);
+	}
+
 	mActions[SW_VIEW_LOCK_INTERFACE]->setCheckable(true);
 	UpdateShadowLibraryAction();
 
@@ -400,6 +410,7 @@ void swMainWindow::CreateMenus()
 	mToolsMenu->addAction(mActions[SW_EDIT_ACTION_SELECT]);
 	mToolsMenu->addAction(mActions[SW_EDIT_ACTION_MOVE]);
 	mToolsMenu->addAction(mActions[SW_EDIT_ACTION_ROTATE]);
+	mToolsMenu->addAction(mActions[SW_EDIT_ACTION_VECTOR_CONNECTION]);
 	mToolsMenu->addAction(mActions[SW_EDIT_ACTION_JOINTS]);
 	mToolsMenu->addAction(mActions[SW_EDIT_ACTION_ERASE]);
 	mToolsMenu->addAction(mActions[SW_EDIT_ACTION_PAINT]);
@@ -665,6 +676,11 @@ void swMainWindow::CreateToolBars()
 	mMovementSnapMenu->addAction(mActions[SW_EDIT_SNAP_CONNECTION_TOGGLE]);
 	mMovementSnapMenu->addAction(mActions[SW_EDIT_SNAP_CONNECTION_JOINT_TOGGLE]);
 
+	mConnectionSideMenu = mMovementSnapMenu->addMenu(tr("Connection Side"));
+
+	for (int ActionIndex = SW_EDIT_SNAP_CONNECTION_SIDE_GRAB_AND_POINTER; ActionIndex <= SW_EDIT_SNAP_CONNECTION_SIDE_FRONT_ONLY; ActionIndex++)
+		mConnectionSideMenu->addAction(mActions[ActionIndex]);
+
 	QAction* MoveAction = new QAction(tr("Movement Snap"), this);
 	MoveAction->setStatusTip(tr("Snap translations to fixed intervals"));
 	MoveAction->setToolTip(tr("Choose movement snapping intervals for XY and Z."));
@@ -734,6 +750,7 @@ void swMainWindow::CreateToolBars()
 	mToolsToolBar->addAction(mActions[SW_EDIT_ACTION_SELECT]);
 	mToolsToolBar->addAction(mActions[SW_EDIT_ACTION_MOVE]);
 	mToolsToolBar->addAction(mActions[SW_EDIT_ACTION_ROTATE]);
+	mToolsToolBar->addAction(mActions[SW_EDIT_ACTION_VECTOR_CONNECTION]);
 	mToolsToolBar->addAction(mActions[SW_EDIT_ACTION_JOINTS]);
 	mToolsToolBar->addAction(mActions[SW_EDIT_ACTION_ERASE]);
 	mToolsToolBar->addAction(mActions[SW_EDIT_ACTION_PAINT]);

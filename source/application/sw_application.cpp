@@ -1201,7 +1201,6 @@ void swApplication::ShowPreferencesDialog()
 	bool LibraryChanged = Options.LibraryPath != swGetProfileString(SW_PROFILE_PARTS_LIBRARY);
 	bool UnofficialLibraryChanged = Options.UnofficialLibraryPath != swGetProfileString(SW_PROFILE_UNOFFICIAL_LIBRARY);
 	bool ShadowLibraryChanged = Options.ShadowLibraryPath != swGetProfileString(SW_PROFILE_SHADOW_LIBRARY);
-	bool ShadowLibraryEnabledChanged = Options.Preferences.mShadowLibraryEnabled != mPreferences.mShadowLibraryEnabled;
 	bool ColorConfigChanged = Options.ColorConfigPath != swGetProfileString(SW_PROFILE_COLOR_CONFIGURATION);
 	ColorConfigChanged |= Options.ColorConfigAlternatePath != swGetProfileString(SW_PROFILE_COLOR_CONFIGURATION_ALTERNATE);
 	ColorConfigChanged |= Options.ColorSource != swGetColorSource();
@@ -1317,7 +1316,8 @@ void swApplication::ShowPreferencesDialog()
 			QMessageBox::warning(gMainWindow, tr("Load Part Connections"), tr("Could not find a shadow library in '%1'.").arg(Options.ShadowLibraryPath));
 	}
 
-	if ((ShadowLibraryChanged || ShadowLibraryEnabledChanged) && gMainWindow)
+	// the snap menu shows the connection side picked here too
+	if (gMainWindow)
 		gMainWindow->UpdateShadowLibraryAction();
 
 	// name the settings that wait for a restart

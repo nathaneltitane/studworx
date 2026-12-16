@@ -89,6 +89,7 @@ void swModel::BeginMouseTool(swTool Tool, swView* View)
 			BeginEditHistory();
 			break;
 
+		case swTool::VectorConnection:
 		case swTool::Erase:
 		case swTool::Paint:
 		case swTool::Joints:
@@ -198,6 +199,7 @@ void swModel::EndMouseTool(swTool Tool, swView* View, bool Accept)
 		EndHistorySequence(tr("Rotate"));
 		break;
 
+	case swTool::VectorConnection:
 	case swTool::Erase:
 	case swTool::Paint:
 	case swTool::Joints:
@@ -494,6 +496,26 @@ void swModel::UpdateFreeMoveTool(swPart* MousePart, const swMatrix44& StartTrans
 
 		UpdateMoveTool(Distance, false, AlternateButtonDrag);
 	}
+}
+
+// use to seat the selection where the vector connection puts the picked part
+void swModel::ConnectSelectedObjects(swPart* Part, const swMatrix44& NewTransform)
+{
+	if (!Part || !Part->IsSelected())
+		return;
+
+	BeginHistorySequence();
+	BeginEditHistory();
+
+	mMouseToolFirstMove = true;
+	mMouseToolSeated = false;
+
+	UpdateFreeMoveTool(Part, Part->mModelWorld, NewTransform, true, false);
+	SnapSelectedControlPointsToConnections();
+
+	UpdateAllViews();
+	EndEditHistory();
+	EndHistorySequence(tr("Vector Connection"));
 }
 
 void swModel::UpdateRotateTool(const swVector3& Axis, float Angle, bool AlternateButtonDrag, bool Relative, bool JointFree)

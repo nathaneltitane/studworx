@@ -236,6 +236,7 @@ public:
 	bool mConnectionPoints;
 	bool mConnectionSnap;
 	bool mConnectionSnapJoint;
+	int mConnectionSide;
 	bool mHighlightNewParts;
 	quint32 mHighlightNewPartsColor;
 	bool mGridEnabled = true;
@@ -304,6 +305,7 @@ public:
 	quint32 mSpreadHandleColor;
 	quint32 mExplodeLineColor;
 	quint32 mConnectionPointColor;
+	quint32 mVectorConnectionColor;
 
 
 	int mPreviewViewCubeEnabled;

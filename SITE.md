@@ -217,6 +217,7 @@ Pick a part in the Parts panel, drop it in the model view, then move, rotate, pa
 ![Train track](resources/images/modeling-feature-train-track.png)
 ![Explode](resources/images/modeling-feature-explode.png)
 ![Connection Points](resources/images/modeling-feature-connection-points.png)
+![Vector Connection](resources/images/modeling-feature-vector-connection.png)
 
 [//]: # (gallery three)
 
@@ -234,7 +235,8 @@ Pick a part in the Parts panel, drop it in the model view, then move, rotate, pa
 - **Selection.** Select everything, nothing, the opposite, or parts that touch or connect to the selection. You can also select by name, part or color.
 - **Selection modes.** A click picks one part, every part of the same type, every part of the same color, or every part of the same type and color.
 - **Select by Name.** A checklist of every object in the model, with All, None and Invert.
-- **Part connections.** With the LDCad shadow library, which StudWorx downloads for you, parts know their studs, holes, axles, clips and hinges. Snap to Connections seats a dragged part on the nearest matching connection, turning it to fit side studs and meshing hinge fingers; hold Alt to move it freely. Joint on Snap turns a submodel snapped on a pin into a hinge right away.
+- **Part connections.** With the LDCad shadow library, which StudWorx downloads for you, parts know their studs, holes, axles, clips and hinges. Snap to Connections seats a dragged part on the nearest matching connection, turning it to fit side studs and meshing hinge fingers; hold Alt to move it freely. Connection Side chooses which way it goes in, see below. Joint on Snap turns a submodel snapped on a pin into a hinge right away.
+- **Vector Connection.** Click a stud or socket on the part to move, then the one it goes into: a line joins the two picks, only connections that fit light up, and the part shows where it will seat. Right-click, Enter or a double click connects it, the arrow keys turn it a quarter turn first, and Esc steps back. A pin goes into either side of a through hole. The line has its own color in Preferences.
 - **Find and Replace.** A bar over the view finds parts by shape, color or both, steps through or selects the matches, and replaces their color or part, in submodels too if you want.
 - **Array.** Repeat the selection along one, two or three axes, with a count, an X, Y and Z offset and an X, Y and Z rotation for each.
 - **Explode.** The Explode panel pulls parts apart to show how they fit: each one slides out along the stud or pin that holds it, by as much as you set, with optional lines showing where it came from. Submodels spread too, Collapse or Undo puts everything back, and Save Copy keeps the exploded model as its own file.
@@ -255,6 +257,18 @@ Pick a part in the Parts panel, drop it in the model view, then move, rotate, pa
 ![Group](resources/images/modeling-window-group.png)
 ![Edit Groups](resources/images/modeling-window-edit-groups.png)
 
+### Connection Side
+
+Preferences > Editing > Connection Side, also in the Movement Snap menu and the view gear menu, chooses which way a dragged part goes into a connection. Vector Connection keeps its own picks and ignores it.
+
+| Choice | What happens when you drag | Good for |
+| --- | --- | --- |
+| Grab and Pointer (default) | The end you grab is the end that goes in, and the opening nearest the pointer is where it goes in. The two face each other and the part turns to fit, so a through hole takes the part from whichever side you point at. | Pins, axles and bars in Technic beams, doing exactly what your hand shows. The same rule as Vector Connection. |
+| Least Turn | The part stays as close as it can to how you hold it, and goes into whichever side of a through hole needs the smaller turn. Where you grab decides which shape seats, not which end. | Placing many parts quickly without them flipping, like rows of pins already facing the right way. |
+| Front Only | The part always lines up with the direction the target shape is written in, so a through hole only takes parts from its front. | Keeping the old behavior, or comparing results. |
+
+Alt still moves freely, parts still turn in quarter turns, and Joint on Snap works with every choice.
+
 ## Tools
 
 [//]: # (tools | TOOLS // MOUSE, LIGHTS AND CAMERAS)
@@ -266,7 +280,7 @@ The Tools toolbar sets what the mouse does in the model view. Every tool has a k
 ![Lights and cameras](resources/images/tools-feature-lights-cameras.png)
 ![Joints animation of a minifigure](resources/images/tools-feature-joints-animation.gif)
 
-- **Edit tools.** Insert adds the part chosen in the Parts panel, Select picks objects, with Ctrl or a drag for several, Move and Rotate change the selection, Erase removes what you click, Paint colors a part, and Color Picker takes a part's color.
+- **Edit tools.** Insert adds the part chosen in the Parts panel, Select picks objects, with Ctrl or a drag for several, Move and Rotate change the selection, Vector Connection joins a picked stud or socket to another, Erase removes what you click, Paint colors a part, and Color Picker takes a part's color.
 - **View tools.** Zoom, Pan, Rotate View and Roll change the camera, and Zoom Region zooms into a rectangle you drag.
 - **Keyboard and gamepad view.** Zoom and move the camera with the keyboard, or with a gamepad's left stick in builds that support one.
 - **Lights.** Point Light, Spotlight, Directional Light and Area Light tools place lights in the model, with named properties and units, saved in the model file.

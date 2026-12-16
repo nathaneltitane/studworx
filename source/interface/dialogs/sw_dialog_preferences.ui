@@ -975,7 +975,7 @@
           <string>Editing</string>
          </property>
          <layout class="QGridLayout" name="EditingLayout">
-          <item row="0" column="0">
+          <item row="5" column="0">
            <widget class="QLabel" name="fixedDirectionKeysLabel">
             <property name="toolTip">
              <string>Move parts along fixed model axes instead of view-relative directions.</string>
@@ -988,7 +988,7 @@
             </property>
            </widget>
           </item>
-          <item row="0" column="1">
+          <item row="5" column="1">
            <widget class="QCheckBox" name="fixedDirectionKeys">
             <property name="accessibleName">
              <string>Fixed Direction Keys</string>
@@ -1036,7 +1036,7 @@
             </item>
            </widget>
           </item>
-          <item row="3" column="0">
+          <item row="0" column="0">
            <widget class="QLabel" name="FirstPartAtOriginLabel">
             <property name="toolTip">
              <string>Place the first part of an empty model at 0, 0, 0 instead of where it is dropped.</string>
@@ -1049,7 +1049,7 @@
             </property>
            </widget>
           </item>
-          <item row="3" column="1">
+          <item row="0" column="1">
            <widget class="QCheckBox" name="FirstPartAtOrigin">
             <property name="accessibleName">
              <string>Insert First Part at Origin</string>
@@ -1103,6 +1103,44 @@
             <property name="toolTip">
              <string>Turn part connections from the LDCad shadow library on or off. The library folder is set under Reference Paths.</string>
             </property>
+           </widget>
+          </item>
+          <item row="3" column="0">
+           <widget class="QLabel" name="ConnectionSideLabel">
+            <property name="toolTip">
+             <string>Choose how a dragged part goes into a connection: by the end you grab and the opening under the pointer, by the smallest turn, or always from the front of the shape.</string>
+            </property>
+            <property name="text">
+             <string>Connection Side</string>
+            </property>
+            <property name="buddy">
+             <cstring>ConnectionSide</cstring>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="1">
+           <widget class="QComboBox" name="ConnectionSide">
+            <property name="accessibleName">
+             <string>Connection Side</string>
+            </property>
+            <property name="toolTip">
+             <string>Choose how a dragged part goes into a connection: by the end you grab and the opening under the pointer, by the smallest turn, or always from the front of the shape.</string>
+            </property>
+            <item>
+             <property name="text">
+              <string>Grab and Pointer</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Least Turn</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Front Only</string>
+             </property>
+            </item>
            </widget>
           </item>
           <item row="0" column="2">
@@ -4447,6 +4485,32 @@
             </property>
            </widget>
           </item>
+          <item row="6" column="0">
+           <widget class="QLabel" name="VectorConnectionColorLabel">
+            <property name="toolTip">
+             <string>Choose the color of the Vector Connection tool line and its picked connections.</string>
+            </property>
+            <property name="buddy">
+             <cstring>VectorConnectionColorButton</cstring>
+            </property>
+            <property name="text">
+             <string>Vector Connection</string>
+            </property>
+           </widget>
+          </item>
+          <item row="6" column="1">
+           <widget class="QToolButton" name="VectorConnectionColorButton">
+            <property name="accessibleName">
+             <string>Vector Connection Color</string>
+            </property>
+            <property name="toolTip">
+             <string>Choose the color of the Vector Connection tool line and its picked connections.</string>
+            </property>
+            <property name="text">
+             <string />
+            </property>
+           </widget>
+          </item>
           <item row="0" column="2">
            <spacer name="StepsColorsSpacer">
             <property name="orientation">
@@ -5798,11 +5862,12 @@
   <tabstop>FileManagerTurntable</tabstop>
   <tabstop>MarkColladaTransparency</tabstop>
   <tabstop>KMZGeometry</tabstop>
-  <tabstop>fixedDirectionKeys</tabstop>
+  <tabstop>FirstPartAtOrigin</tabstop>
   <tabstop>ShadowLibraryEnabled</tabstop>
   <tabstop>ConnectionPoints</tabstop>
-  <tabstop>FirstPartAtOrigin</tabstop>
+  <tabstop>ConnectionSide</tabstop>
   <tabstop>InsertColorMode</tabstop>
+  <tabstop>fixedDirectionKeys</tabstop>
   <tabstop>JointRotation</tabstop>
   <tabstop>JointSelectInView</tabstop>
   <tabstop>JointSelectSubmodel</tabstop>
@@ -5898,6 +5963,7 @@
   <tabstop>FadeJointColor</tabstop>
   <tabstop>HoverOutlineColor</tabstop>
   <tabstop>ConnectionPointColorButton</tabstop>
+  <tabstop>VectorConnectionColorButton</tabstop>
   <tabstop>ControlPointColorButton</tabstop>
   <tabstop>ControlPointFocusedColorButton</tabstop>
   <tabstop>ControlPointSeatedColorButton</tabstop>

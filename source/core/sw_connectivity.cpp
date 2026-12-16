@@ -244,8 +244,13 @@ bool swConnectivity::IsSeated(const swConnectionCylinder& Cylinder, const swMatr
 
 	const swVector3 ShapeAxis(0.0f, 0.0f, 1.0f);
 	const swVector3 Axis = swNormalize(swMultiply30(ShapeAxis, Frame));
+	const float Facing = swDot(swNormalize(swMultiply30(ShapeAxis, OtherFrame)), Axis);
 
-	if (swDot(swNormalize(swMultiply30(ShapeAxis, OtherFrame)), Axis) < 0.99f)
+	// a shape put in from the other side
+	if (Facing < -0.99f)
+		return IsSeated(GetReversed(Cylinder), GetReversedFrame(Cylinder, Frame), Other, OtherFrame);
+
+	if (Facing < 0.99f)
 		return false;
 
 	const swVector3 Offset = Frame.GetTranslation() - OtherFrame.GetTranslation();
@@ -357,42 +362,55 @@ static swConnectionShape swGetEndShape(const swConnectionCylinder& Cylinder, boo
 	return AtStart ? Find(Cylinder.Sections.begin(), Cylinder.Sections.end()) : Find(Cylinder.Sections.rbegin(), Cylinder.Sections.rend());
 }
 
-// use to mark the hovered part
-std::vector<swConnectionMarker> swConnectivity::GetMarkers(const swConnectionShapes& Shapes, const swVector3& Point, float Range, size_t Count)
+// use to visit every opening of the shapes
+static void swForEachEnd(const swConnectionShapes& Shapes, const std::function<void(const swConnectionEnd&)>& Visit)
 {
-	std::vector<std::pair<float, swConnectionMarker>> Found;
-
 	for (const auto& [Cylinders, Transform] : Shapes)
 	{
+		if (!Cylinders)
+			continue;
+
 		for (const swConnectionCylinder& Cylinder : *Cylinders)
 		{
 			const swMatrix44 Frame = swMultiply(swMatrix44LDrawToStudWorx(Cylinder.Transform), Transform);
 			const swVector3 Axis = swNormalize(swMultiply30(swVector3(0.0f, 0.0f, 1.0f), Frame));
 			const auto [Start, End] = Cylinder.GetExtent();
 
-			const auto AddMarker = [&](float Along, const swVector3& Direction, bool AtStart, bool TwoSided)
+			const auto VisitEnd = [&](float Along, const swVector3& Direction, bool AtStart, bool TwoSided)
 			{
 				const swVector3 Position = Frame.GetTranslation() + Axis * Along;
-				const float Distance = swLength(Position - Point);
 
-				if (Distance <= Range)
-					Found.push_back({ Distance, { Position, Direction, Cylinder.Gender, Cylinder.Kind, swGetEndShape(Cylinder, AtStart), Cylinder.GetRadius(), Cylinder.GetLength(), TwoSided } });
+				Visit({ &Cylinder, Transform, AtStart, { Position, Direction, Cylinder.Gender, Cylinder.Kind, swGetEndShape(Cylinder, AtStart), Cylinder.GetRadius(), Cylinder.GetLength(), TwoSided } });
 			};
 
 			// joints and closed shapes show once at their middle
 			if (Cylinder.Kind != swConnectionKind::Cylinder || (Cylinder.ClosedStart && Cylinder.ClosedEnd))
 			{
-				AddMarker((Start + End) / 2.0f, Axis, true, true);
+				VisitEnd((Start + End) / 2.0f, Axis, true, true);
 				continue;
 			}
 
 			if (!Cylinder.ClosedStart)
-				AddMarker(Start, -Axis, true, false);
+				VisitEnd(Start, -Axis, true, false);
 
 			if (!Cylinder.ClosedEnd)
-				AddMarker(End, Axis, false, false);
+				VisitEnd(End, Axis, false, false);
 		}
 	}
+}
+
+// use to mark the hovered part
+std::vector<swConnectionMarker> swConnectivity::GetMarkers(const swConnectionShapes& Shapes, const swVector3& Point, float Range, size_t Count, const std::function<bool(const swConnectionEnd&)>& Accept)
+{
+	std::vector<std::pair<float, swConnectionMarker>> Found;
+
+	swForEachEnd(Shapes, [&](const swConnectionEnd& End)
+	{
+		const float Distance = swLength(End.Marker.Position - Point);
+
+		if (Distance <= Range && (!Accept || Accept(End)))
+			Found.push_back({ Distance, End.Marker });
+	});
 
 	std::stable_sort(Found.begin(), Found.end(), [](const auto& a, const auto& b) { return a.first < b.first; });
 
@@ -467,12 +485,114 @@ const swConnectionCylinder* swConnectivity::FindGrabbed(const swConnectionShapes
 	return Grabbed;
 }
 
+// use to turn a moving shape onto a target shape and seat it at the nearest fit to Along
+static bool swSeatShape(const swConnectionCylinder& Moving, const swMatrix44& LocalFrame, const swMatrix44& MovingTransform, const swConnectionCylinder& Target, const swMatrix44& TargetFrame, int QuarterTurns, const std::optional<float>& Along, swMatrix44& Transform, float& Shift, float& Turn)
+{
+	const float QuarterTurn = SW_PI / 2.0f;
+	const bool IsMale = Moving.Gender == swConnectionGender::Male;
+	const std::vector<std::pair<float, float>> InsertRanges = IsMale ? swConnectivity::GetInsertRanges(Moving, Target) : swConnectivity::GetInsertRanges(Target, Moving);
+
+	if (InsertRanges.empty())
+		return false;
+
+	const swVector3 TargetPosition = TargetFrame.GetTranslation();
+	swVector3 TargetX, TargetY, TargetZ;
+	swGetFrameAxes(TargetFrame, TargetX, TargetY, TargetZ);
+	const swVector3 TargetSide = swCross(TargetZ, TargetX);
+
+	const swMatrix44 Frame = swMultiply(LocalFrame, MovingTransform);
+	const swVector3 Position = Frame.GetTranslation();
+	swVector3 X, Y, Z;
+	swGetFrameAxes(Frame, X, Y, Z);
+
+	// the shortest turn onto the target axis
+	const swVector3 TurnAxis = swCross(Z, TargetZ);
+	const float TurnSine = swLength(TurnAxis);
+	const float TurnAngle = atan2f(TurnSine, swDot(Z, TargetZ));
+	swVector3 NewX = X;
+
+	if (TurnSine > 0.0001f)
+		NewX = swRotateAbout(X, TurnAxis / TurnSine, TurnAngle);
+	else if (TurnAngle > QuarterTurn)
+		NewX = -X;
+
+	// the twist in quarter turns
+	const float Twist = atan2f(swDot(NewX, TargetSide), swDot(NewX, TargetX));
+	const float SquareTwist = (roundf(Twist / QuarterTurn) + QuarterTurns) * QuarterTurn;
+	NewX = TargetX * cosf(SquareTwist) + TargetSide * sinf(SquareTwist);
+
+	const float Hand = swDot(Y, swCross(Z, X)) < 0.0f ? -1.0f : 1.0f;
+	swVector3 NewY = swCross(TargetZ, NewX) * Hand;
+	swVector3 NewZ = TargetZ;
+
+	// balls keep the part turn
+	if (Moving.Kind == swConnectionKind::Ball)
+	{
+		NewX = X;
+		NewY = Y;
+		NewZ = Z;
+	}
+
+	// the depth in the nearest insert range
+	const float Depth = Along ? *Along : swDot(Position - TargetPosition, TargetZ);
+	const float MaleOffset = IsMale ? Depth : -Depth;
+	float SeatOffset = InsertRanges.front().first;
+
+	for (const std::pair<float, float>& InsertRange : InsertRanges)
+	{
+		const float Clamped = std::clamp(MaleOffset, InsertRange.first, InsertRange.second);
+
+		if (fabsf(Clamped - MaleOffset) < fabsf(SeatOffset - MaleOffset))
+			SeatOffset = Clamped;
+	}
+
+	const swVector3 SeatPosition = TargetPosition + TargetZ * (IsMale ? SeatOffset : -SeatOffset);
+	const float Trace = swDot(NewX, X) + swDot(NewY, Y) + swDot(NewZ, Z);
+
+	Turn = acosf(std::clamp((Trace - 1.0f) / 2.0f, -1.0f, 1.0f));
+	Shift = swLength(SeatPosition - Position);
+
+	// turn about the shape, then seat it
+	const swMatrix33 Delta = swMultiply(swMatrix33Transpose(swMatrix33(X, Y, Z)), swMatrix33(NewX, NewY, NewZ));
+	const swVector3 Origin = swMultiply(MovingTransform.GetTranslation() - Position, Delta) + SeatPosition;
+
+	Transform = swMatrix44(swMultiply(swMatrix33(MovingTransform), Delta), Origin);
+
+	return true;
+}
+
+// use to list the openings of one shape in its frame
+static std::vector<swConnectionEnd> swGetShapeEnds(const swConnectionCylinder& Cylinder, const swMatrix44& Transform)
+{
+	std::vector<swConnectionEnd> Ends;
+	const std::vector<swConnectionCylinder> One = { Cylinder };
+
+	swForEachEnd({ { &One, Transform } }, [&Ends, &Cylinder](const swConnectionEnd& End)
+	{
+		Ends.push_back(End);
+		Ends.back().Cylinder = &Cylinder;
+	});
+
+	return Ends;
+}
+
+// use to pick the opening of a shape nearest a point
+static const swConnectionEnd* swGetNearestEnd(const std::vector<swConnectionEnd>& Ends, const swVector3& Point)
+{
+	const swConnectionEnd* Nearest = nullptr;
+
+	for (const swConnectionEnd& End : Ends)
+		if (!Nearest || swLength(End.Marker.Position - Point) < swLength(Nearest->Marker.Position - Point))
+			Nearest = &End;
+
+	return Nearest;
+}
+
 // use to seat a dragged part
-bool swConnectivity::FindSnap(const swConnectionShapes& MovingShapes, const swMatrix44& MovingTransform, const swConnectionShapes& TargetShapes, const swVector3& Point, float Range, swConnectionSnap& Snap, const std::optional<swVector3>& Grab)
+bool swConnectivity::FindSnap(const swConnectionShapes& MovingShapes, const swMatrix44& MovingTransform, const swConnectionShapes& TargetShapes, const swVector3& Point, float Range, swConnectionSnap& Snap, const std::optional<swVector3>& Grab, swConnectionSide Side)
 {
 	// a quarter turn weighs a stud
 	const float TurnWeight = 20.0f / (SW_PI / 2.0f);
-	const float QuarterTurn = SW_PI / 2.0f;
 	double BestScore = DBL_MAX;
 
 	// the shape the part was grabbed by connects first
@@ -489,15 +609,14 @@ bool swConnectivity::FindSnap(const swConnectionShapes& MovingShapes, const swMa
 		for (const swConnectionCylinder& Target : *TargetCylinders)
 		{
 			const swMatrix44 TargetFrame = swMultiply(swMatrix44LDrawToStudWorx(Target.Transform), TargetTransform);
-			const swVector3 TargetPosition = TargetFrame.GetTranslation();
-			const float Reach = swLength(TargetPosition - Point);
+			const float Reach = swLength(TargetFrame.GetTranslation() - Point);
 
 			if (Reach > Range)
 				continue;
 
-			swVector3 TargetX, TargetY, TargetZ;
-			swGetFrameAxes(TargetFrame, TargetX, TargetY, TargetZ);
-			const swVector3 TargetSide = swCross(TargetZ, TargetX);
+			// the opening under the pointer
+			const std::vector<swConnectionEnd> TargetEnds = swGetShapeEnds(Target, TargetTransform);
+			const swConnectionEnd* TargetEnd = swGetNearestEnd(TargetEnds, Point);
 
 			for (const auto& [MovingCylinders, MovingShapeTransform] : MovingShapes)
 			{
@@ -509,78 +628,58 @@ bool swConnectivity::FindSnap(const swConnectionShapes& MovingShapes, const swMa
 					if (!AreCompatible(Moving, Target))
 						continue;
 
-					const bool IsMale = Moving.Gender == swConnectionGender::Male;
-					const std::vector<std::pair<float, float>> InsertRanges = IsMale ? GetInsertRanges(Moving, Target) : GetInsertRanges(Target, Moving);
-
-					if (InsertRanges.empty())
-						continue;
-
 					const swMatrix44 LocalFrame = swMultiply(swMatrix44LDrawToStudWorx(Moving.Transform), MovingShapeTransform);
-					const swMatrix44 Frame = swMultiply(LocalFrame, MovingTransform);
-					const swVector3 Position = Frame.GetTranslation();
-					swVector3 X, Y, Z;
-					swGetFrameAxes(Frame, X, Y, Z);
 
-					// the shortest turn onto the target axis
-					const swVector3 TurnAxis = swCross(Z, TargetZ);
-					const float TurnSine = swLength(TurnAxis);
-					const float TurnAngle = atan2f(TurnSine, swDot(Z, TargetZ));
-					swVector3 NewX = X;
+					// the ways in the side setting allows, the grabbed end first
+					std::vector<bool> Ways = { false };
 
-					if (TurnSine > 0.0001f)
-						NewX = swRotateAbout(X, TurnAxis / TurnSine, TurnAngle);
-					else if (TurnAngle > QuarterTurn)
-						NewX = -X;
-
-					// the twist in quarter turns
-					const float Twist = atan2f(swDot(NewX, TargetSide), swDot(NewX, TargetX));
-					const float SquareTwist = roundf(Twist / QuarterTurn) * QuarterTurn;
-					NewX = TargetX * cosf(SquareTwist) + TargetSide * sinf(SquareTwist);
-
-					const float Hand = swDot(Y, swCross(Z, X)) < 0.0f ? -1.0f : 1.0f;
-					swVector3 NewY = swCross(TargetZ, NewX) * Hand;
-					swVector3 NewZ = TargetZ;
-
-					// balls keep the part turn
-					if (Moving.Kind == swConnectionKind::Ball)
+					if (Moving.Kind != swConnectionKind::Ball && Side == swConnectionSide::LeastTurn)
+						Ways = { false, true };
+					else if (Moving.Kind != swConnectionKind::Ball && Side == swConnectionSide::GrabAndPointer)
 					{
-						NewX = X;
-						NewY = Y;
-						NewZ = Z;
+						const std::vector<swConnectionEnd> MovingEnds = swGetShapeEnds(Moving, MovingShapeTransform);
+						const swConnectionEnd* MovingEnd = Grab && &Moving == Grabbed ? swGetNearestEnd(MovingEnds, *Grab) : nullptr;
+
+						Ways.clear();
+
+						for (const swConnectionEnd& End : MovingEnds)
+						{
+							if (MovingEnd && &End != MovingEnd)
+								continue;
+
+							// two sided openings go either way
+							if (End.Marker.TwoSided || !TargetEnd || TargetEnd->Marker.TwoSided)
+								Ways.insert(Ways.end(), { false, true });
+							else
+								Ways.push_back(End.AtStart == TargetEnd->AtStart);
+						}
+
+						if (Ways.empty())
+							Ways = { false, true };
 					}
 
-					// the depth in the nearest insert range
-					const float Along = swDot(Position - TargetPosition, TargetZ);
-					const float MaleOffset = IsMale ? Along : -Along;
-					float SeatOffset = InsertRanges.front().first;
-
-					for (const std::pair<float, float>& InsertRange : InsertRanges)
+					for (bool Reversed : Ways)
 					{
-						const float Clamped = std::clamp(MaleOffset, InsertRange.first, InsertRange.second);
+						const swConnectionCylinder Seated = Reversed ? GetReversed(Moving) : Moving;
+						const swMatrix44 SeatedFrame = Reversed ? GetReversedFrame(Moving, LocalFrame) : LocalFrame;
+						swMatrix44 Transform;
+						float Shift, Turn;
 
-						if (fabsf(Clamped - MaleOffset) < fabsf(SeatOffset - MaleOffset))
-							SeatOffset = Clamped;
+						if (!swSeatShape(Seated, SeatedFrame, MovingTransform, Target, TargetFrame, 0, std::nullopt, Transform, Shift, Turn))
+							continue;
+
+						// the connection under the pointer first
+
+						const double Score = (Grabbed && &Moving != Grabbed ? 1.0e7 : 0.0) + roundf(Reach) * 1000.0 + Shift / 2.0f + Turn * TurnWeight;
+
+						if (Score >= BestScore)
+							continue;
+
+						BestScore = Score;
+						Snap.Transform = Transform;
+						Snap.Frame = SeatedFrame;
+						Snap.Cylinder = &Moving;
 					}
-
-					const swVector3 SeatPosition = TargetPosition + TargetZ * (IsMale ? SeatOffset : -SeatOffset);
-					const float Trace = swDot(NewX, X) + swDot(NewY, Y) + swDot(NewZ, Z);
-					const float Turn = acosf(std::clamp((Trace - 1.0f) / 2.0f, -1.0f, 1.0f));
-					// the connection under the pointer first
-
-					const double Score = (Grabbed && &Moving != Grabbed ? 1.0e7 : 0.0) + roundf(Reach) * 1000.0 + swLength(SeatPosition - Position) / 2.0f + Turn * TurnWeight;
-
-					if (Score >= BestScore)
-						continue;
-
-					BestScore = Score;
-
-					// turn about the shape, then seat it
-					const swMatrix33 Delta = swMultiply(swMatrix33Transpose(swMatrix33(X, Y, Z)), swMatrix33(NewX, NewY, NewZ));
-					const swVector3 Origin = swMultiply(MovingTransform.GetTranslation() - Position, Delta) + SeatPosition;
-
-					Snap.Transform = swMatrix44(swMultiply(swMatrix33(MovingTransform), Delta), Origin);
-					Snap.Frame = LocalFrame;
-					Snap.Cylinder = &Moving;
 				}
 			}
 		}
@@ -589,6 +688,14 @@ bool swConnectivity::FindSnap(const swConnectionShapes& MovingShapes, const swMa
 	if (!Snap.Cylinder)
 		return false;
 
+	SetHinge(MovingShapes, TargetShapes, Snap);
+
+	return true;
+}
+
+// use to tell a seat that turns as a hinge
+void swConnectivity::SetHinge(const swConnectionShapes& MovingShapes, const swConnectionShapes& TargetShapes, swConnectionSnap& Snap)
+{
 	// one round axis turns as a hinge
 	const auto IsRound = [](const swConnectionCylinder& Cylinder)
 	{
@@ -628,6 +735,110 @@ bool swConnectivity::FindSnap(const swConnectionShapes& MovingShapes, const swMa
 			}
 		}
 	}
+}
+
+swConnectionCylinder swConnectivity::GetReversed(const swConnectionCylinder& Cylinder)
+{
+	swConnectionCylinder Reversed = Cylinder;
+
+	std::reverse(Reversed.Sections.begin(), Reversed.Sections.end());
+	std::swap(Reversed.ClosedStart, Reversed.ClosedEnd);
+
+	for (swConnectionSection& Section : Reversed.Sections)
+	{
+		if (Section.Shape == swConnectionShape::ExtensionStart)
+			Section.Shape = swConnectionShape::ExtensionEnd;
+		else if (Section.Shape == swConnectionShape::ExtensionEnd)
+			Section.Shape = swConnectionShape::ExtensionStart;
+	}
+
+	return Reversed;
+}
+
+// use to turn a shape frame end over end in place
+swMatrix44 swConnectivity::GetReversedFrame(const swConnectionCylinder& Cylinder, const swMatrix44& Frame)
+{
+	const swMatrix33 HalfTurn(swVector3(1.0f, 0.0f, 0.0f), swVector3(0.0f, -1.0f, 0.0f), swVector3(0.0f, 0.0f, -1.0f));
+	const swMatrix44 Flip(HalfTurn, swVector3(0.0f, 0.0f, Cylinder.Center ? 0.0f : Cylinder.GetLength()));
+
+	return swMultiply(Flip, Frame);
+}
+
+// use to pick the opening under the pointer
+bool swConnectivity::FindEnd(const swConnectionShapes& Shapes, const swVector3& Point, float Range, swConnectionEnd& End, const std::function<bool(const swConnectionEnd&)>& Accept)
+{
+	float BestDistance = Range;
+	bool Found = false;
+
+	swForEachEnd(Shapes, [&](const swConnectionEnd& Candidate)
+	{
+		const float Distance = swLength(Candidate.Marker.Position - Point);
+
+		if (Distance > BestDistance || (Found && Distance == BestDistance) || (Accept && !Accept(Candidate)))
+			return;
+
+		BestDistance = Distance;
+		End = Candidate;
+		Found = true;
+	});
+
+	return Found;
+}
+
+// use to place an opening along its own shape
+static float swGetEndAlong(const swConnectionEnd& End, bool Reversed)
+{
+	const auto [Start, Finish] = End.Cylinder->GetExtent();
+	const float Along = End.Marker.TwoSided ? (Start + Finish) / 2.0f : End.AtStart ? Start : Finish;
+
+	if (!Reversed)
+		return Along;
+
+	return End.Cylinder->Center ? -Along : End.Cylinder->GetLength() - Along;
+}
+
+// use to seat two picked openings
+bool swConnectivity::SeatEnd(const swConnectionShapes& MovingShapes, const swMatrix44& MovingTransform, const swConnectionEnd& Moving, const swConnectionShapes& TargetShapes, const swConnectionEnd& Target, int QuarterTurns, swConnectionSnap& Snap)
+{
+	Snap.Cylinder = nullptr;
+
+	if (!Moving.Cylinder || !Target.Cylinder || !AreCompatible(*Moving.Cylinder, *Target.Cylinder))
+		return false;
+
+	const swMatrix44 LocalFrame = swMultiply(swMatrix44LDrawToStudWorx(Moving.Cylinder->Transform), Moving.Transform);
+	const swMatrix44 TargetFrame = swMultiply(swMatrix44LDrawToStudWorx(Target.Cylinder->Transform), Target.Transform);
+
+	// openings face each other, two sided ones go either way and balls keep their turn
+	std::vector<bool> Ways = { false, true };
+
+	if (Moving.Cylinder->Kind == swConnectionKind::Ball)
+		Ways = { false };
+	else if (!Moving.Marker.TwoSided && !Target.Marker.TwoSided)
+		Ways = { Moving.AtStart == Target.AtStart };
+
+	float BestTurn = FLT_MAX;
+
+	for (bool Reversed : Ways)
+	{
+		const swConnectionCylinder Seated = Reversed ? GetReversed(*Moving.Cylinder) : *Moving.Cylinder;
+		const swMatrix44 SeatedFrame = Reversed ? GetReversedFrame(*Moving.Cylinder, LocalFrame) : LocalFrame;
+		const float Along = swGetEndAlong(Target, false) - swGetEndAlong(Moving, Reversed);
+		swMatrix44 Transform;
+		float Shift, Turn;
+
+		if (!swSeatShape(Seated, SeatedFrame, MovingTransform, *Target.Cylinder, TargetFrame, QuarterTurns, Along, Transform, Shift, Turn) || Turn >= BestTurn - 0.001f)
+			continue;
+
+		BestTurn = Turn;
+		Snap.Transform = Transform;
+		Snap.Frame = SeatedFrame;
+		Snap.Cylinder = Moving.Cylinder;
+	}
+
+	if (!Snap.Cylinder)
+		return false;
+
+	SetHinge(MovingShapes, TargetShapes, Snap);
 
 	return true;
 }

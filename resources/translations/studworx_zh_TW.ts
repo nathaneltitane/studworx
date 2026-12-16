@@ -222,247 +222,247 @@
         <translation>編輯.反選</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="458"/>
+        <location filename="../../source/application/sw_commands.cpp" line="485"/>
         <source>Edit.SelectByName</source>
         <translation>編輯.依名稱選取</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="467"/>
+        <location filename="../../source/application/sw_commands.cpp" line="494"/>
         <source>Edit.SelectSingle</source>
         <translation>編輯.單選模式</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="476"/>
+        <location filename="../../source/application/sw_commands.cpp" line="503"/>
         <source>Edit.SelectPart</source>
         <translation>編輯.零件選取</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="485"/>
+        <location filename="../../source/application/sw_commands.cpp" line="512"/>
         <source>Edit.SelectColor</source>
         <translation>編輯.顏色選取</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="494"/>
+        <location filename="../../source/application/sw_commands.cpp" line="521"/>
         <source>Edit.SelectPartColor</source>
         <translation>編輯.零件與顏色選取</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="503"/>
+        <location filename="../../source/application/sw_commands.cpp" line="530"/>
         <source>Edit.TransformRelative</source>
         <translation>編輯.相對變換</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="512"/>
+        <location filename="../../source/application/sw_commands.cpp" line="539"/>
         <source>Edit.TransformAbsolute</source>
         <translation>編輯.絕對變換</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="521"/>
+        <location filename="../../source/application/sw_commands.cpp" line="548"/>
         <source>Edit.TransformToggleRelative</source>
         <translation>編輯.切換相對變換</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="530"/>
+        <location filename="../../source/application/sw_commands.cpp" line="557"/>
         <source>Edit.TransformSeparately</source>
         <translation>編輯.分別變換</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="539"/>
+        <location filename="../../source/application/sw_commands.cpp" line="566"/>
         <source>Edit.TransformTogether</source>
         <translation>編輯.整體變換</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="548"/>
+        <location filename="../../source/application/sw_commands.cpp" line="575"/>
         <source>Edit.TransformToggleSeparate</source>
         <translation>編輯.切換分別變換</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="557"/>
+        <location filename="../../source/application/sw_commands.cpp" line="584"/>
         <source>Edit.Snap.Toggle</source>
         <translation>編輯.吸附.切換</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="566"/>
+        <location filename="../../source/application/sw_commands.cpp" line="593"/>
         <source>Edit.SnapMove.XY0</source>
         <translation>編輯.吸附移動.XY0</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="575"/>
+        <location filename="../../source/application/sw_commands.cpp" line="602"/>
         <source>Edit.SnapMove.XY1</source>
         <translation>編輯.吸附移動.XY1/20</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="584"/>
+        <location filename="../../source/application/sw_commands.cpp" line="611"/>
         <source>Edit.SnapMove.XY2</source>
         <translation>編輯.吸附移動.XY2</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="593"/>
+        <location filename="../../source/application/sw_commands.cpp" line="620"/>
         <source>Edit.SnapMove.XY3</source>
         <translation>編輯.吸附移動.XY3</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="602"/>
+        <location filename="../../source/application/sw_commands.cpp" line="629"/>
         <source>Edit.SnapMove.XY4</source>
         <translation>編輯.吸附移動.XY4</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="611"/>
+        <location filename="../../source/application/sw_commands.cpp" line="638"/>
         <source>Edit.SnapMove.XY5</source>
         <translation>編輯.吸附移動.XY5</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="620"/>
+        <location filename="../../source/application/sw_commands.cpp" line="647"/>
         <source>Edit.SnapMove.XY6</source>
         <translation>編輯.吸附移動.XY6</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="629"/>
+        <location filename="../../source/application/sw_commands.cpp" line="656"/>
         <source>Edit.SnapMove.XY7</source>
         <translation>編輯.吸附移動.XY7</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="638"/>
+        <location filename="../../source/application/sw_commands.cpp" line="665"/>
         <source>Edit.SnapMove.XY8</source>
         <translation>編輯.吸附移動.XY8</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="647"/>
+        <location filename="../../source/application/sw_commands.cpp" line="674"/>
         <source>Edit.SnapMove.XY9</source>
         <translation>編輯.吸附移動.XY9</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="656"/>
+        <location filename="../../source/application/sw_commands.cpp" line="683"/>
         <source>Edit.SnapMove.Z0</source>
         <translation>編輯.吸附移動.Z0</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="665"/>
+        <location filename="../../source/application/sw_commands.cpp" line="692"/>
         <source>Edit.SnapMove.Z1</source>
         <translation>編輯.吸附移動.Z1</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="674"/>
+        <location filename="../../source/application/sw_commands.cpp" line="701"/>
         <source>Edit.SnapMove.Z2</source>
         <translation>編輯.吸附移動.Z2</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="683"/>
+        <location filename="../../source/application/sw_commands.cpp" line="710"/>
         <source>Edit.SnapMove.Z3</source>
         <translation>編輯.吸附移動.Z3</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="692"/>
+        <location filename="../../source/application/sw_commands.cpp" line="719"/>
         <source>Edit.SnapMove.Z4</source>
         <translation>編輯.吸附移動.Z4</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="701"/>
+        <location filename="../../source/application/sw_commands.cpp" line="728"/>
         <source>Edit.SnapMove.Z5</source>
         <translation>編輯.吸附移動.Z5</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="710"/>
+        <location filename="../../source/application/sw_commands.cpp" line="737"/>
         <source>Edit.SnapMove.Z6</source>
         <translation>編輯.吸附移動.Z6</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="719"/>
+        <location filename="../../source/application/sw_commands.cpp" line="746"/>
         <source>Edit.SnapMove.Z7</source>
         <translation>編輯.吸附移動.Z7</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="728"/>
+        <location filename="../../source/application/sw_commands.cpp" line="755"/>
         <source>Edit.SnapMove.Z8</source>
         <translation>編輯.吸附移動.Z8</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="737"/>
+        <location filename="../../source/application/sw_commands.cpp" line="764"/>
         <source>Edit.SnapMove.Z9</source>
         <translation>編輯.吸附移動.Z9</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="746"/>
+        <location filename="../../source/application/sw_commands.cpp" line="773"/>
         <source>Edit.SnapAngle.Toggle</source>
         <translation>編輯.角度吸附.切換</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="755"/>
+        <location filename="../../source/application/sw_commands.cpp" line="782"/>
         <source>Edit.SnapAngle.Angle0</source>
         <translation>編輯.角度吸附.Angle0</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="764"/>
+        <location filename="../../source/application/sw_commands.cpp" line="791"/>
         <source>Edit.SnapAngle.Angle1</source>
         <translation>編輯.角度吸附.Angle1</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="773"/>
+        <location filename="../../source/application/sw_commands.cpp" line="800"/>
         <source>Edit.SnapAngle.Angle2</source>
         <translation>編輯.角度吸附.Angle2</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="782"/>
+        <location filename="../../source/application/sw_commands.cpp" line="809"/>
         <source>Edit.SnapAngle.Angle3</source>
         <translation>編輯.角度吸附.Angle3</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="791"/>
+        <location filename="../../source/application/sw_commands.cpp" line="818"/>
         <source>Edit.SnapAngle.Angle4</source>
         <translation>編輯.角度吸附.Angle4</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="800"/>
+        <location filename="../../source/application/sw_commands.cpp" line="827"/>
         <source>Edit.SnapAngle.Angle5</source>
         <translation>編輯.角度吸附.Angle5</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="809"/>
+        <location filename="../../source/application/sw_commands.cpp" line="836"/>
         <source>Edit.SnapAngle.Angle6</source>
         <translation>編輯.角度吸附.Angle6</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="818"/>
+        <location filename="../../source/application/sw_commands.cpp" line="845"/>
         <source>Edit.SnapAngle.Angle7</source>
         <translation>編輯.角度吸附.Angle7</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="827"/>
+        <location filename="../../source/application/sw_commands.cpp" line="854"/>
         <source>Edit.SnapAngle.Angle8</source>
         <translation>編輯.角度吸附.Angle8</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="836"/>
+        <location filename="../../source/application/sw_commands.cpp" line="863"/>
         <source>Edit.SnapAngle.Angle9</source>
         <translation>編輯.角度吸附.Angle9</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="863"/>
+        <location filename="../../source/application/sw_commands.cpp" line="890"/>
         <source>Edit.Transform</source>
         <translation>編輯.變換</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="872"/>
+        <location filename="../../source/application/sw_commands.cpp" line="899"/>
         <source>Edit.TransformAbsoluteTranslation</source>
         <translation>編輯.絕對平移變換</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="881"/>
+        <location filename="../../source/application/sw_commands.cpp" line="908"/>
         <source>Edit.TransformRelativeTranslation</source>
         <translation>編輯.相對平移變換</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="890"/>
+        <location filename="../../source/application/sw_commands.cpp" line="917"/>
         <source>Edit.TransformAbsoluteRotation</source>
         <translation>編輯.絕對旋轉變換</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="899"/>
+        <location filename="../../source/application/sw_commands.cpp" line="926"/>
         <source>Edit.TransformRelativeRotation</source>
         <translation>編輯.相對旋轉變換</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="908"/>
+        <location filename="../../source/application/sw_commands.cpp" line="935"/>
         <source>Edit.Tool.Insert</source>
         <translation>編輯.工具.插入</translation>
     </message>
@@ -505,52 +505,52 @@
         <translation>編輯.切換陰影庫</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="845"/>
+        <location filename="../../source/application/sw_commands.cpp" line="872"/>
         <source>Edit.SnapAngle.Custom</source>
         <translation>編輯.角度吸附.自訂</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="854"/>
+        <location filename="../../source/application/sw_commands.cpp" line="881"/>
         <source>Edit.SnapAngle.ToggleOrbit</source>
         <translation>編輯.角度吸附.切換軌道</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="917"/>
+        <location filename="../../source/application/sw_commands.cpp" line="944"/>
         <source>Edit.Tool.PointLight</source>
         <translation>編輯.工具.點光源</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="926"/>
+        <location filename="../../source/application/sw_commands.cpp" line="953"/>
         <source>Edit.Tool.SpotLight</source>
         <translation>編輯.工具.聚光燈</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="935"/>
+        <location filename="../../source/application/sw_commands.cpp" line="962"/>
         <source>Edit.Tool.DirectionalLight</source>
         <translation>編輯.工具.定向光</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="944"/>
+        <location filename="../../source/application/sw_commands.cpp" line="971"/>
         <source>Edit.Tool.AreaLight</source>
         <translation>編輯.工具.區域光</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="953"/>
+        <location filename="../../source/application/sw_commands.cpp" line="980"/>
         <source>Edit.Tool.Camera</source>
         <translation>編輯.工具.相機</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="962"/>
+        <location filename="../../source/application/sw_commands.cpp" line="989"/>
         <source>Edit.Tool.Select</source>
         <translation>編輯.工具.選擇</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="971"/>
+        <location filename="../../source/application/sw_commands.cpp" line="998"/>
         <source>Edit.Tool.Move</source>
         <translation>編輯.工具.移動</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="980"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1007"/>
         <source>Edit.Tool.Rotate</source>
         <translation>編輯.工具.旋轉</translation>
     </message>
@@ -559,312 +559,312 @@
         <translation type="vanished">編輯.工具.刪除</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="989"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1025"/>
         <source>Edit.Tool.Erase</source>
         <translation>編輯.工具.橡皮擦</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="998"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1034"/>
         <source>Edit.Tool.Paint</source>
         <translation>編輯.工具.上色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1016"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1052"/>
         <source>Edit.Tool.ColorPicker</source>
         <translation>編輯.工具.取色器</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1025"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1061"/>
         <source>Edit.Tool.Zoom</source>
         <translation>編輯.工具.縮放</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1034"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1070"/>
         <source>Edit.Tool.Pan</source>
         <translation>編輯.工具.平移視圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1043"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1079"/>
         <source>Edit.Tool.RotateView</source>
         <translation>編輯.工具.旋轉視圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1052"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1088"/>
         <source>Edit.Tool.Roll</source>
         <translation>編輯.工具.側滾</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1061"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1097"/>
         <source>Edit.Tool.ZoomRegion</source>
         <translation>編輯.工具.區域縮放</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1070"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1106"/>
         <source>Edit.Cancel</source>
         <translation>編輯.取消動作</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1079"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1115"/>
         <source>View.Preferences</source>
         <translation>視圖.偏好設定</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1088"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1124"/>
         <source>View.ZoomIn</source>
         <translation>視圖.放大</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1097"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1133"/>
         <source>View.ZoomOut</source>
         <translation>視圖.縮小</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1106"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1142"/>
         <source>View.ZoomExtents</source>
         <translation>視圖.縮放至全部</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1115"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1151"/>
         <source>View.LookAt</source>
         <translation>視圖.置中選取物件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1124"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1160"/>
         <source>View.MoveForward</source>
         <translation>視圖.向前移動</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1133"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1169"/>
         <source>View.MoveBackward</source>
         <translation>視圖.向後移動</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1142"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1178"/>
         <source>View.MoveLeft</source>
         <translation>視圖.向左移動</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1151"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1187"/>
         <source>View.MoveRight</source>
         <translation>視圖.向右移動</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1160"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1196"/>
         <source>View.MoveUp</source>
         <translation>視圖.向上移動</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1169"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1205"/>
         <source>View.MoveDown</source>
         <translation>視圖.向下移動</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1178"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1214"/>
         <source>View.Viewpoint.Front</source>
         <translation>視圖.視點.前</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1187"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1223"/>
         <source>View.Viewpoint.Back</source>
         <translation>視圖.視點.後</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1196"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1232"/>
         <source>View.Viewpoint.Top</source>
         <translation>視圖.視點.上</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1205"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1241"/>
         <source>View.Viewpoint.Bottom</source>
         <translation>視圖.視點.下</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1214"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1250"/>
         <source>View.Viewpoint.Left</source>
         <translation>視圖.視點.左</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1223"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1259"/>
         <source>View.Viewpoint.Right</source>
         <translation>視圖.視點.右</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1232"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1268"/>
         <source>View.Viewpoint.Home</source>
         <translation>視圖.視點.預設</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1241"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1277"/>
         <source>View.Cameras.None</source>
         <translation>視圖.相機.無</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1250"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1286"/>
         <source>View.Cameras.Camera01</source>
         <translation>視圖.相機.Camera01</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1259"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1295"/>
         <source>View.Cameras.Camera02</source>
         <translation>視圖.相機.Camera02</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1268"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1304"/>
         <source>View.Cameras.Camera03</source>
         <translation>視圖.相機.Camera03</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1277"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1313"/>
         <source>View.Cameras.Camera04</source>
         <translation>視圖.相機.Camera04</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1286"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1322"/>
         <source>View.Cameras.Camera05</source>
         <translation>視圖.相機.Camera05</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1295"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1331"/>
         <source>View.Cameras.Camera06</source>
         <translation>視圖.相機.Camera06</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1304"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1340"/>
         <source>View.Cameras.Camera07</source>
         <translation>視圖.相機.Camera07</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1313"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1349"/>
         <source>View.Cameras.Camera08</source>
         <translation>視圖.相機.Camera08</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1322"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1358"/>
         <source>View.Cameras.Camera09</source>
         <translation>視圖.相機.Camera09</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1331"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1367"/>
         <source>View.Cameras.Camera10</source>
         <translation>視圖.相機.Camera10</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1340"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1376"/>
         <source>View.Cameras.Camera11</source>
         <translation>視圖.相機.Camera11</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1349"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1385"/>
         <source>View.Cameras.Camera12</source>
         <translation>視圖.相機.Camera12</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1358"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1394"/>
         <source>View.Cameras.Camera13</source>
         <translation>視圖.相機.Camera13</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1367"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1403"/>
         <source>View.Cameras.Camera14</source>
         <translation>視圖.相機.Camera14</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1376"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1412"/>
         <source>View.Cameras.Camera15</source>
         <translation>視圖.相機.Camera15</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1385"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1421"/>
         <source>View.Cameras.Camera16</source>
         <translation>視圖.相機.Camera16</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1394"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1430"/>
         <source>View.Time.First</source>
         <translation>視圖.時間軸.第一個</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1403"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1439"/>
         <source>View.Time.Previous</source>
         <translation>視圖.時間軸.上一個</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1412"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1448"/>
         <source>View.Time.Next</source>
         <translation>視圖.時間軸.下一個</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1421"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1457"/>
         <source>View.Time.Last</source>
         <translation>視圖.時間軸.最後一個</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1430"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1466"/>
         <source>View.Time.InsertBefore</source>
         <translation>視圖.時間軸.在前面插入</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1439"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1475"/>
         <source>View.Time.InsertAfter</source>
         <translation>視圖.時間軸.在後面插入</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1448"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1484"/>
         <source>View.Time.Delete</source>
         <translation>視圖.時間軸.刪除</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1457"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1493"/>
         <source>View.Time.AddKeys</source>
         <translation>視圖.時間軸.新增關鍵影格</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1502"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1538"/>
         <source>View.SplitHorizontal</source>
         <translation>視圖.水平分割</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1511"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1547"/>
         <source>View.SplitVertical</source>
         <translation>視圖.垂直分割</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1520"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1556"/>
         <source>View.RemoveView</source>
         <translation>視圖.移除視圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1529"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1565"/>
         <source>View.ResetViews</source>
         <translation>視圖.重設視圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1538"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1574"/>
         <source>View.Toolbars.Standard</source>
         <translation>視圖.工具列.標準</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1547"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1583"/>
         <source>View.Toolbars.Tools</source>
         <translation>視圖.工具列.工具</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1556"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1592"/>
         <source>View.Toolbars.Time</source>
         <translation>視圖.工具列.時間</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1565"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1601"/>
         <source>View.Toolbars.Parts</source>
         <translation>視圖.工具列.零件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1574"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1610"/>
         <source>View.Toolbars.Colors</source>
         <translation>視圖.工具列.顏色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1583"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1619"/>
         <source>View.Toolbars.Properties</source>
         <translation>視圖.工具列.屬性</translation>
     </message>
@@ -873,27 +873,27 @@
         <translation type="vanished">視圖.工具列.時間軸</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1601"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1637"/>
         <source>View.Toolbars.Preview</source>
         <translation>視圖.工具列.預覽</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1610"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1646"/>
         <source>View.Toolbars.Terminal</source>
         <translation>視圖.工具列.終端機</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1619"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1655"/>
         <source>View.Toolbars.MinifigureBuilder</source>
         <translation>視圖.工具列.迷你人偶製作器</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1628"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1664"/>
         <source>View.Toolbars.Explode</source>
         <translation>視圖.工具列.爆炸圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1007"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1043"/>
         <source>Edit.Tool.Joints</source>
         <translation>編輯.工具.關節</translation>
     </message>
@@ -913,702 +913,722 @@
         <translation>編輯.吸附.切換連接關節</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1466"/>
+        <location filename="../../source/application/sw_commands.cpp" line="458"/>
+        <source>Edit.Snap.ConnectionSide.GrabAndPointer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_commands.cpp" line="467"/>
+        <source>Edit.Snap.ConnectionSide.LeastTurn</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_commands.cpp" line="476"/>
+        <source>Edit.Snap.ConnectionSide.FrontOnly</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_commands.cpp" line="1016"/>
+        <source>Edit.Tool.VectorConnection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_commands.cpp" line="1502"/>
         <source>View.Time.SetKeys</source>
         <translation>視圖.時間軸.設定關鍵影格</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1475"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1511"/>
         <source>View.Time.RemoveKeys</source>
         <translation>視圖.時間軸.移除關鍵影格</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1484"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1520"/>
         <source>View.Time.Play</source>
         <translation>視圖.時間軸.播放</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1493"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1529"/>
         <source>View.Time.Stop</source>
         <translation>視圖.時間軸.停止</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1592"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1628"/>
         <source>View.Toolbars.Steps</source>
         <translation>視圖.工具列.步驟</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1637"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1673"/>
         <source>View.Toolbars.Joints</source>
         <translation>視圖.工具列.關節</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1646"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1682"/>
         <source>View.Toolbars.Poses</source>
         <translation>視圖.工具列.姿勢</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1654"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1690"/>
         <source>View.Toolbars.Keyframes</source>
         <translation>視圖.工具列.關鍵影格</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1663"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1699"/>
         <source>View.LockInterface</source>
         <translation>視圖.鎖定介面</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1672"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1708"/>
         <source>View.FullScreen</source>
         <translation>視圖.全螢幕</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1681"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1717"/>
         <source>View.CloseCurrentTab</source>
         <translation>視圖.關閉目前標籤頁</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1690"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1726"/>
         <source>View.Shade.Wireframe</source>
         <translation>視圖.著色.線框</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1699"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1735"/>
         <source>View.Shade.Flat</source>
         <translation>視圖.著色.平坦</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1708"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1744"/>
         <source>View.Shade.DefaultLights</source>
         <translation>視圖.著色.預設燈光</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1717"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1753"/>
         <source>View.Lighting.Standard</source>
         <translation>視圖.照明.標準</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1726"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1762"/>
         <source>View.Lighting.Studio</source>
         <translation>視圖.照明.攝影棚</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1735"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1771"/>
         <source>View.Lighting.Matte</source>
         <translation>視圖.照明.霧面</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1744"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1780"/>
         <source>View.Lighting.Toon</source>
         <translation>視圖.照明.卡通</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1753"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1789"/>
         <source>View.Projection.Perspective</source>
         <translation>視圖.投影.透視</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1762"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1798"/>
         <source>View.Projection.Orthographic</source>
         <translation>視圖.投影.正交</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1771"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1807"/>
         <source>View.ToggleViewCube</source>
         <translation>視圖.切換視圖立方體</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1780"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1816"/>
         <source>View.ToggleAxisIcon</source>
         <translation>視圖.切換座標軸圖示</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1789"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1825"/>
         <source>View.ToggleGrid</source>
         <translation>視圖.切換網格</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1798"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1834"/>
         <source>View.FadePreviousSteps</source>
         <translation>視圖.淡化先前步驟</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1807"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1843"/>
         <source>View.StepView.Edit</source>
         <translation>視圖.步驟視圖.編輯</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1816"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1852"/>
         <source>View.StepView.Add</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1825"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1861"/>
         <source>View.StepView.Remove</source>
         <translation>視圖.步驟視圖.移除</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1834"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1870"/>
         <source>View.StepView.ToggleFollow</source>
         <translation>視圖.步驟視圖.切換跟隨</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1843"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1879"/>
         <source>View.NormalToFace</source>
         <translation>視圖.正對面</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1852"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1888"/>
         <source>View.Cutaway.Cube</source>
         <translation>視圖.剖面圖.立方體</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1861"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1897"/>
         <source>View.Cutaway.Sphere</source>
         <translation>視圖.剖面圖.球體</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1870"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1906"/>
         <source>View.Cutaway.Cylinder</source>
         <translation>視圖.剖面圖.圓柱體</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1879"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1915"/>
         <source>View.Cutaway.Grow</source>
         <translation>視圖.剖面圖.放大</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1888"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1924"/>
         <source>View.Cutaway.Shrink</source>
         <translation>視圖.剖面圖.縮小</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1897"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1933"/>
         <source>View.Cutaway.PushIn</source>
         <translation>視圖.剖面圖.推入</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1906"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1942"/>
         <source>View.Cutaway.PullOut</source>
         <translation>視圖.剖面圖.拉出</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1915"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1951"/>
         <source>View.Cutaway.ShadeColor</source>
         <translation>視圖.剖面圖.陰影顏色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1924"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1960"/>
         <source>View.Cutaway.Remove</source>
         <translation>視圖.剖面圖.移除</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1933"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1969"/>
         <source>View.Grid.ToggleAll</source>
         <translation>視圖.網格.切換全部</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1942"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1978"/>
         <source>View.Grid.ToggleHeightXZ</source>
         <translation>視圖.網格.切換XZ高度</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1951"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1987"/>
         <source>View.Grid.ToggleHeightYZ</source>
         <translation>視圖.網格.切換YZ高度</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1960"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1996"/>
         <source>View.Grid.ToggleHeightBehindModel</source>
         <translation>視圖.網格.切換模型後方高度</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1969"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2005"/>
         <source>View.Grid.ToggleAxisX</source>
         <translation>視圖.網格.切換X軸</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1978"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2014"/>
         <source>View.Grid.ToggleAxisY</source>
         <translation>視圖.網格.切換Y軸</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1987"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2023"/>
         <source>View.Grid.ToggleAxisZ</source>
         <translation>視圖.網格.切換Z軸</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1996"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2032"/>
         <source>View.Terminal.ToggleFollowModel</source>
         <translation>視圖.終端機.切換跟隨模型</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2005"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2041"/>
         <source>View.Terminal.GoToModelFolder</source>
         <translation>視圖.終端機.前往模型資料夾</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2014"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2050"/>
         <source>View.Terminal.OpenModelFolder</source>
         <translation>視圖.終端機.開啟模型資料夾</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2023"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2059"/>
         <source>View.Colors.ToggleSolid</source>
         <translation>視圖.顏色.切換實色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2032"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2068"/>
         <source>View.Colors.ToggleTranslucent</source>
         <translation>視圖.顏色.切換半透明</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2041"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2077"/>
         <source>View.Colors.ToggleSpecial</source>
         <translation>視圖.顏色.切換特殊</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2050"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2086"/>
         <source>Part.InsertColor.Current</source>
         <translation>零件.插入顏色.目前</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2059"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2095"/>
         <source>Part.InsertColor.Selected</source>
         <translation>零件.插入顏色.選取</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2068"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2104"/>
         <source>Part.InsertColor.LastInserted</source>
         <translation>零件.插入顏色.上次插入</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2077"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2113"/>
         <source>View.Parts.ToggleLockColor</source>
         <translation>視圖.零件.切換鎖定顏色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2086"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2122"/>
         <source>File.ToggleOpenMostRecent</source>
         <translation>檔案.切換開啟最近檔案</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2095"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2131"/>
         <source>File.ToggleRestoreTabLayout</source>
         <translation>檔案.切換還原標籤頁版面</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2104"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2140"/>
         <source>Edit.ToggleFixedDirectionKeys</source>
         <translation>編輯.切換固定方向鍵</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2113"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2149"/>
         <source>View.ToggleMeshLOD</source>
         <translation>視圖.切換網格細節級別</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2122"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2158"/>
         <source>View.ToggleHighlightNewParts</source>
         <translation>視圖.切換醒目提示新零件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2131"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2167"/>
         <source>View.ToggleFadeOnEdit</source>
         <translation>視圖.切換編輯時淡化</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2140"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2176"/>
         <source>View.ToggleFadeOnJointSet</source>
         <translation>視圖.切換設定關節時淡化</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2149"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2185"/>
         <source>View.ToggleFadeOnJointMove</source>
         <translation>視圖.切換移動關節時淡化</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2158"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2194"/>
         <source>View.ToggleHoverOutline</source>
         <translation>視圖.切換懸停輪廓</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2166"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2202"/>
         <source>View.ToggleConnectionPoints</source>
         <translation>視圖.切換連接點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2175"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2211"/>
         <source>View.Grid.ToggleStuds</source>
         <translation>視圖.網格.切換凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2184"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2220"/>
         <source>View.Grid.ToggleLines</source>
         <translation>視圖.網格.切換線條</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2193"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2229"/>
         <source>View.ToggleAutomateEdgeColor</source>
         <translation>視圖.切換自動邊緣顏色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2202"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2238"/>
         <source>View.HighlightStyle.Outline</source>
         <translation>視圖.醒目提示樣式.輪廓</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2211"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2247"/>
         <source>View.HighlightStyle.TintAndEdges</source>
         <translation>視圖.醒目提示樣式.色調與邊緣</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2220"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2256"/>
         <source>View.HighlightStyle.IncreaseOutlineWidth</source>
         <translation>視圖.醒目提示樣式.增加輪廓寬度</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2229"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2265"/>
         <source>View.HighlightStyle.DecreaseOutlineWidth</source>
         <translation>視圖.醒目提示樣式.減少輪廓寬度</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2238"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2274"/>
         <source>View.StudStyle.Plain</source>
         <translation>視圖.凸點樣式.普通</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2247"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2283"/>
         <source>View.StudStyle.ThinLinesLogo</source>
         <translation>視圖.凸點樣式.細線標誌</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2256"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2292"/>
         <source>View.StudStyle.OutlineLogo</source>
         <translation>視圖.凸點樣式.輪廓標誌</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2265"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2301"/>
         <source>View.StudStyle.SharpTopLogo</source>
         <translation>視圖.凸點樣式.尖頂標誌</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2274"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2310"/>
         <source>View.StudStyle.RoundedTopLogo</source>
         <translation>視圖.凸點樣式.圓頂標誌</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2283"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2319"/>
         <source>View.StudStyle.FlattenedLogo</source>
         <translation>視圖.凸點樣式.扁平標誌</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2292"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2328"/>
         <source>View.StudStyle.HighContrast</source>
         <translation>視圖.凸點樣式.高對比度</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2301"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2337"/>
         <source>View.StudStyle.HighContrastLogo</source>
         <translation>視圖.凸點樣式.高對比標誌</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2310"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2346"/>
         <source>View.ToggleEdgeLines</source>
         <translation>視圖.切換邊線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2319"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2355"/>
         <source>View.ToggleConditionalLines</source>
         <translation>視圖.切換條件線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2328"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2364"/>
         <source>View.Preview.ToggleSyncRendering</source>
         <translation>視圖.預覽.切換同步算圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2337"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2373"/>
         <source>View.Preview.Shade.Wireframe</source>
         <translation>視圖.預覽.著色.線框</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2346"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2382"/>
         <source>View.Preview.Shade.Flat</source>
         <translation>視圖.預覽.著色.平坦</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2355"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2391"/>
         <source>View.Preview.Shade.DefaultLights</source>
         <translation>視圖.預覽.著色.預設燈光</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2364"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2400"/>
         <source>View.Preview.ToggleEdgeLines</source>
         <translation>視圖.預覽.切換邊線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2373"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2409"/>
         <source>View.Preview.ToggleConditionalLines</source>
         <translation>視圖.預覽.切換條件線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2382"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2418"/>
         <source>View.Parts.ToggleSyncRendering</source>
         <translation>視圖.零件.切換同步算圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2391"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2427"/>
         <source>View.Parts.Shade.Wireframe</source>
         <translation>視圖.零件.著色.線框</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2400"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2436"/>
         <source>View.Parts.Shade.Flat</source>
         <translation>視圖.零件.著色.平坦</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2409"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2445"/>
         <source>View.Parts.Shade.DefaultLights</source>
         <translation>視圖.零件.著色.預設燈光</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2418"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2454"/>
         <source>View.Parts.ToggleEdgeLines</source>
         <translation>視圖.零件.切換邊線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2427"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2463"/>
         <source>View.Parts.ToggleConditionalLines</source>
         <translation>視圖.零件.切換條件線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2436"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2472"/>
         <source>View.MinifigureBuilder.ToggleSyncRendering</source>
         <translation>視圖.迷你人偶製作器.切換同步算圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2445"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2481"/>
         <source>View.MinifigureBuilder.Shade.Wireframe</source>
         <translation>視圖.迷你人偶製作器.著色.線框</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2454"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2490"/>
         <source>View.MinifigureBuilder.Shade.Flat</source>
         <translation>視圖.迷你人偶製作器.著色.平坦</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2463"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2499"/>
         <source>View.MinifigureBuilder.Shade.DefaultLights</source>
         <translation>視圖.迷你人偶製作器.著色.預設燈光</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2472"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2508"/>
         <source>View.MinifigureBuilder.ToggleEdgeLines</source>
         <translation>視圖.迷你人偶製作器.切換邊線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2481"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2517"/>
         <source>View.MinifigureBuilder.ToggleConditionalLines</source>
         <translation>視圖.迷你人偶製作器.切換條件線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2490"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2526"/>
         <source>View.Parts.ToggleSnapToTiles</source>
         <translation>視圖.零件.切換吸附到縮圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2499"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2535"/>
         <source>View.Preview.ToggleViewCube</source>
         <translation>視圖.預覽.切換視圖立方體</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2508"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2544"/>
         <source>View.Preview.ToggleAxisIcon</source>
         <translation>視圖.預覽.切換座標軸圖示</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2517"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2553"/>
         <source>File.ToggleLoadPartsBeforeShowing</source>
         <translation>檔案.切換顯示前載入零件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2526"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2562"/>
         <source>View.Preview.ToggleKeepSelection</source>
         <translation>視圖.預覽.切換保留選取</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2535"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2571"/>
         <source>Part.Insert</source>
         <translation>零件.插入</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2544"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2580"/>
         <source>Part.ToggleFirstPartAtOrigin</source>
         <translation>零件.切換首個零件置於原點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2553"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2589"/>
         <source>Part.Delete</source>
         <translation>零件.刪除</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2562"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2598"/>
         <source>Part.Duplicate</source>
         <translation>零件.複製一份</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2571"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2607"/>
         <source>Part.PaintSelected</source>
         <translation>零件.上色選取項目</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2580"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2616"/>
         <source>Part.SetJoint</source>
         <translation>零件.設定關節</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2589"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2625"/>
         <source>Part.JointMove</source>
         <translation>零件.移動關節</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2598"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2634"/>
         <source>Part.JointRotate</source>
         <translation>零件.旋轉關節</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2607"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2643"/>
         <source>Part.JointMode</source>
         <translation>零件.關節模式</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2616"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2652"/>
         <source>Part.JointModeEnd</source>
         <translation>零件.結束關節模式</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2625"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2661"/>
         <source>Part.ResetPivotPoint</source>
         <translation>零件.重設樞軸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2634"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2670"/>
         <source>Part.RemoveKeyFrames</source>
         <translation>零件.移除關鍵影格</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2643"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2679"/>
         <source>Part.ControlPoint.Insert</source>
         <translation>零件.控制點.插入</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2652"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2688"/>
         <source>Part.ControlPoint.Remove</source>
         <translation>零件.控制點.移除</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2661"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2697"/>
         <source>Part.ControlPoint.Tangent</source>
         <translation>零件.控制點.切線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2670"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2706"/>
         <source>Part.ControlPoint.AlignTangent</source>
         <translation>零件.控制點.對齊切線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2679"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2715"/>
         <source>Part.ControlPoint.AlignX</source>
         <translation>零件.控制點.對齊X</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2688"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2724"/>
         <source>Part.ControlPoint.AlignY</source>
         <translation>零件.控制點.對齊Y</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2697"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2733"/>
         <source>Part.ControlPoint.AlignZ</source>
         <translation>零件.控制點.對齊Z</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2706"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2742"/>
         <source>Part.TrainTrack.FocusNext</source>
         <translation>零件.火車軌道.聚焦下一個</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2715"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2751"/>
         <source>Part.TrainTrack.FocusPrevious</source>
         <translation>零件.火車軌道.聚焦上一個</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2724"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2760"/>
         <source>Part.TrainTrack.Rotate</source>
         <translation>零件.火車軌道.旋轉</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2733"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2769"/>
         <source>Part.Move.PlusX</source>
         <translation>零件.移動.+X</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2742"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2778"/>
         <source>Part.Move.MinusX</source>
         <translation>零件.移動.-X</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2751"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2787"/>
         <source>Part.Move.PlusY</source>
         <translation>零件.移動.+Y</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2760"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2796"/>
         <source>Part.Move.MinusY</source>
         <translation>零件.移動.-Y</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2769"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2805"/>
         <source>Part.Move.PlusZ</source>
         <translation>零件.移動.+Z</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2778"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2814"/>
         <source>Part.Move.MinusZ</source>
         <translation>零件.移動.-Z</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2787"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2823"/>
         <source>Part.Rotate.PlusX</source>
         <translation>零件.旋轉.+X</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2796"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2832"/>
         <source>Part.Rotate.MinusX</source>
         <translation>零件.旋轉.-X</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2805"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2841"/>
         <source>Part.Rotate.PlusY</source>
         <translation>零件.旋轉.+Y</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2814"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2850"/>
         <source>Part.Rotate.MinusY</source>
         <translation>零件.旋轉.-Y</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2823"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2859"/>
         <source>Part.Rotate.PlusZ</source>
         <translation>零件.旋轉.+Z</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2832"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2868"/>
         <source>Part.Rotate.MinusZ</source>
         <translation>零件.旋轉.-Z</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2841"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2877"/>
         <source>Part.MinifigureBuilder</source>
         <translation>零件.迷你人偶製作器</translation>
     </message>
@@ -1617,322 +1637,322 @@
         <translation type="vanished">零件.人偶嚮導</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2850"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2886"/>
         <source>Part.Array</source>
         <translation>零件.陣列</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2859"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2895"/>
         <source>Part.ViewSelectedModel</source>
         <translation>零件.開啟選取子模型</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2868"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2904"/>
         <source>Part.MoveSelectionToModel</source>
         <translation>零件.移至新子模型</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2877"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2913"/>
         <source>Part.InlineSelectedModels</source>
         <translation>零件.內嵌選取子模型</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2886"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2922"/>
         <source>Part.FlattenModel</source>
         <translation>零件.攤平子模型</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2895"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2931"/>
         <source>Part.EditSelectedSubmodel</source>
         <translation>零件.編輯選取子模型</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2904"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2940"/>
         <source>Part.EditEndSubmodel</source>
         <translation>零件.結束子模型編輯</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2913"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2949"/>
         <source>Part.Group</source>
         <translation>零件.群組</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2922"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2958"/>
         <source>Part.Ungroup</source>
         <translation>零件.取消群組</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2931"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2967"/>
         <source>Part.GroupAdd</source>
         <translation>零件.加入群組</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2940"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2976"/>
         <source>Part.GroupRemove</source>
         <translation>零件.從群組移除</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2949"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2985"/>
         <source>Part.GroupEdit</source>
         <translation>零件.編輯群組</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2958"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2994"/>
         <source>Part.HideSelected</source>
         <translation>零件.隱藏選取項目</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2967"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3003"/>
         <source>Part.HideUnselected</source>
         <translation>零件.隱藏未選取項目</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2976"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3012"/>
         <source>Part.UnhideSelected</source>
         <translation>零件.顯示選取項目</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2985"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3021"/>
         <source>Part.UnhideAll</source>
         <translation>零件.全部顯示</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2994"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3030"/>
         <source>Part.ShowEarlier</source>
         <translation>零件.提前顯示</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3003"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3039"/>
         <source>Part.ShowLater</source>
         <translation>零件.延後顯示</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3012"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3048"/>
         <source>Model.New</source>
         <translation>模型.新增子模型</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3021"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3057"/>
         <source>Model.Properties</source>
         <translation>模型.屬性</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3030"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3066"/>
         <source>Model.List</source>
         <translation>模型.清單</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3039"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3075"/>
         <source>Model.Model01</source>
         <translation>模型.Model01</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3048"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3084"/>
         <source>Model.Model02</source>
         <translation>模型.Model02</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3057"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3093"/>
         <source>Model.Model03</source>
         <translation>模型.Model03</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3066"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3102"/>
         <source>Model.Model04</source>
         <translation>模型.Model04</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3075"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3111"/>
         <source>Model.Model05</source>
         <translation>模型.Model05</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3084"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3120"/>
         <source>Model.Model06</source>
         <translation>模型.Model06</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3093"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3129"/>
         <source>Model.Model07</source>
         <translation>模型.Model07</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3102"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3138"/>
         <source>Model.Model08</source>
         <translation>模型.Model08</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3111"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3147"/>
         <source>Model.Model09</source>
         <translation>模型.Model09</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3120"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3156"/>
         <source>Model.Model10</source>
         <translation>模型.Model10</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3129"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3165"/>
         <source>Model.Model11</source>
         <translation>模型.Model11</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3138"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3174"/>
         <source>Model.Model12</source>
         <translation>模型.Model12</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3147"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3183"/>
         <source>Model.Model13</source>
         <translation>模型.Model13</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3156"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3192"/>
         <source>Model.Model14</source>
         <translation>模型.Model14</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3165"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3201"/>
         <source>Model.Model15</source>
         <translation>模型.Model15</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3174"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3210"/>
         <source>Model.Model16</source>
         <translation>模型.Model16</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3183"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3219"/>
         <source>Model.Model17</source>
         <translation>模型.Model17</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3192"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3228"/>
         <source>Model.Model18</source>
         <translation>模型.Model18</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3201"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3237"/>
         <source>Model.Model19</source>
         <translation>模型.Model19</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3210"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3246"/>
         <source>Model.Model20</source>
         <translation>模型.Model20</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3219"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3255"/>
         <source>Model.Model21</source>
         <translation>模型.Model21</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3228"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3264"/>
         <source>Model.Model22</source>
         <translation>模型.Model22</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3237"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3273"/>
         <source>Model.Model23</source>
         <translation>模型.Model23</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3246"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3282"/>
         <source>Model.Model24</source>
         <translation>模型.Model24</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3255"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3291"/>
         <source>Model.Model25</source>
         <translation>模型.Model25</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3264"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3300"/>
         <source>Model.Model26</source>
         <translation>模型.Model26</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3273"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3309"/>
         <source>Model.Model27</source>
         <translation>模型.Model27</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3282"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3318"/>
         <source>Model.Model28</source>
         <translation>模型.Model28</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3291"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3327"/>
         <source>Model.Model29</source>
         <translation>模型.Model29</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3300"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3336"/>
         <source>Model.Model30</source>
         <translation>模型.Model30</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3309"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3345"/>
         <source>Model.Model31</source>
         <translation>模型.Model31</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3318"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3354"/>
         <source>Model.Model32</source>
         <translation>模型.Model32</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3327"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3363"/>
         <source>Model.Model33</source>
         <translation>模型.Model33</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3336"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3372"/>
         <source>Model.Model34</source>
         <translation>模型.Model34</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3345"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3381"/>
         <source>Model.Model35</source>
         <translation>模型.Model35</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3354"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3390"/>
         <source>Model.Model36</source>
         <translation>模型.Model36</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3363"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3399"/>
         <source>Model.Model37</source>
         <translation>模型.Model37</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3372"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3408"/>
         <source>Model.Model38</source>
         <translation>模型.Model38</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3381"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3417"/>
         <source>Model.Model39</source>
         <translation>模型.Model39</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3390"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3426"/>
         <source>Model.Model40</source>
         <translation>模型.Model40</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3399"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3435"/>
         <source>Help.WhatsThis</source>
         <translation>說明.這是什麼</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3408"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3444"/>
         <source>Help.HomePage</source>
         <translation>說明.首頁</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3417"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3453"/>
         <source>Help.BugReport</source>
         <translation>說明.回報錯誤</translation>
     </message>
@@ -1941,7 +1961,7 @@
         <translation type="vanished">說明.檢查更新</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3426"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3462"/>
         <source>Help.About</source>
         <translation>說明.關於</translation>
     </message>
@@ -2100,97 +2120,97 @@
 <context>
     <name>ContextMenu</name>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3528"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3565"/>
         <source>Submodel</source>
         <translation>子模型</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3529"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3566"/>
         <source>Control Points</source>
         <translation>控制點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3530"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3567"/>
         <source>Align to Axis</source>
         <translation>與軸線對齊</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3531"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3568"/>
         <source>View</source>
         <translation>視圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3563"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3600"/>
         <source>Import</source>
         <translation>匯入</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3564"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3601"/>
         <source>Export</source>
         <translation>匯出</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3565"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3602"/>
         <source>Render</source>
         <translation>算圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3566"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3603"/>
         <source>Selection Mode</source>
         <translation>選擇模式</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3567"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3604"/>
         <source>Transform</source>
         <translation>變換</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3568"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3605"/>
         <source>Tools</source>
         <translation>工具</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3569"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3606"/>
         <source>Toolbars</source>
         <translation>工具列</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3570"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3607"/>
         <source>Viewpoint</source>
         <translation>視點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3571"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3608"/>
         <source>Cutaway</source>
         <translation>剖面圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3572"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3609"/>
         <source>Camera</source>
         <translation>相機</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3573"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3610"/>
         <source>Projection</source>
         <translation>投影</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3574"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3611"/>
         <source>Shading</source>
         <translation>著色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3575"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3612"/>
         <source>Joint</source>
         <translation>關節</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3576"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3613"/>
         <source>Group</source>
         <translation>群組</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3577"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3614"/>
         <source>Visibility</source>
         <translation>可見性</translation>
     </message>
@@ -2338,27 +2358,27 @@
         <translation>說明書...</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="468"/>
+        <location filename="../../source/application/sw_commands.cpp" line="495"/>
         <source>Single Selection</source>
         <translation>單一選取</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="477"/>
+        <location filename="../../source/application/sw_commands.cpp" line="504"/>
         <source>Part Selection</source>
         <translation>零件選取</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="486"/>
+        <location filename="../../source/application/sw_commands.cpp" line="513"/>
         <source>Color Selection</source>
         <translation>顏色選取</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="495"/>
+        <location filename="../../source/application/sw_commands.cpp" line="522"/>
         <source>Part and Color Selection</source>
         <translation>零件與顏色選取</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="504"/>
+        <location filename="../../source/application/sw_commands.cpp" line="531"/>
         <source>Relative Transforms</source>
         <translation>相對變換</translation>
     </message>
@@ -2367,7 +2387,7 @@
         <translation type="vanished">移動吸附已啟用</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="918"/>
+        <location filename="../../source/application/sw_commands.cpp" line="945"/>
         <source>Point Light</source>
         <translation>點光源</translation>
     </message>
@@ -2377,37 +2397,37 @@
         <translation type="obsolete">聚光燈</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="936"/>
+        <location filename="../../source/application/sw_commands.cpp" line="963"/>
         <source>Directional Light</source>
         <translation>定向光</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="945"/>
+        <location filename="../../source/application/sw_commands.cpp" line="972"/>
         <source>Area Light</source>
         <translation>區域光</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1431"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1467"/>
         <source>Insert Before</source>
         <translation>在前面插入</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1440"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1476"/>
         <source>Insert After</source>
         <translation>在後面插入</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1593"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1629"/>
         <source>Steps Panel</source>
         <translation>步驟面板</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2635"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2671"/>
         <source>Remove &amp;Keyframes</source>
         <translation>移除關鍵影格</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2842"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2878"/>
         <source>&amp;Minifigure Builder</source>
         <translation>迷你人偶製作器</translation>
     </message>
@@ -2416,7 +2436,7 @@
         <translation type="vanished">開啟選定模型</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2896"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2932"/>
         <source>Edit Selected Submodel</source>
         <translation>編輯選取子模型</translation>
     </message>
@@ -2425,7 +2445,7 @@
         <translation type="vanished">結束子模型編輯</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3013"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3049"/>
         <source>New Submodel...</source>
         <translation>新增子模型...</translation>
     </message>
@@ -2568,37 +2588,37 @@
         <translation type="vanished">反選</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="459"/>
+        <location filename="../../source/application/sw_commands.cpp" line="486"/>
         <source>Select by Na&amp;me...</source>
         <translation>依名稱選取...</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="513"/>
+        <location filename="../../source/application/sw_commands.cpp" line="540"/>
         <source>Absolute Transforms</source>
         <translation>絕對變換</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="522"/>
+        <location filename="../../source/application/sw_commands.cpp" line="549"/>
         <source>Toggle Relative Transforms</source>
         <translation>切換相對變換</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="531"/>
+        <location filename="../../source/application/sw_commands.cpp" line="558"/>
         <source>Rotate Separately</source>
         <translation>分別旋轉</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="540"/>
+        <location filename="../../source/application/sw_commands.cpp" line="567"/>
         <source>Rotate Together</source>
         <translation>一起旋轉</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="549"/>
+        <location filename="../../source/application/sw_commands.cpp" line="576"/>
         <source>Toggle Separate Transforms</source>
         <translation>切換分別變換</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="558"/>
+        <location filename="../../source/application/sw_commands.cpp" line="585"/>
         <source>Move Snap</source>
         <translation>移動吸附</translation>
     </message>
@@ -2663,82 +2683,82 @@
         <translation type="vanished">角度吸附已啟用</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="765"/>
+        <location filename="../../source/application/sw_commands.cpp" line="792"/>
         <source>1 Degree</source>
         <translation>1 度</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="774"/>
+        <location filename="../../source/application/sw_commands.cpp" line="801"/>
         <source>5 Degrees</source>
         <translation>5 度</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="783"/>
+        <location filename="../../source/application/sw_commands.cpp" line="810"/>
         <source>15 Degrees</source>
         <translation>15 度</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="792"/>
+        <location filename="../../source/application/sw_commands.cpp" line="819"/>
         <source>22.5 Degrees</source>
         <translation>22.5 度</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="801"/>
+        <location filename="../../source/application/sw_commands.cpp" line="828"/>
         <source>30 Degrees</source>
         <translation>30 度</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="810"/>
+        <location filename="../../source/application/sw_commands.cpp" line="837"/>
         <source>45 Degrees</source>
         <translation>45 度</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="819"/>
+        <location filename="../../source/application/sw_commands.cpp" line="846"/>
         <source>60 Degrees</source>
         <translation>60 度</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="828"/>
+        <location filename="../../source/application/sw_commands.cpp" line="855"/>
         <source>90 Degrees</source>
         <translation>90 度</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="837"/>
+        <location filename="../../source/application/sw_commands.cpp" line="864"/>
         <source>180 Degrees</source>
         <translation>180 度</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="846"/>
+        <location filename="../../source/application/sw_commands.cpp" line="873"/>
         <source>Custom...</source>
         <translation>自訂...</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="864"/>
+        <location filename="../../source/application/sw_commands.cpp" line="891"/>
         <source>Transform</source>
         <translation>變換</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="873"/>
+        <location filename="../../source/application/sw_commands.cpp" line="900"/>
         <source>Absolute Translation</source>
         <translation>絕對平移</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="882"/>
+        <location filename="../../source/application/sw_commands.cpp" line="909"/>
         <source>Relative Translation</source>
         <translation>相對平移</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="891"/>
+        <location filename="../../source/application/sw_commands.cpp" line="918"/>
         <source>Absolute Rotation</source>
         <translation>絕對旋轉</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="900"/>
+        <location filename="../../source/application/sw_commands.cpp" line="927"/>
         <source>Relative Rotation</source>
         <translation>相對旋轉</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="909"/>
+        <location filename="../../source/application/sw_commands.cpp" line="936"/>
         <source>Insert</source>
         <translation>插入</translation>
     </message>
@@ -2747,27 +2767,27 @@
         <translation type="vanished">點光源</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="927"/>
+        <location filename="../../source/application/sw_commands.cpp" line="954"/>
         <source>Spotlight</source>
         <translation>聚光燈</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="954"/>
+        <location filename="../../source/application/sw_commands.cpp" line="981"/>
         <source>Camera</source>
         <translation>相機</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="963"/>
+        <location filename="../../source/application/sw_commands.cpp" line="990"/>
         <source>Select</source>
         <translation>選擇</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="972"/>
+        <location filename="../../source/application/sw_commands.cpp" line="999"/>
         <source>Move</source>
         <translation>移動</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="981"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1008"/>
         <source>Rotate</source>
         <translation>旋轉</translation>
     </message>
@@ -2776,42 +2796,42 @@
         <translation type="vanished">刪除</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="999"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1035"/>
         <source>Paint</source>
         <translation>上色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1017"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1053"/>
         <source>Color Picker</source>
         <translation>取色器</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1026"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1062"/>
         <source>Zoom</source>
         <translation>縮放</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1035"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1071"/>
         <source>Pan</source>
         <translation>平移視圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1044"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1080"/>
         <source>Rotate View</source>
         <translation>旋轉視圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1053"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1089"/>
         <source>Roll</source>
         <translation>側滾</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1062"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1098"/>
         <source>Zoom Region</source>
         <translation>區域縮放</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1071"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1107"/>
         <source>Cancel Action</source>
         <translation>取消動作</translation>
     </message>
@@ -2820,167 +2840,167 @@
         <translation type="vanished">偏好設置...</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1089"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1125"/>
         <source>Zoom In</source>
         <translation>放大</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1098"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1134"/>
         <source>Zoom Out</source>
         <translation>縮小</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1107"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1143"/>
         <source>Zoom E&amp;xtents</source>
         <translation>縮放至全部</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1116"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1152"/>
         <source>Look At</source>
         <translation>置中選取物件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1125"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1161"/>
         <source>Move Forward</source>
         <translation>向前移動</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1134"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1170"/>
         <source>Move Backward</source>
         <translation>向後移動</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1143"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1179"/>
         <source>Move Left</source>
         <translation>向左移動</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1152"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1188"/>
         <source>Move Right</source>
         <translation>向右移動</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1161"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1197"/>
         <source>Move Up</source>
         <translation>向上移動</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1170"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1206"/>
         <source>Move Down</source>
         <translation>向下移動</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1179"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1215"/>
         <source>&amp;Front</source>
         <translation>前</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1188"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1224"/>
         <source>&amp;Back</source>
         <translation>後</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1197"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1233"/>
         <source>&amp;Top</source>
         <translation>上</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1206"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1242"/>
         <source>B&amp;ottom</source>
         <translation>下</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1215"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1251"/>
         <source>&amp;Left</source>
         <translation>左</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1224"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1260"/>
         <source>&amp;Right</source>
         <translation>右</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1233"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1269"/>
         <source>&amp;Home</source>
         <translation>預設</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1251"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1287"/>
         <source>Camera 1</source>
         <translation>相機 1</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1260"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1296"/>
         <source>Camera 2</source>
         <translation>相機 2</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1269"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1305"/>
         <source>Camera 3</source>
         <translation>相機 3</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1278"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1314"/>
         <source>Camera 4</source>
         <translation>相機 4</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1287"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1323"/>
         <source>Camera 5</source>
         <translation>相機 5</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1296"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1332"/>
         <source>Camera 6</source>
         <translation>相機 6</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1305"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1341"/>
         <source>Camera 7</source>
         <translation>相機 7</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1314"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1350"/>
         <source>Camera 8</source>
         <translation>相機 8</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1323"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1359"/>
         <source>Camera 9</source>
         <translation>相機 9</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1332"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1368"/>
         <source>Camera 10</source>
         <translation>相機 10</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1341"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1377"/>
         <source>Camera 11</source>
         <translation>相機 11</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1350"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1386"/>
         <source>Camera 12</source>
         <translation>相機 12</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1359"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1395"/>
         <source>Camera 13</source>
         <translation>相機 13</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1368"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1404"/>
         <source>Camera 14</source>
         <translation>相機 14</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1377"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1413"/>
         <source>Camera 15</source>
         <translation>相機 15</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1386"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1422"/>
         <source>Camera 16</source>
         <translation>相機 16</translation>
     </message>
@@ -2989,22 +3009,22 @@
         <translation type="vanished">重置</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1395"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1431"/>
         <source>First</source>
         <translation>第一個</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1404"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1440"/>
         <source>Previous</source>
         <translation>上一個</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1413"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1449"/>
         <source>Next</source>
         <translation>下一個</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1422"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1458"/>
         <source>Last</source>
         <translation>最後一個</translation>
     </message>
@@ -3013,27 +3033,27 @@
         <translation type="vanished">移除步驟</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1458"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1494"/>
         <source>Add Keys</source>
         <translation>新增關鍵影格</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1503"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1539"/>
         <source>Split &amp;Horizontal</source>
         <translation>水平分割</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1512"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1548"/>
         <source>Split &amp;Vertical</source>
         <translation>垂直分割</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1521"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1557"/>
         <source>Re&amp;move View</source>
         <translation>移除視圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1530"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1566"/>
         <source>Rese&amp;t Views</source>
         <translation>重設視圖</translation>
     </message>
@@ -3070,252 +3090,252 @@
         <translation type="vanished">預覽</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1673"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1709"/>
         <source>&amp;Full Screen</source>
         <translation>全螢幕</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1682"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1718"/>
         <source>Close &amp;Tab</source>
         <translation>關閉標籤頁</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1691"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1727"/>
         <source>&amp;Wireframe</source>
         <translation>線框</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1700"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1736"/>
         <source>&amp;Flat Shading</source>
         <translation>平面著色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1709"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1745"/>
         <source>&amp;Default Lights</source>
         <translation>預設燈光</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1718"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1754"/>
         <source>&amp;Standard Lighting</source>
         <translation>標準照明</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1727"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1763"/>
         <source>St&amp;udio Lighting</source>
         <translation>攝影棚照明</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1736"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1772"/>
         <source>&amp;Matte Lighting</source>
         <translation>霧面照明</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1745"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1781"/>
         <source>&amp;Toon Lighting</source>
         <translation>卡通照明</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1754"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1790"/>
         <source>&amp;Perspective</source>
         <translation>透視</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1763"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1799"/>
         <source>&amp;Orthographic</source>
         <translation>正交</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1772"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1808"/>
         <source>View Cube</source>
         <translation>視圖立方體</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1781"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1817"/>
         <source>Axis Icon</source>
         <translation>軸向圖示</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1790"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1826"/>
         <source>Base Grid</source>
         <translation>基礎網格</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1799"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1835"/>
         <source>Fade Previous Steps</source>
         <translation>淡化先前步驟</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1808"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1844"/>
         <source>Step View...</source>
         <translation>步驟視圖...</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1826"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1862"/>
         <source>Remove Step View</source>
         <translation>移除步驟視圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1835"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1871"/>
         <source>Follow Step Views</source>
         <translation>跟隨步驟視圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1844"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1880"/>
         <source>Normal to Face</source>
         <translation>正對面</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1853"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1889"/>
         <source>&amp;Cube</source>
         <translation>立方體</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1862"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1898"/>
         <source>&amp;Sphere</source>
         <translation>球體</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1871"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1907"/>
         <source>C&amp;ylinder</source>
         <translation>圓柱體</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1880"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1916"/>
         <source>&amp;Grow</source>
         <translation>放大</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1889"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1925"/>
         <source>S&amp;hrink</source>
         <translation>縮小</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1898"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1934"/>
         <source>Push &amp;In</source>
         <translation>推入</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1907"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1943"/>
         <source>Pull &amp;Out</source>
         <translation>拉出</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1916"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1952"/>
         <source>Sh&amp;ade Color...</source>
         <translation>陰影顏色...</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1925"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1961"/>
         <source>&amp;Remove</source>
         <translation>移除</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1943"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1979"/>
         <source>XZ Height Grid</source>
         <translation>XZ 高度網格</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1952"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1988"/>
         <source>YZ Height Grid</source>
         <translation>YZ 高度網格</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1961"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1997"/>
         <source>Height Grids Behind Model</source>
         <translation>模型後方高度網格</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1970"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2006"/>
         <source>X Axis Line</source>
         <translation>X 軸線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1979"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2015"/>
         <source>Y Axis Line</source>
         <translation>Y 軸線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1988"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2024"/>
         <source>Z Axis Line</source>
         <translation>Z 軸線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1997"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2033"/>
         <source>Follow Model Folder</source>
         <translation>跟隨模型資料夾</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2006"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2042"/>
         <source>Go to Model Folder</source>
         <translation>前往模型資料夾</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2015"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2051"/>
         <source>Open Model Folder</source>
         <translation>開啟模型資料夾</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2024"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2060"/>
         <source>Solid Colors</source>
         <translation>實色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2033"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2069"/>
         <source>Translucent Colors</source>
         <translation>半透明色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2042"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2078"/>
         <source>Special Colors</source>
         <translation>特殊色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2536"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2572"/>
         <source>&amp;Insert Part</source>
         <translation>插入零件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2581"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2617"/>
         <source>&amp;Set Joint</source>
         <translation>設定關節</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2590"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2626"/>
         <source>&amp;Move Joint</source>
         <translation>移動關節</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2599"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2635"/>
         <source>&amp;Rotate Joint</source>
         <translation>旋轉關節</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2608"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2644"/>
         <source>Joint &amp;Mode</source>
         <translation>關節模式</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2617"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2653"/>
         <source>&amp;End Joint Mode</source>
         <translation>結束關節模式</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2860"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2896"/>
         <source>Open Selected Submodel</source>
         <translation>開啟選取子模型</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2869"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2905"/>
         <source>Move to New Submodel...</source>
         <translation>移至新子模型...</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2878"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2914"/>
         <source>Inline Selected Submodels</source>
         <translation>內嵌選取子模型</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2887"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2923"/>
         <source>Flatten Submodels</source>
         <translation>攤平子模型</translation>
     </message>
@@ -3324,227 +3344,227 @@
         <translation type="vanished">結束模式</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3040"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3076"/>
         <source>Submodel 1</source>
         <translation>子模型 1</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3049"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3085"/>
         <source>Submodel 2</source>
         <translation>子模型 2</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3058"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3094"/>
         <source>Submodel 3</source>
         <translation>子模型 3</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3067"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3103"/>
         <source>Submodel 4</source>
         <translation>子模型 4</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3076"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3112"/>
         <source>Submodel 5</source>
         <translation>子模型 5</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3085"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3121"/>
         <source>Submodel 6</source>
         <translation>子模型 6</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3094"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3130"/>
         <source>Submodel 7</source>
         <translation>子模型 7</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3103"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3139"/>
         <source>Submodel 8</source>
         <translation>子模型 8</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3112"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3148"/>
         <source>Submodel 9</source>
         <translation>子模型 9</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3121"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3157"/>
         <source>Submodel 10</source>
         <translation>子模型 10</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3130"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3166"/>
         <source>Submodel 11</source>
         <translation>子模型 11</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3139"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3175"/>
         <source>Submodel 12</source>
         <translation>子模型 12</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3148"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3184"/>
         <source>Submodel 13</source>
         <translation>子模型 13</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3157"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3193"/>
         <source>Submodel 14</source>
         <translation>子模型 14</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3166"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3202"/>
         <source>Submodel 15</source>
         <translation>子模型 15</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3175"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3211"/>
         <source>Submodel 16</source>
         <translation>子模型 16</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3184"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3220"/>
         <source>Submodel 17</source>
         <translation>子模型 17</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3193"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3229"/>
         <source>Submodel 18</source>
         <translation>子模型 18</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3202"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3238"/>
         <source>Submodel 19</source>
         <translation>子模型 19</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3211"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3247"/>
         <source>Submodel 20</source>
         <translation>子模型 20</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3220"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3256"/>
         <source>Submodel 21</source>
         <translation>子模型 21</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3229"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3265"/>
         <source>Submodel 22</source>
         <translation>子模型 22</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3238"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3274"/>
         <source>Submodel 23</source>
         <translation>子模型 23</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3247"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3283"/>
         <source>Submodel 24</source>
         <translation>子模型 24</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3256"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3292"/>
         <source>Submodel 25</source>
         <translation>子模型 25</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3265"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3301"/>
         <source>Submodel 26</source>
         <translation>子模型 26</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3274"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3310"/>
         <source>Submodel 27</source>
         <translation>子模型 27</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3283"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3319"/>
         <source>Submodel 28</source>
         <translation>子模型 28</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3292"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3328"/>
         <source>Submodel 29</source>
         <translation>子模型 29</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3301"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3337"/>
         <source>Submodel 30</source>
         <translation>子模型 30</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3310"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3346"/>
         <source>Submodel 31</source>
         <translation>子模型 31</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3319"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3355"/>
         <source>Submodel 32</source>
         <translation>子模型 32</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3328"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3364"/>
         <source>Submodel 33</source>
         <translation>子模型 33</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3337"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3373"/>
         <source>Submodel 34</source>
         <translation>子模型 34</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3346"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3382"/>
         <source>Submodel 35</source>
         <translation>子模型 35</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3355"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3391"/>
         <source>Submodel 36</source>
         <translation>子模型 36</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3364"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3400"/>
         <source>Submodel 37</source>
         <translation>子模型 37</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3373"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3409"/>
         <source>Submodel 38</source>
         <translation>子模型 38</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3382"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3418"/>
         <source>Submodel 39</source>
         <translation>子模型 39</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3391"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3427"/>
         <source>Submodel 40</source>
         <translation>子模型 40</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2078"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2114"/>
         <source>Lock Parts Color</source>
         <translation>鎖定零件顏色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1008"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1044"/>
         <source>Joints</source>
         <translation>關節</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2087"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2123"/>
         <source>Open Most Recent File on Startup</source>
         <translation>啟動時開啟最近的檔案</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2096"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2132"/>
         <source>Restore Tab Layout</source>
         <translation>還原標籤頁版面</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2105"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2141"/>
         <source>Fixed Direction Keys</source>
         <translation>固定方向鍵</translation>
     </message>
@@ -3553,82 +3573,82 @@
         <translation type="obsolete">網格細節級別</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2123"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2159"/>
         <source>Highlight New Parts</source>
         <translation>醒目提示新零件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2176"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2212"/>
         <source>Grid Studs</source>
         <translation>網格凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2185"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2221"/>
         <source>Grid Lines</source>
         <translation>網格線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2248"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2284"/>
         <source>Thin-Line Logo Studs</source>
         <translation>細線標誌凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2302"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2338"/>
         <source>High Contrast Logo Studs</source>
         <translation>高對比標誌凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2527"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2563"/>
         <source>Keep Last Selection</source>
         <translation>保留上次選取</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2662"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2698"/>
         <source>Clamp Tangent</source>
         <translation>鎖定切線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2671"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2707"/>
         <source>Align to Tangent</source>
         <translation>對齊切線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2680"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2716"/>
         <source>X Axis</source>
         <translation>X 軸</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2689"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2725"/>
         <source>Y Axis</source>
         <translation>Y 軸</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2698"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2734"/>
         <source>Z Axis</source>
         <translation>Z 軸</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2905"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2941"/>
         <source>Exit Mode</source>
         <translation>結束模式</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3400"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3436"/>
         <source>&amp;What&apos;s This?</source>
         <translation>這是什麼？</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3409"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3445"/>
         <source>&amp;Home Page</source>
         <translation>首頁</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3418"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3454"/>
         <source>Report a &amp;Bug</source>
         <translation>回報錯誤</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2194"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2230"/>
         <source>Automate Edge Color</source>
         <translation>自動邊緣顏色</translation>
     </message>
@@ -3688,188 +3708,208 @@
         <translation>吸附時建立關節</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="567"/>
+        <location filename="../../source/application/sw_commands.cpp" line="459"/>
+        <source>Grab and Pointer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_commands.cpp" line="468"/>
+        <source>Least Turn</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_commands.cpp" line="477"/>
+        <source>Front Only</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_commands.cpp" line="594"/>
         <source>No XY Snap</source>
         <translation>無 XY 吸附</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="576"/>
+        <location filename="../../source/application/sw_commands.cpp" line="603"/>
         <source>XY 1/20 Stud</source>
         <translation>XY 1/20凸</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="585"/>
+        <location filename="../../source/application/sw_commands.cpp" line="612"/>
         <source>XY 1/4 Stud</source>
         <translation>XY 1/4凸</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="594"/>
+        <location filename="../../source/application/sw_commands.cpp" line="621"/>
         <source>XY 1 Flat</source>
         <translation>XY 1板</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="603"/>
+        <location filename="../../source/application/sw_commands.cpp" line="630"/>
         <source>XY 1/2 Stud</source>
         <translation>XY 1/2凸</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="612"/>
+        <location filename="../../source/application/sw_commands.cpp" line="639"/>
         <source>XY 1 Stud</source>
         <translation>XY 1凸</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="621"/>
+        <location filename="../../source/application/sw_commands.cpp" line="648"/>
         <source>XY 2 Studs</source>
         <translation>XY 2凸</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="630"/>
+        <location filename="../../source/application/sw_commands.cpp" line="657"/>
         <source>XY 3 Studs</source>
         <translation>XY 3凸</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="639"/>
+        <location filename="../../source/application/sw_commands.cpp" line="666"/>
         <source>XY 4 Studs</source>
         <translation>XY 4凸</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="648"/>
+        <location filename="../../source/application/sw_commands.cpp" line="675"/>
         <source>XY 8 Studs</source>
         <translation>XY 8凸</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="657"/>
+        <location filename="../../source/application/sw_commands.cpp" line="684"/>
         <source>No Z Snap</source>
         <translation>無 Z 吸附</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="666"/>
+        <location filename="../../source/application/sw_commands.cpp" line="693"/>
         <source>Z 1/20 Stud</source>
         <translation>Z 1/20凸</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="675"/>
+        <location filename="../../source/application/sw_commands.cpp" line="702"/>
         <source>Z 1/4 Stud</source>
         <translation>Z 1/4凸</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="684"/>
+        <location filename="../../source/application/sw_commands.cpp" line="711"/>
         <source>Z 1 Flat</source>
         <translation>Z 1板</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="693"/>
+        <location filename="../../source/application/sw_commands.cpp" line="720"/>
         <source>Z 1/2 Stud</source>
         <translation>Z 1/2凸</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="702"/>
+        <location filename="../../source/application/sw_commands.cpp" line="729"/>
         <source>Z 1 Stud</source>
         <translation>Z 1凸</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="711"/>
+        <location filename="../../source/application/sw_commands.cpp" line="738"/>
         <source>Z 1 Brick</source>
         <translation>Z 1磚</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="720"/>
+        <location filename="../../source/application/sw_commands.cpp" line="747"/>
         <source>Z 2 Bricks</source>
         <translation>Z 2磚</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="729"/>
+        <location filename="../../source/application/sw_commands.cpp" line="756"/>
         <source>Z 4 Bricks</source>
         <translation>Z 4磚</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="738"/>
+        <location filename="../../source/application/sw_commands.cpp" line="765"/>
         <source>Z 8 Bricks</source>
         <translation>Z 8磚</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="747"/>
+        <location filename="../../source/application/sw_commands.cpp" line="774"/>
         <source>Rotation Snap</source>
         <translation>旋轉吸附</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="756"/>
+        <location filename="../../source/application/sw_commands.cpp" line="783"/>
         <source>No Rotation Snap</source>
         <translation>無旋轉吸附</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="855"/>
+        <location filename="../../source/application/sw_commands.cpp" line="882"/>
         <source>Camera Snap</source>
         <translation>相機吸附</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="990"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1017"/>
+        <source>Vector Connection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_commands.cpp" line="1026"/>
         <source>Erase</source>
         <translation>橡皮擦</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1080"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1116"/>
         <source>Preference&amp;s...</source>
         <translation>偏好設定...</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1242"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1278"/>
         <source>No Camera</source>
         <translation>無相機</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1449"/>
-        <location filename="../../source/application/sw_commands.cpp" line="3454"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1485"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3490"/>
         <source>Delete Step</source>
         <translation>刪除步驟</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1467"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1503"/>
         <source>Set Keys</source>
         <translation>設定關鍵影格</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1476"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1512"/>
         <source>Remove Keys</source>
         <translation>移除關鍵影格</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1485"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1521"/>
         <source>Play or Pause</source>
         <translation>播放或暫停</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1494"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1530"/>
         <source>Stop</source>
         <translation>停止</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1539"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1575"/>
         <source>Standard Toolbar</source>
         <translation>標準工具列</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1548"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1584"/>
         <source>Tools Toolbar</source>
         <translation>工具工具列</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1557"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1593"/>
         <source>Time Toolbar</source>
         <translation>時間工具列</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1566"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1602"/>
         <source>Parts Panel</source>
         <translation>零件面板</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1575"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1611"/>
         <source>Colors Panel</source>
         <translation>顏色面板</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1584"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1620"/>
         <source>Properties Panel</source>
         <translation>屬性面板</translation>
     </message>
@@ -3878,267 +3918,267 @@
         <translation type="vanished">時間軸面板</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1602"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1638"/>
         <source>Preview Panel</source>
         <translation>預覽面板</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1611"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1647"/>
         <source>Terminal Panel</source>
         <translation>終端機面板</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1620"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1656"/>
         <source>Minifigure Builder Panel</source>
         <translation>迷你人偶製作器面板</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1629"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1665"/>
         <source>Explode Panel</source>
         <translation>爆炸圖面板</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1638"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1674"/>
         <source>Joints Panel</source>
         <translation>關節面板</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1647"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1683"/>
         <source>Poses Panel</source>
         <translation>姿勢面板</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1655"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1691"/>
         <source>Keyframes Panel</source>
         <translation>關鍵影格面板</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1664"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1700"/>
         <source>Lock Interface</source>
         <translation>鎖定介面</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1817"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1853"/>
         <source>Add Step View</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1934"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1970"/>
         <source>All Grids</source>
         <translation>所有網格</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2051"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2087"/>
         <source>Current Color</source>
         <translation>目前顏色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2060"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2096"/>
         <source>Selected Part Color</source>
         <translation>選取零件顏色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2069"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2105"/>
         <source>Last Inserted Part Color</source>
         <translation>上次插入的零件顏色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2114"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2150"/>
         <source>Mesh Detail Control</source>
         <translation>網格細節控制</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2132"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2168"/>
         <source>Fade on Edit</source>
         <translation>編輯時淡化</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2141"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2177"/>
         <source>Fade on Joint Set</source>
         <translation>關節設定時淡化</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2150"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2186"/>
         <source>Fade on Joint Move and Rotate</source>
         <translation>移動與旋轉關節時淡化</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2159"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2195"/>
         <source>Submodel Hover Outline</source>
         <translation>子模型懸停輪廓</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2167"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2203"/>
         <source>Connection Points</source>
         <translation>連接點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2203"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2239"/>
         <source>Outline Highlight</source>
         <translation>輪廓醒目提示</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2212"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2248"/>
         <source>Tint and Edges Highlight</source>
         <translation>色調與邊緣醒目提示</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2221"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2257"/>
         <source>Increase Outline Width</source>
         <translation>增加輪廓寬度</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2230"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2266"/>
         <source>Decrease Outline Width</source>
         <translation>減小輪廓寬度</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2239"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2275"/>
         <source>Plain Studs</source>
         <translation>普通凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2257"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2293"/>
         <source>Outline Logo Studs</source>
         <translation>輪廓標誌凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2266"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2302"/>
         <source>Sharp Top Logo Studs</source>
         <translation>尖頂標誌凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2275"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2311"/>
         <source>Rounded Top Logo Studs</source>
         <translation>圓頂標誌凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2284"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2320"/>
         <source>Flattened Logo Studs</source>
         <translation>扁平標誌凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2293"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2329"/>
         <source>High Contrast Studs</source>
         <translation>高對比度凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2311"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2347"/>
         <source>Edge Lines</source>
         <translation>邊線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2320"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2356"/>
         <source>Conditional Lines</source>
         <translation>條件線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2329"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2365"/>
         <source>Preview Uses Model View Settings</source>
         <translation>預覽使用模型視圖設定</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2338"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2374"/>
         <source>Preview Wireframe</source>
         <translation>預覽線框</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2347"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2383"/>
         <source>Preview Flat Shading</source>
         <translation>預覽平面著色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2356"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2392"/>
         <source>Preview Default Lights</source>
         <translation>預覽預設燈光</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2365"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2401"/>
         <source>Preview Edge Lines</source>
         <translation>預覽邊線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2374"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2410"/>
         <source>Preview Conditional Lines</source>
         <translation>預覽條件線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2383"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2419"/>
         <source>Parts Use Model View Settings</source>
         <translation>零件使用模型視圖設定</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2392"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2428"/>
         <source>Parts Wireframe</source>
         <translation>零件線框</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2401"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2437"/>
         <source>Parts Flat Shading</source>
         <translation>零件平面著色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2410"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2446"/>
         <source>Parts Default Lights</source>
         <translation>零件預設燈光</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2419"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2455"/>
         <source>Parts Edge Lines</source>
         <translation>零件邊線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2428"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2464"/>
         <source>Parts Conditional Lines</source>
         <translation>零件條件線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2437"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2473"/>
         <source>Minifigure Builder Uses Model View Settings</source>
         <translation>迷你人偶製作器使用模型視圖設定</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2446"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2482"/>
         <source>Minifigure Builder Wireframe</source>
         <translation>迷你人偶製作器線框</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2455"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2491"/>
         <source>Minifigure Builder Flat Shading</source>
         <translation>迷你人偶製作器平面著色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2464"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2500"/>
         <source>Minifigure Builder Default Lights</source>
         <translation>迷你人偶製作器預設燈光</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2473"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2509"/>
         <source>Minifigure Builder Edge Lines</source>
         <translation>迷你人偶製作器邊線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2482"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2518"/>
         <source>Minifigure Builder Conditional Lines</source>
         <translation>迷你人偶製作器條件線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2491"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2527"/>
         <source>Snap Panel Width to Tiles</source>
         <translation>將面板寬度吸附到縮圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2500"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2536"/>
         <source>Preview View Cube</source>
         <translation>預覽視圖立方體</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2509"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2545"/>
         <source>Preview Axis Icon</source>
         <translation>預覽軸向圖示</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2518"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2554"/>
         <source>Load All Parts Before Showing</source>
         <translation>顯示前載入所有零件</translation>
     </message>
@@ -4147,27 +4187,27 @@
         <translation type="vanished">插入</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2545"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2581"/>
         <source>Insert First Part at Origin</source>
         <translation>在原點插入第一個零件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2554"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2590"/>
         <source>&amp;Delete</source>
         <translation>刪除</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2563"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2599"/>
         <source>&amp;Duplicate</source>
         <translation>複製一份</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2572"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2608"/>
         <source>&amp;Paint Selected</source>
         <translation>上色選取項目</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2626"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2662"/>
         <source>Reset &amp;Pivot Point</source>
         <translation>重設樞軸點</translation>
     </message>
@@ -4176,87 +4216,87 @@
         <translation type="vanished">移除關鍵格</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2644"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2680"/>
         <source>Insert Control Point</source>
         <translation>插入控制點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2653"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2689"/>
         <source>Remove Control Point</source>
         <translation>移除控制點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2707"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2743"/>
         <source>Focus Next Connection</source>
         <translation>焦點移至下一個連接</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2716"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2752"/>
         <source>Focus Previous Connection</source>
         <translation>焦點移至上一個連接</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2725"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2761"/>
         <source>Rotate Train Track</source>
         <translation>旋轉火車軌道</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2734"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2770"/>
         <source>Move +X</source>
         <translation>移動 +X</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2743"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2779"/>
         <source>Move -X</source>
         <translation>移動 -X</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2752"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2788"/>
         <source>Move +Y</source>
         <translation>移動 +Y</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2761"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2797"/>
         <source>Move -Y</source>
         <translation>移動 -Y</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2770"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2806"/>
         <source>Move +Z</source>
         <translation>移動 +Z</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2779"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2815"/>
         <source>Move -Z</source>
         <translation>移動 -Z</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2788"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2824"/>
         <source>Rotate +X</source>
         <translation>旋轉 +X</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2797"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2833"/>
         <source>Rotate -X</source>
         <translation>旋轉 -X</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2806"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2842"/>
         <source>Rotate +Y</source>
         <translation>旋轉 +Y</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2815"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2851"/>
         <source>Rotate -Y</source>
         <translation>旋轉 -Y</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2824"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2860"/>
         <source>Rotate +Z</source>
         <translation>旋轉 +Z</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2833"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2869"/>
         <source>Rotate -Z</source>
         <translation>旋轉 -Z</translation>
     </message>
@@ -4265,7 +4305,7 @@
         <translation type="vanished">人偶嚮導...</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2851"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2887"/>
         <source>A&amp;rray...</source>
         <translation>陣列...</translation>
     </message>
@@ -4278,67 +4318,67 @@
         <translation type="vanished">展開選定子模型</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2914"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2950"/>
         <source>&amp;Group...</source>
         <translation>群組...</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2923"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2959"/>
         <source>&amp;Ungroup</source>
         <translation>取消群組</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2932"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2968"/>
         <source>&amp;Add to Group</source>
         <translation>加入群組</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2941"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2977"/>
         <source>Re&amp;move from Group</source>
         <translation>從群組移除</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2950"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2986"/>
         <source>&amp;Edit Groups...</source>
         <translation>編輯群組...</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2959"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2995"/>
         <source>&amp;Hide Selected</source>
         <translation>隱藏選取項目</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2968"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3004"/>
         <source>Hide &amp;Unselected</source>
         <translation>隱藏未選取項目</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2977"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3013"/>
         <source>&amp;Unhide Selected</source>
         <translation>顯示選取項目</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2986"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3022"/>
         <source>U&amp;nhide All</source>
         <translation>全部顯示</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2995"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3031"/>
         <source>Show Earlier</source>
         <translation>提前顯示</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3004"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3040"/>
         <source>Show Later</source>
         <translation>延後顯示</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3022"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3058"/>
         <source>Proper&amp;ties...</source>
         <translation>屬性...</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3031"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3067"/>
         <source>Submodels...</source>
         <translation>子模型...</translation>
     </message>
@@ -4512,32 +4552,32 @@
         <translation type="vanished">報告錯誤</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3436"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3472"/>
         <source>Insert Step Before</source>
         <translation>在前面插入步驟</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3445"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3481"/>
         <source>Insert Step After</source>
         <translation>在後面插入步驟</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3463"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3499"/>
         <source>Move Selection Here</source>
         <translation>將選取項目移到此處</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3472"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3508"/>
         <source>Move Selection Before</source>
         <translation>將選取項目移到前面</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3481"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3517"/>
         <source>Move Selection After</source>
         <translation>將選取項目移到後面</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3490"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3526"/>
         <source>Set Current Step</source>
         <translation>設為目前步驟</translation>
     </message>
@@ -4580,7 +4620,7 @@
         <translation type="vanished">檢查更新...</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3427"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3463"/>
         <source>&amp;About...</source>
         <translation>關於...</translation>
     </message>
@@ -4588,57 +4628,62 @@
 <context>
     <name>Mouse</name>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3501"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3537"/>
         <source>NewPart</source>
         <translation>新增零件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3502"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3538"/>
         <source>NewPointLight</source>
         <translation>新增點光源</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3503"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3539"/>
         <source>NewSpotLight</source>
         <translation>新增聚光燈</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3504"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3540"/>
         <source>NewDirectionalLight</source>
         <translation>新定向光</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3505"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3541"/>
         <source>NewAreaLight</source>
         <translation>新區域光</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3506"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3542"/>
         <source>NewCamera</source>
         <translation>新增相機</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3507"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3543"/>
         <source>Select</source>
         <translation>選擇</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3508"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3544"/>
         <source>Move</source>
         <translation>移動</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3509"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3545"/>
         <source>Rotate</source>
         <translation>旋轉</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3510"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3546"/>
+        <source>VectorConnection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_commands.cpp" line="3547"/>
         <source>Erase</source>
         <translation>橡皮擦</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3512"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3549"/>
         <source>Joints</source>
         <translation>關節</translation>
     </message>
@@ -4647,37 +4692,37 @@
         <translation type="vanished">刪除</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3511"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3548"/>
         <source>Paint</source>
         <translation>上色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3513"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3550"/>
         <source>ColorPicker</source>
         <translation>取色器</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3514"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3551"/>
         <source>Zoom</source>
         <translation>縮放</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3515"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3552"/>
         <source>Pan</source>
         <translation>平移視圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3516"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3553"/>
         <source>Orbit</source>
         <translation>軌道旋轉</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3517"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3554"/>
         <source>Roll</source>
         <translation>側滾</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3518"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3555"/>
         <source>ZoomRegion</source>
         <translation>區域縮放</translation>
     </message>
@@ -4760,16 +4805,16 @@
         <translation>已忽略重複的模型 &apos;%1&apos;；模型名稱不區分大小寫。</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_project_file.cpp" line="396"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="405"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="399"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="408"/>
         <source>Could not read file &apos;%1&apos;:
 %2</source>
         <translation>無法讀取檔案 &apos;%1&apos;：
 %2</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_project_file.cpp" line="386"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="495"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="389"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="498"/>
         <source>Could not open file &apos;%1&apos;:
 The file format is not recognized.</source>
         <translation>無法開啟檔案 &apos;%1&apos;：
@@ -4783,10 +4828,10 @@ The file format is not recognized.</source>
 %2</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_project_file.cpp" line="386"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="396"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="405"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="495"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="389"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="399"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="408"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="498"/>
         <source>Load Model</source>
         <translation>載入模型</translation>
     </message>
@@ -4798,8 +4843,8 @@ File format is not recognized.</source>
  檔案格式無法識別。</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_project_file.cpp" line="598"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="700"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="601"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="703"/>
         <source>Could not write all model data.</source>
         <translation>無法寫入所有模型資料。</translation>
     </message>
@@ -4867,17 +4912,17 @@ File format is not recognized.</source>
         <translation>無法保留子模型名稱 &apos;%1&apos;。</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_project_file.cpp" line="819"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="822"/>
         <source>Cannot export different submodels named &apos;%1&apos;.</source>
         <translation>無法匯出名為 &apos;%1&apos; 的不同子模型。</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_project_file.cpp" line="869"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="872"/>
         <source>Could not serialize all model data.</source>
         <translation>無法序列化所有模型資料。</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_project_file.cpp" line="907"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="910"/>
         <source>Cannot export different embedded data named &apos;%1&apos;.</source>
         <translation>無法匯出名為 &apos;%1&apos; 的不同嵌入資料。</translation>
     </message>
@@ -4953,12 +4998,12 @@ File format is not recognized.</source>
         <location filename="../../source/core/sw_project_export_html.cpp" line="678"/>
         <location filename="../../source/core/sw_project_export_html.cpp" line="714"/>
         <location filename="../../source/core/sw_project_export_html.cpp" line="747"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="582"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="598"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="609"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="687"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="700"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="704"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="585"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="601"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="612"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="690"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="703"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="707"/>
         <source>Could not write file &apos;%1&apos;:
 %2</source>
         <translation>無法寫入檔案 &apos;%1&apos;：
@@ -6544,7 +6589,7 @@ File format is not recognized.</source>
         <translation>反向選取目前的選取範圍</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="460"/>
+        <location filename="../../source/application/sw_commands.cpp" line="487"/>
         <source>Select objects by name</source>
         <translation>依名稱選擇物件</translation>
     </message>
@@ -6553,12 +6598,12 @@ File format is not recognized.</source>
         <translation type="vanished">切換吸附軸</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="748"/>
+        <location filename="../../source/application/sw_commands.cpp" line="775"/>
         <source>Snap rotations to fixed intervals</source>
         <translation>將旋轉吸附到固定間隔</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="568"/>
+        <location filename="../../source/application/sw_commands.cpp" line="595"/>
         <source>Do not snap movement along the XY plane</source>
         <translation>不吸附 XY 平面上的移動</translation>
     </message>
@@ -6573,112 +6618,112 @@ File format is not recognized.</source>
         <translation>將目前模型匯出為 KMZ 格式</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="577"/>
+        <location filename="../../source/application/sw_commands.cpp" line="604"/>
         <source>Snap movement along the XY plane to 1/20 stud</source>
         <translation>將 XY 平面上的移動吸附到 1/20 凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="586"/>
+        <location filename="../../source/application/sw_commands.cpp" line="613"/>
         <source>Snap movement along the XY plane to 1/4 stud</source>
         <translation>將 XY 平面上的移動吸附到 1/4 凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="595"/>
+        <location filename="../../source/application/sw_commands.cpp" line="622"/>
         <source>Snap movement along the XY plane to 1 flat</source>
         <translation>將 XY 平面上的移動吸附到 1 板</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="604"/>
+        <location filename="../../source/application/sw_commands.cpp" line="631"/>
         <source>Snap movement along the XY plane to 1/2 stud</source>
         <translation>將 XY 平面上的移動吸附到 1/2 凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="613"/>
+        <location filename="../../source/application/sw_commands.cpp" line="640"/>
         <source>Snap movement along the XY plane to 1 stud</source>
         <translation>將 XY 平面上的移動吸附到 1 凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="622"/>
+        <location filename="../../source/application/sw_commands.cpp" line="649"/>
         <source>Snap movement along the XY plane to 2 studs</source>
         <translation>將 XY 平面上的移動吸附到 2 凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="631"/>
+        <location filename="../../source/application/sw_commands.cpp" line="658"/>
         <source>Snap movement along the XY plane to 3 studs</source>
         <translation>將 XY 平面上的移動吸附到 3 凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="640"/>
+        <location filename="../../source/application/sw_commands.cpp" line="667"/>
         <source>Snap movement along the XY plane to 4 studs</source>
         <translation>將 XY 平面上的移動吸附到 4 凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="649"/>
+        <location filename="../../source/application/sw_commands.cpp" line="676"/>
         <source>Snap movement along the XY plane to 8 studs</source>
         <translation>將 XY 平面上的移動吸附到 8 凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="658"/>
+        <location filename="../../source/application/sw_commands.cpp" line="685"/>
         <source>Do not snap movement along the Z axis</source>
         <translation>不吸附 Z 軸上的移動</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="667"/>
+        <location filename="../../source/application/sw_commands.cpp" line="694"/>
         <source>Snap movement along the Z axis to 1/20 stud</source>
         <translation>將 Z 軸上的移動吸附到 1/20 凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="676"/>
+        <location filename="../../source/application/sw_commands.cpp" line="703"/>
         <source>Snap movement along the Z axis to 1/4 stud</source>
         <translation>將 Z 軸上的移動吸附到 1/4 凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="685"/>
+        <location filename="../../source/application/sw_commands.cpp" line="712"/>
         <source>Snap movement along the Z axis to 1 flat</source>
         <translation>將 Z 軸上的移動吸附到 1 板</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="694"/>
+        <location filename="../../source/application/sw_commands.cpp" line="721"/>
         <source>Snap movement along the Z axis to 1/2 stud</source>
         <translation>將 Z 軸上的移動吸附到 1/2 凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="703"/>
+        <location filename="../../source/application/sw_commands.cpp" line="730"/>
         <source>Snap movement along the Z axis to 1 stud</source>
         <translation>將 Z 軸上的移動吸附到 1 凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="712"/>
+        <location filename="../../source/application/sw_commands.cpp" line="739"/>
         <source>Snap movement along the Z axis to 1 brick</source>
         <translation>將 Z 軸上的移動吸附到 1 磚</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="721"/>
+        <location filename="../../source/application/sw_commands.cpp" line="748"/>
         <source>Snap movement along the Z axis to 2 bricks</source>
         <translation>將 Z 軸上的移動吸附到 2 磚</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="730"/>
+        <location filename="../../source/application/sw_commands.cpp" line="757"/>
         <source>Snap movement along the Z axis to 4 bricks</source>
         <translation>將 Z 軸上的移動吸附到 4 磚</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="739"/>
+        <location filename="../../source/application/sw_commands.cpp" line="766"/>
         <source>Snap movement along the Z axis to 8 bricks</source>
         <translation>將 Z 軸上的移動吸附到 8 磚</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="757"/>
+        <location filename="../../source/application/sw_commands.cpp" line="784"/>
         <source>Do not snap rotations</source>
         <translation>不吸附旋轉</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="766"/>
+        <location filename="../../source/application/sw_commands.cpp" line="793"/>
         <source>Snap rotations to 1 degree</source>
         <translation>將旋轉吸附到 1 度</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="775"/>
+        <location filename="../../source/application/sw_commands.cpp" line="802"/>
         <source>Snap rotations to 5 degrees</source>
         <translation>將旋轉吸附到 5 度</translation>
     </message>
@@ -6808,137 +6853,137 @@ File format is not recognized.</source>
         <translation>切換使用 LDCad 陰影庫尋找相連零件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="469"/>
+        <location filename="../../source/application/sw_commands.cpp" line="496"/>
         <source>Select one part at a time</source>
         <translation>每次選擇一個零件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="478"/>
+        <location filename="../../source/application/sw_commands.cpp" line="505"/>
         <source>Select all parts of the same type</source>
         <translation>選擇所有同類型零件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="487"/>
+        <location filename="../../source/application/sw_commands.cpp" line="514"/>
         <source>Select all parts of the same color</source>
         <translation>選擇所有同顏色零件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="496"/>
+        <location filename="../../source/application/sw_commands.cpp" line="523"/>
         <source>Select all parts of the same type and color</source>
         <translation>選擇所有同類型且同顏色零件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="505"/>
+        <location filename="../../source/application/sw_commands.cpp" line="532"/>
         <source>Move and rotate objects relative to the one that has focus</source>
         <translation>相對於擁有焦點的物件來移動和旋轉物件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="514"/>
+        <location filename="../../source/application/sw_commands.cpp" line="541"/>
         <source>Move and rotate objects in absolute coordinates</source>
         <translation>在絕對座標中移動和旋轉物件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="523"/>
+        <location filename="../../source/application/sw_commands.cpp" line="550"/>
         <source>Toggle moving and rotating objects relative to the one that has focus</source>
         <translation>切換相對於擁有焦點的物件來移動和旋轉物件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="532"/>
+        <location filename="../../source/application/sw_commands.cpp" line="559"/>
         <source>Rotate selected parts separately</source>
         <translation>分別旋轉選取的零件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="541"/>
+        <location filename="../../source/application/sw_commands.cpp" line="568"/>
         <source>Rotate selected parts together</source>
         <translation>整體旋轉選取的零件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="550"/>
+        <location filename="../../source/application/sw_commands.cpp" line="577"/>
         <source>Toggle rotating selected parts separately</source>
         <translation>切換分別旋轉選取零件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="559"/>
+        <location filename="../../source/application/sw_commands.cpp" line="586"/>
         <source>Toggle movement snapping</source>
         <translation>切換移動吸附</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="784"/>
+        <location filename="../../source/application/sw_commands.cpp" line="811"/>
         <source>Snap rotations to 15 degrees</source>
         <translation>將旋轉吸附到 15 度</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="793"/>
+        <location filename="../../source/application/sw_commands.cpp" line="820"/>
         <source>Snap rotations to 22.5 degrees</source>
         <translation>將旋轉吸附到 22.5 度</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="802"/>
+        <location filename="../../source/application/sw_commands.cpp" line="829"/>
         <source>Snap rotations to 30 degrees</source>
         <translation>將旋轉吸附到 30 度</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="811"/>
+        <location filename="../../source/application/sw_commands.cpp" line="838"/>
         <source>Snap rotations to 45 degrees</source>
         <translation>將旋轉吸附到 45 度</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="820"/>
+        <location filename="../../source/application/sw_commands.cpp" line="847"/>
         <source>Snap rotations to 60 degrees</source>
         <translation>將旋轉吸附到 60 度</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="829"/>
+        <location filename="../../source/application/sw_commands.cpp" line="856"/>
         <source>Snap rotations to 90 degrees</source>
         <translation>將旋轉吸附到 90 度</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="838"/>
+        <location filename="../../source/application/sw_commands.cpp" line="865"/>
         <source>Snap rotations to 180 degrees</source>
         <translation>將旋轉吸附到 180 度</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="847"/>
+        <location filename="../../source/application/sw_commands.cpp" line="874"/>
         <source>Snap rotations to a custom angle</source>
         <translation>將旋轉吸附到自訂角度</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="856"/>
+        <location filename="../../source/application/sw_commands.cpp" line="883"/>
         <source>Toggle orbiting the camera in steps of the rotation snap angle</source>
         <translation>切換以旋轉吸附角度為單位環繞相機</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="865"/>
+        <location filename="../../source/application/sw_commands.cpp" line="892"/>
         <source>Apply transform to selected objects</source>
         <translation>將變換套用至選取物件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="874"/>
+        <location filename="../../source/application/sw_commands.cpp" line="901"/>
         <source>Switch to absolute translation mode when applying transforms</source>
         <translation>套用變換時切換到絕對平移模式</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="883"/>
+        <location filename="../../source/application/sw_commands.cpp" line="910"/>
         <source>Switch to relative translation mode when applying transforms</source>
         <translation>套用變換時切換到相對平移模式</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="892"/>
+        <location filename="../../source/application/sw_commands.cpp" line="919"/>
         <source>Switch to absolute rotation mode when applying transforms</source>
         <translation>套用變換時切換到絕對旋轉模式</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="901"/>
+        <location filename="../../source/application/sw_commands.cpp" line="928"/>
         <source>Switch to relative rotation mode when applying transforms</source>
         <translation>套用變換時切換到相對旋轉模式</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="910"/>
+        <location filename="../../source/application/sw_commands.cpp" line="937"/>
         <source>Add new parts to the model</source>
         <translation>向模型新增零件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="937"/>
+        <location filename="../../source/application/sw_commands.cpp" line="964"/>
         <source>Add new directional light sources to the model</source>
         <translation>向模型新增平行光</translation>
     </message>
@@ -6947,27 +6992,27 @@ File format is not recognized.</source>
         <translation type="vanished">向模型添加新的點光源</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="928"/>
+        <location filename="../../source/application/sw_commands.cpp" line="955"/>
         <source>Add new spotlights to the model</source>
         <translation>向模型新增聚光燈</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="955"/>
+        <location filename="../../source/application/sw_commands.cpp" line="982"/>
         <source>Create a new camera</source>
         <translation>建立新相機</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="964"/>
+        <location filename="../../source/application/sw_commands.cpp" line="991"/>
         <source>Select objects (hold the CTRL key down or drag the mouse to select multiple objects)</source>
         <translation>選擇物件（按住 CTRL 鍵或拖曳滑鼠可多選）</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="973"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1000"/>
         <source>Move selected objects</source>
         <translation>移動選取的物件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="982"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1009"/>
         <source>Rotate selected parts</source>
         <translation>旋轉選取的零件</translation>
     </message>
@@ -6976,42 +7021,42 @@ File format is not recognized.</source>
         <translation type="vanished">刪除物體</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1000"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1036"/>
         <source>Change part color</source>
         <translation>更改零件顏色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1009"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1045"/>
         <source>Turn a joint</source>
         <translation>轉動關節</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1018"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1054"/>
         <source>Get part color</source>
         <translation>吸取零件顏色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1027"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1063"/>
         <source>Zoom in or out</source>
         <translation>放大或縮小</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1036"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1072"/>
         <source>Pan the current view</source>
         <translation>平移目前視圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1045"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1081"/>
         <source>Rotate the current view</source>
         <translation>旋轉目前視圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1054"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1090"/>
         <source>Roll the current view</source>
         <translation>側滾目前視圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1063"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1099"/>
         <source>Zoom into a region of the screen</source>
         <translation>放大螢幕上的一個區域</translation>
     </message>
@@ -7020,17 +7065,17 @@ File format is not recognized.</source>
         <translation type="vanished">取消目前滑鼠操作</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1081"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1117"/>
         <source>Change program settings</source>
         <translation>更改程式設定</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1090"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1126"/>
         <source>Zoom in</source>
         <translation>放大</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1099"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1135"/>
         <source>Zoom out</source>
         <translation>縮小</translation>
     </message>
@@ -7039,85 +7084,81 @@ File format is not recognized.</source>
         <translation type="vanished">使所有零件適應目前視圖（按住 CTRL 鍵可縮放所有視圖）</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1117"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1153"/>
         <source>Rotate view so selected parts are at center</source>
         <translation>旋轉視圖使選取零件位於中央</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1126"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1162"/>
         <source>Move the current view forward</source>
         <translation>向前移動目前視圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1135"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1171"/>
         <source>Move the current view backward</source>
         <translation>向後移動目前視圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1144"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1180"/>
         <source>Move the current view to the left</source>
         <translation>向左移動目前視圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1153"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1189"/>
         <source>Move the current view to the right</source>
         <translation>向右移動目前視圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1162"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1198"/>
         <source>Move the current view up</source>
         <translation>向上移動目前視圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1171"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1207"/>
         <source>Move the current view down</source>
         <translation>向下移動目前視圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1180"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1216"/>
         <source>View model from the front</source>
         <translation>從正面檢視模型</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1189"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1225"/>
         <source>View model from the back</source>
         <translation>從背面檢視模型</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1198"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1234"/>
         <source>View model from the top</source>
         <translation>從頂部檢視模型</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1207"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1243"/>
         <source>View model from the bottom</source>
         <translation>從底部檢視模型</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1216"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1252"/>
         <source>View model from the left</source>
         <translation>從左方檢視模型</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1225"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1261"/>
         <source>View model from the right</source>
         <translation>從右方檢視模型</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1234"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1270"/>
         <source>View model from the default position</source>
         <translation>從預設位置檢視模型</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1243"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1279"/>
         <source>Do not use a camera</source>
         <translation>不使用相機</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1252"/>
-        <location filename="../../source/application/sw_commands.cpp" line="1261"/>
-        <location filename="../../source/application/sw_commands.cpp" line="1270"/>
-        <location filename="../../source/application/sw_commands.cpp" line="1279"/>
         <location filename="../../source/application/sw_commands.cpp" line="1288"/>
         <location filename="../../source/application/sw_commands.cpp" line="1297"/>
         <location filename="../../source/application/sw_commands.cpp" line="1306"/>
@@ -7130,6 +7171,10 @@ File format is not recognized.</source>
         <location filename="../../source/application/sw_commands.cpp" line="1369"/>
         <location filename="../../source/application/sw_commands.cpp" line="1378"/>
         <location filename="../../source/application/sw_commands.cpp" line="1387"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1396"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1405"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1414"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1423"/>
         <source>Use this camera</source>
         <translation>使用此相機</translation>
     </message>
@@ -7138,22 +7183,22 @@ File format is not recognized.</source>
         <translation type="vanished">重置視圖到它們預設位置</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1396"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1432"/>
         <source>Go to the first step of the model</source>
         <translation>前往模型的第一個步驟</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1405"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1441"/>
         <source>Go to the previous step</source>
         <translation>前往上一個步驟</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1414"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1450"/>
         <source>Go to the next step</source>
         <translation>前往下一個步驟</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1423"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1459"/>
         <source>Go to the last step of the model</source>
         <translation>前往模型的最後一個步驟</translation>
     </message>
@@ -7166,85 +7211,85 @@ File format is not recognized.</source>
         <translation type="vanished">移除目前步驟</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1683"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1719"/>
         <source>Close current tab</source>
         <translation>關閉目前標籤頁</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2249"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2285"/>
         <source>Draw studs with the thin-line logo style</source>
         <translation>以細線標誌樣式繪製凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2303"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2339"/>
         <source>Draw studs with the high contrast logo style</source>
         <translation>以高對比標誌樣式繪製凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2330"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2366"/>
         <source>Toggle using the model view rendering settings for the preview</source>
         <translation>切換預覽是否使用模型視圖的算圖設定</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2339"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2375"/>
         <source>Display the preview as wireframe</source>
         <translation>以線框顯示預覽</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2348"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2384"/>
         <source>Display the preview without any shading or lights</source>
         <translation>不使用著色或光照顯示預覽</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2357"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2393"/>
         <source>Display the preview with the default lights</source>
         <translation>以預設光照顯示預覽</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2366"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2402"/>
         <source>Toggle edge lines in the preview</source>
         <translation>切換預覽中的邊線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2375"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2411"/>
         <source>Toggle conditional lines in the preview</source>
         <translation>切換預覽中的條件線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2501"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2537"/>
         <source>Toggle the view cube in the preview</source>
         <translation>切換預覽中的視圖立方體</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2510"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2546"/>
         <source>Toggle the axis icon in the preview</source>
         <translation>切換預覽中的座標軸圖示</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2636"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2672"/>
         <source>Remove all keyframes from the selected parts</source>
         <translation>移除選取零件的所有關鍵影格</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2789"/>
-        <location filename="../../source/application/sw_commands.cpp" line="2798"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2825"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2834"/>
         <source>Rotate selected objects around the X axis</source>
         <translation>繞 X 軸旋轉選取物件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2807"/>
-        <location filename="../../source/application/sw_commands.cpp" line="2816"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2843"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2852"/>
         <source>Rotate selected objects around the Y axis</source>
         <translation>繞 Y 軸旋轉選取物件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2825"/>
-        <location filename="../../source/application/sw_commands.cpp" line="2834"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2861"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2870"/>
         <source>Rotate selected objects around the Z axis</source>
         <translation>繞 Z 軸旋轉選取物件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2843"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2879"/>
         <source>Show the Minifigure Builder panel to build a minifigure and add it to the model</source>
         <translation>顯示迷你人偶製作器面板，以組裝人偶並將其加入模型</translation>
     </message>
@@ -7253,7 +7298,7 @@ File format is not recognized.</source>
         <translation type="vanished">在新標籤頁中開啟選定零件引用的模型</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2897"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2933"/>
         <source>Edit the currently selected submodel in-place</source>
         <translation>就地編輯目前選取的子模型</translation>
     </message>
@@ -7262,25 +7307,21 @@ File format is not recognized.</source>
         <translation type="vanished">結束就地子模型編輯</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3014"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3050"/>
         <source>Create a new submodel</source>
         <translation>建立新子模型</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3023"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3059"/>
         <source>Display the properties of the current submodel</source>
         <translation>顯示目前子模型的屬性</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3032"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3068"/>
         <source>Show a list of all submodels</source>
         <translation>顯示所有子模型的清單</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3041"/>
-        <location filename="../../source/application/sw_commands.cpp" line="3050"/>
-        <location filename="../../source/application/sw_commands.cpp" line="3059"/>
-        <location filename="../../source/application/sw_commands.cpp" line="3068"/>
         <location filename="../../source/application/sw_commands.cpp" line="3077"/>
         <location filename="../../source/application/sw_commands.cpp" line="3086"/>
         <location filename="../../source/application/sw_commands.cpp" line="3095"/>
@@ -7317,6 +7358,10 @@ File format is not recognized.</source>
         <location filename="../../source/application/sw_commands.cpp" line="3374"/>
         <location filename="../../source/application/sw_commands.cpp" line="3383"/>
         <location filename="../../source/application/sw_commands.cpp" line="3392"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3401"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3410"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3419"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3428"/>
         <source>Switch to this submodel</source>
         <translation>切換到此子模型</translation>
     </message>
@@ -7325,17 +7370,17 @@ File format is not recognized.</source>
         <translation type="vanished">在預設瀏覽器中開啟 StudWorx 的錯誤報告表單</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3464"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3500"/>
         <source>Move the selected parts into this step</source>
         <translation>將選取零件移至此步驟</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3473"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3509"/>
         <source>Move the selected parts into a new step before this</source>
         <translation>將選取零件移至此步驟之前的新步驟</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3482"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3518"/>
         <source>Move the selected parts into a new step after this</source>
         <translation>將選取零件移至此步驟之後的新步驟</translation>
     </message>
@@ -7344,7 +7389,7 @@ File format is not recognized.</source>
         <translation type="vanished">在時間軸的這一點檢視模型</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1459"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1495"/>
         <source>Toggle adding new animation keys</source>
         <translation>切換新增動畫關鍵影格</translation>
     </message>
@@ -7414,7 +7459,7 @@ File format is not recognized.</source>
         <translation>取代所有符合搜尋條件的零件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="919"/>
+        <location filename="../../source/application/sw_commands.cpp" line="946"/>
         <source>Add new point light sources to the model</source>
         <translation>向模型新增新的點光源</translation>
     </message>
@@ -7429,55 +7474,55 @@ File format is not recognized.</source>
         <translation type="obsolete">向模型添加新的全向光源</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="946"/>
+        <location filename="../../source/application/sw_commands.cpp" line="973"/>
         <source>Add new area light sources to the model</source>
         <translation>向模型新增新的區域光源</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="991"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1027"/>
         <source>Erase objects</source>
         <translation>擦除物件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1108"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1144"/>
         <source>Fit all parts in the current view</source>
         <translation>調整目前視圖以顯示所有零件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1432"/>
-        <location filename="../../source/application/sw_commands.cpp" line="3437"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1468"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3473"/>
         <source>Insert a new step before the current step</source>
         <translation>在目前步驟之前插入新步驟</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1441"/>
-        <location filename="../../source/application/sw_commands.cpp" line="3446"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1477"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3482"/>
         <source>Insert a new step after the current step</source>
         <translation>在目前步驟之後插入新步驟</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1450"/>
-        <location filename="../../source/application/sw_commands.cpp" line="3455"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1486"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3491"/>
         <source>Delete the current step</source>
         <translation>刪除目前步驟</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1504"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1540"/>
         <source>Split the current view horizontally</source>
         <translation>水平分割目前視圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1513"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1549"/>
         <source>Split the current view vertically</source>
         <translation>垂直分割目前視圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1522"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1558"/>
         <source>Remove the current view</source>
         <translation>移除目前視圖</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1531"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1567"/>
         <source>Reset all views</source>
         <translation>重設所有視圖</translation>
     </message>
@@ -7514,12 +7559,12 @@ File format is not recognized.</source>
         <translation type="vanished">切換預覽工具列</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1612"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1648"/>
         <source>Toggle the Terminal panel</source>
         <translation>切換終端機面板</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1630"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1666"/>
         <source>Toggle the Explode panel</source>
         <translation>切換爆炸圖面板</translation>
     </message>
@@ -7528,32 +7573,32 @@ File format is not recognized.</source>
         <translation type="vanished">切換全螢幕模式</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1540"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1576"/>
         <source>Toggle the Standard toolbar</source>
         <translation>切換標準工具列</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1549"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1585"/>
         <source>Toggle the Tools toolbar</source>
         <translation>切換工具工具列</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1558"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1594"/>
         <source>Toggle the Time toolbar</source>
         <translation>切換時間工具列</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1567"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1603"/>
         <source>Toggle the Parts panel</source>
         <translation>切換零件面板</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1576"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1612"/>
         <source>Toggle the Colors panel</source>
         <translation>切換顏色面板</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1585"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1621"/>
         <source>Toggle the Properties panel</source>
         <translation>切換屬性面板</translation>
     </message>
@@ -7562,367 +7607,367 @@ File format is not recognized.</source>
         <translation type="vanished">切換時間軸面板</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1603"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1639"/>
         <source>Toggle the Preview panel</source>
         <translation>切換預覽面板</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1621"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1657"/>
         <source>Toggle the Minifigure Builder panel</source>
         <translation>切換迷你人偶製作器面板</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1639"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1675"/>
         <source>Toggle the Joints panel</source>
         <translation>切換關節面板</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1648"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1684"/>
         <source>Toggle the Poses panel</source>
         <translation>切換姿勢面板</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1656"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1692"/>
         <source>Toggle the Keyframes panel</source>
         <translation>切換關鍵影格面板</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1665"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1701"/>
         <source>Lock the panels and toolbars in place</source>
         <translation>將面板和工具列鎖定到位</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1674"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1710"/>
         <source>Toggle full screen mode</source>
         <translation>切換全螢幕模式</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1692"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1728"/>
         <source>Display the scene as wireframe</source>
         <translation>以線框模式顯示場景</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1701"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1737"/>
         <source>Display the scene without any shading or lights</source>
         <translation>不進行著色或光照直接顯示場景</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1710"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1746"/>
         <source>Display the scene with the default lights</source>
         <translation>使用預設光照顯示場景</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1719"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1755"/>
         <source>Use a single light with soft highlights for the default lights</source>
         <translation>使用單一光源與柔和亮部作為預設光照</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1728"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1764"/>
         <source>Use key, fill and rim lights for the default lights</source>
         <translation>預設光照使用主光、補光和輪廓光</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1737"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1773"/>
         <source>Use the default lights without highlights</source>
         <translation>使用不含亮部的預設光照</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1746"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1782"/>
         <source>Use banded cel shading for the default lights</source>
         <translation>預設光照使用分段式卡通著色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1755"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1791"/>
         <source>Set the current camera to use a perspective projection</source>
         <translation>設定目前相機使用透視投影</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1764"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1800"/>
         <source>Set the current camera to use an orthographic projection</source>
         <translation>設定目前相機使用正交投影</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1773"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1809"/>
         <source>Toggle the view cube</source>
         <translation>切換視圖立方體</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1782"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1818"/>
         <source>Toggle axis icon</source>
         <translation>切換座標軸圖示</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1791"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1827"/>
         <source>Toggle grid</source>
         <translation>切換網格</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1800"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1836"/>
         <source>Toggle fading previous model steps</source>
         <translation>切換淡化模型的前序步驟</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1809"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1845"/>
         <source>Set the view rotation of the current step</source>
         <translation>設定目前步驟的視圖旋轉角度</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1818"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1854"/>
         <source>Save the current view as the view of the current step</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1827"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1863"/>
         <source>Remove the view rotation of the current step</source>
         <translation>移除目前步驟的視圖旋轉</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1836"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1872"/>
         <source>Toggle turning the view to each step&apos;s view rotation when changing steps</source>
         <translation>切換在更換步驟時，將視圖轉到各步驟的視圖旋轉</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1845"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1881"/>
         <source>Click a face to align the view straight on to it</source>
         <translation>點選一個面，將視圖正對該面</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1854"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1890"/>
         <source>Click a face to cut away a cube of the model around it</source>
         <translation>點選一個面，切除模型中以該面為中心的立方體區域</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1863"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1899"/>
         <source>Click a face to cut away a sphere of the model around it</source>
         <translation>點選一個面，切除模型中以該面為中心的球體區域</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1872"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1908"/>
         <source>Click a face to drill a cylinder into the model through it</source>
         <translation>點選一個面，從該面向模型內鑽出圓柱體</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1881"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1917"/>
         <source>Make the cutaway larger</source>
         <translation>加大剖面圖尺寸</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1890"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1926"/>
         <source>Make the cutaway smaller</source>
         <translation>縮小剖面圖尺寸</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1899"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1935"/>
         <source>Move the cutaway one plate deeper into the model</source>
         <translation>將切除面向模型內部再深入一個板厚</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1908"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1944"/>
         <source>Move the cutaway one plate back out of the model</source>
         <translation>將切除面向模型外退回一個板厚</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1917"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1953"/>
         <source>Choose the light shade on the cutaway faces</source>
         <translation>選擇剖面上的淺色調</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1926"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1962"/>
         <source>Show the whole model again, or press Esc with nothing selected</source>
         <translation>再次顯示整個模型，或在未選取任何內容的情況下按 Esc 鍵</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1935"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1971"/>
         <source>Turn the base, XZ and YZ height grids on or off together</source>
         <translation>同時開啟或關閉底部、XZ 與 YZ 高度網格</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1944"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1980"/>
         <source>Toggle the vertical XZ height grid</source>
         <translation>切換垂直 XZ 高度網格</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1953"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1989"/>
         <source>Toggle the vertical YZ height grid</source>
         <translation>切換垂直 YZ 高度網格</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1962"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1998"/>
         <source>Toggle drawing the height grids behind the model instead of through the origin axes</source>
         <translation>切換將高度網格繪製在模型後方，而非透過原點軸</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1971"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2007"/>
         <source>Toggle the x axis line on the grid origin</source>
         <translation>切換網格原點上的 X 軸線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1980"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2016"/>
         <source>Toggle the y axis line on the grid origin</source>
         <translation>切換網格原點上的 Y 軸線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1989"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2025"/>
         <source>Toggle the z axis line on the grid origin and the height grids</source>
         <translation>切換網格原點與高度網格上的 Z 軸線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1998"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2034"/>
         <source>Toggle changing the terminal to the folder of each model that is opened</source>
         <translation>切換開啟模型時，是否將終端機切換到該模型所在的資料夾</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2007"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2043"/>
         <source>Change the terminal to the folder of the current model</source>
         <translation>將終端機切換到目前模型所在的資料夾</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2016"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2052"/>
         <source>Open the model folder</source>
         <translation>開啟模型資料夾</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2025"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2061"/>
         <source>Expand or collapse the solid colors</source>
         <translation>展開或收合實色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2034"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2070"/>
         <source>Expand or collapse the translucent colors</source>
         <translation>展開或收合半透明顏色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2043"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2079"/>
         <source>Expand or collapse the special colors</source>
         <translation>展開或收合特殊顏色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2052"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2088"/>
         <source>Insert new parts with the current color</source>
         <translation>使用目前顏色插入新零件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2061"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2097"/>
         <source>Insert new parts with the color of the selected part</source>
         <translation>使用選取零件的顏色插入新零件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2070"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2106"/>
         <source>Insert new parts with the color of the last inserted part</source>
         <translation>使用上次插入零件的顏色插入新零件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2079"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2115"/>
         <source>Toggle keeping the parts list in a fixed color instead of following the insert color</source>
         <translation>切換零件清單是否保持固定顏色，而不跟隨插入顏色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2088"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2124"/>
         <source>Toggle opening the most recently used file when StudWorx starts</source>
         <translation>切換 StudWorx 啟動時是否開啟最近使用的檔案</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2097"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2133"/>
         <source>Toggle restoring saved model tabs and view layouts when opening a model</source>
         <translation>切換開啟模型時是否還原已儲存的模型標籤頁與視圖版面</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2106"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2142"/>
         <source>Toggle moving parts along fixed model axes instead of view-relative directions</source>
         <translation>切換沿固定的模型軸移動零件，而非依視圖相對方向</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2115"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2151"/>
         <source>Toggle using simpler meshes for distant parts</source>
         <translation>切換對遠處的零件使用較簡化的網格</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2124"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2160"/>
         <source>Toggle highlighting parts added in the current step</source>
         <translation>切換醒目提示目前步驟中新增的零件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2133"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2169"/>
         <source>Toggle tinting the rest of the model while editing a submodel in place</source>
         <translation>切換就地編輯子模型時，為模型其餘部分套用色調</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2142"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2178"/>
         <source>Toggle tinting all but the selected submodel while setting a joint</source>
         <translation>切換設定關節時，為選取子模型以外的部分套用色調</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2151"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2187"/>
         <source>Toggle tinting all but the selected submodel while moving or rotating a joint</source>
         <translation>切換移動或旋轉關節時，為選取子模型以外的部分套用色調</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2160"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2196"/>
         <source>Toggle outlining the innermost submodel under the pointer</source>
         <translation>切換為游標下方最內層的子模型繪製輪廓</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2168"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2204"/>
         <source>Toggle marking the connection points near the pointer</source>
         <translation>切換標記游標附近的連接點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2177"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2213"/>
         <source>Toggle drawing studs on the base grid</source>
         <translation>切換在基礎網格上繪製凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2186"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2222"/>
         <source>Toggle drawing lines on the base grid</source>
         <translation>切換在基礎網格上繪製線條</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2195"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2231"/>
         <source>Toggle automatically computing part edge colors</source>
         <translation>切換自動計算零件邊緣顏色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2204"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2240"/>
         <source>Highlight selected and new parts with outlines</source>
         <translation>以輪廓醒目提示選取和新增的零件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2213"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2249"/>
         <source>Highlight selected and new parts with tinted faces and colored edges</source>
         <translation>以著色表面和彩色邊緣醒目提示選取和新增的零件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2222"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2258"/>
         <source>Make the selection outline thicker</source>
         <translation>加粗選取輪廓</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2231"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2267"/>
         <source>Make the selection outline thinner</source>
         <translation>使選取輪廓變細</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2240"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2276"/>
         <source>Draw studs with the plain style</source>
         <translation>以普通樣式繪製凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2555"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2591"/>
         <source>Delete what is selected where you work</source>
         <translation>刪除你正在操作之處所選的內容</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2582"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2618"/>
         <source>Click a connection of the selected submodel to make it a joint</source>
         <translation>點選所選子模型的連接點，將其設為關節</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2906"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2942"/>
         <source>Exit the innermost mode, one layer per press</source>
         <translation>結束最內層模式，每按一次一層</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3491"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3527"/>
         <source>View the model at this step</source>
         <translation>在此步驟檢視模型</translation>
     </message>
@@ -7931,7 +7976,7 @@ File format is not recognized.</source>
         <translation type="vanished">進入所選子模型的關節模式，或退出</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2618"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2654"/>
         <source>Leave joint mode and go back to where it started</source>
         <translation>退出關節模式並回到開始的位置</translation>
     </message>
@@ -7940,17 +7985,17 @@ File format is not recognized.</source>
         <translation type="vanished">結束最內層模式，每按一次一層</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3410"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3446"/>
         <source>Open the StudWorx home page in your default web browser</source>
         <translation>在預設瀏覽器中開啟 StudWorx 首頁</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3419"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3455"/>
         <source>Open the StudWorx bug report form in your default web browser</source>
         <translation>在預設瀏覽器中開啟 StudWorx 錯誤回報表單</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2258"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2294"/>
         <source>Draw studs with the outline logo style</source>
         <translation>以輪廓標誌樣式繪製凸點</translation>
     </message>
@@ -7975,147 +8020,167 @@ File format is not recognized.</source>
         <translation>切換在拖曳的子模型吸附到圓形連接時設定關節</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1072"/>
+        <location filename="../../source/application/sw_commands.cpp" line="460"/>
+        <source>Seat the end you grab in the opening under the pointer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_commands.cpp" line="469"/>
+        <source>Seat a dragged part with the smallest turn</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_commands.cpp" line="478"/>
+        <source>Seat a dragged part from the front of the connection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_commands.cpp" line="1018"/>
+        <source>Connect a picked stud or socket to another</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_commands.cpp" line="1108"/>
         <source>Cancel the current action, one layer per press</source>
         <translation>取消目前操作，每按一次一層</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1468"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1504"/>
         <source>Add keys to the selected objects at the current step</source>
         <translation>在目前步驟為選取物件新增關鍵影格</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1477"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1513"/>
         <source>Remove the keys of the selected objects at the current step</source>
         <translation>移除目前步驟中選取物件的關鍵影格</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1486"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1522"/>
         <source>Play or pause the steps</source>
         <translation>播放或暫停步驟</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1495"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1531"/>
         <source>Stop playing and go back to the step playing started from</source>
         <translation>停止播放並回到開始播放的步驟</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1594"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1630"/>
         <source>Toggle the Steps panel</source>
         <translation>切換步驟面板</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2267"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2303"/>
         <source>Draw studs with the sharp top logo style</source>
         <translation>以尖頂標誌樣式繪製凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2276"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2312"/>
         <source>Draw studs with the rounded top logo style</source>
         <translation>以圓頂標誌樣式繪製凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2285"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2321"/>
         <source>Draw studs with the flattened logo style</source>
         <translation>以扁平標誌樣式繪製凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2294"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2330"/>
         <source>Draw studs with the high contrast style</source>
         <translation>以高對比樣式繪製凸點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2312"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2348"/>
         <source>Toggle edge lines in model views</source>
         <translation>切換模型視圖中的邊線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2321"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2357"/>
         <source>Toggle conditional lines in model views</source>
         <translation>切換模型視圖中的條件線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2384"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2420"/>
         <source>Toggle using the model view rendering settings for the parts list</source>
         <translation>切換零件清單是否使用模型視圖的算圖設定</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2393"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2429"/>
         <source>Display the parts list as wireframe</source>
         <translation>以線框顯示零件清單</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2402"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2438"/>
         <source>Display the parts list without any shading or lights</source>
         <translation>不使用著色或光照顯示零件清單</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2411"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2447"/>
         <source>Display the parts list with the default lights</source>
         <translation>以預設光照顯示零件清單</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2420"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2456"/>
         <source>Toggle edge lines in the parts list</source>
         <translation>切換零件清單中的邊線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2429"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2465"/>
         <source>Toggle conditional lines in the parts list</source>
         <translation>切換零件清單中的條件線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2438"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2474"/>
         <source>Toggle using the model view rendering settings in the minifigure builder preview</source>
         <translation>切換迷你人偶製作器預覽是否使用模型視圖的算圖設定</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2447"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2483"/>
         <source>Display the minifigure builder preview as a wireframe</source>
         <translation>以線框顯示迷你人偶製作器預覽</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2456"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2492"/>
         <source>Display the minifigure builder preview with flat shading</source>
         <translation>以平坦著色顯示迷你人偶製作器預覽</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2465"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2501"/>
         <source>Display the minifigure builder preview with the default lights</source>
         <translation>以預設光照顯示迷你人偶製作器預覽</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2474"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2510"/>
         <source>Toggle edge lines in the minifigure builder preview</source>
         <translation>切換迷你人偶製作器預覽中的邊線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2483"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2519"/>
         <source>Toggle conditional lines in the minifigure builder preview</source>
         <translation>切換迷你人偶製作器預覽中的條件線</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2492"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2528"/>
         <source>Toggle snapping the parts panel width to whole thumbnail tiles and the categories to the longest name</source>
         <translation>切換將零件面板寬度吸附至整個縮圖，並將類別欄寬度吸附至最長名稱</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2519"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2555"/>
         <source>Toggle waiting for every part to load before showing a model</source>
         <translation>切換顯示模型前，是否等待所有零件載入完成</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2528"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2564"/>
         <source>Keep showing the last selected part after the selection is cleared</source>
         <translation>清除選取後，繼續顯示上次選取的零件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2537"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2573"/>
         <source>Add a new part to the model</source>
         <translation>向模型新增零件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2546"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2582"/>
         <source>Toggle placing the first part of an empty model at 0, 0, 0</source>
         <translation>切換將空白模型的第一個零件放置在 0, 0, 0</translation>
     </message>
@@ -8124,77 +8189,77 @@ File format is not recognized.</source>
         <translation type="vanished">刪除選取的物件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2564"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2600"/>
         <source>Create a copy of the selected parts</source>
         <translation>建立選取零件的副本</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2573"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2609"/>
         <source>Change the color of the selected parts</source>
         <translation>更改選取零件的顏色</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2591"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2627"/>
         <source>Move the selected submodel with the gizmo on its picked joint</source>
         <translation>利用操控軸，以所選關節為基準移動選取的子模型</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2600"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2636"/>
         <source>Rotate the selected submodel around its picked joint instead of the pivot point</source>
         <translation>讓選取的子模型繞所選關節而非樞軸點旋轉</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2609"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2645"/>
         <source>Go into joint mode on the selected submodel</source>
         <translation>進入所選子模型的關節模式</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2627"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2663"/>
         <source>Reset the pivot point of the selected parts to their origin</source>
         <translation>將選取零件的樞軸點重設到其原點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2663"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2699"/>
         <source>Turn the selected control point along the path, or release it to rotate it freely</source>
         <translation>沿路徑轉動選取的控制點，或放開它讓其自由旋轉</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2672"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2708"/>
         <source>Turn the selected control point along the path once and keep it released</source>
         <translation>沿路徑將選取的控制點轉動一次，並保持放開狀態</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2681"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2717"/>
         <source>Turn the selected control point along the X axis</source>
         <translation>沿 X 軸轉動選取的控制點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2690"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2726"/>
         <source>Turn the selected control point along the Y axis</source>
         <translation>沿 Y 軸轉動選取的控制點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2699"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2735"/>
         <source>Turn the selected control point along the Z axis</source>
         <translation>沿 Z 軸轉動選取的控制點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2861"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2897"/>
         <source>Open the submodel referenced by the selected part in a new tab</source>
         <translation>在新標籤頁中開啟選取零件所參照的子模型</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2870"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2906"/>
         <source>Move the selected parts to a new submodel and replace them with a reference to it</source>
         <translation>將選取零件移至新的子模型，並以對該子模型的參照取代</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2879"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2915"/>
         <source>Insert the contents of the selected submodels into the current model</source>
         <translation>將所選子模型的內容插入目前模型中</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2888"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2924"/>
         <source>Replace every submodel, and the submodels inside it, with its parts in one step</source>
         <translation>一次將所有子模型（包含其內部的子模型）展開為零件</translation>
     </message>
@@ -8203,45 +8268,45 @@ File format is not recognized.</source>
         <translation type="vanished">移除選定零件的所有關鍵格</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2645"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2681"/>
         <source>Insert a new control point</source>
         <translation>插入新控制點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2654"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2690"/>
         <source>Remove the selected control point</source>
         <translation>移除選取的控制點</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2708"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2744"/>
         <source>Focus the next connection of the currently selected track</source>
         <translation>聚焦目前所選軌道的下一個連接</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2717"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2753"/>
         <source>Focus the previous connection of the currently selected track</source>
         <translation>聚焦目前所選軌道的上一個連接</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2726"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2762"/>
         <source>Rotate the focused train track around its last connection</source>
         <translation>以最後一個連接點為軸，旋轉聚焦的火車軌道</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2735"/>
-        <location filename="../../source/application/sw_commands.cpp" line="2744"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2771"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2780"/>
         <source>Move selected objects along the X axis</source>
         <translation>沿 X 軸移動選取物件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2753"/>
-        <location filename="../../source/application/sw_commands.cpp" line="2762"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2789"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2798"/>
         <source>Move selected objects along the Y axis</source>
         <translation>沿 Y 軸移動選取物件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2771"/>
-        <location filename="../../source/application/sw_commands.cpp" line="2780"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2807"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2816"/>
         <source>Move selected objects along the Z axis</source>
         <translation>沿 Z 軸移動選取物件</translation>
     </message>
@@ -8262,7 +8327,7 @@ File format is not recognized.</source>
         <translation type="vanished">向模型添加新人偶</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2852"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2888"/>
         <source>Make copies of the selected parts</source>
         <translation>製作選取零件的副本</translation>
     </message>
@@ -8275,62 +8340,62 @@ File format is not recognized.</source>
         <translation type="vanished">將選定模型引用的內容插入到目前模型中</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2915"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2951"/>
         <source>Group selected parts together</source>
         <translation>將選取零件組成群組</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2924"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2960"/>
         <source>Ungroup selected group</source>
         <translation>解除選取群組</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2933"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2969"/>
         <source>Add focused part to selected group</source>
         <translation>將焦點零件新增至選取群組</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2942"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2978"/>
         <source>Remove focused part from group</source>
         <translation>從群組中移除焦點零件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2951"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2987"/>
         <source>Edit groups</source>
         <translation>編輯群組</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2960"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2996"/>
         <source>Hide selected objects</source>
         <translation>隱藏選取物件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2969"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3005"/>
         <source>Hide objects that are not selected</source>
         <translation>隱藏未選取物件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2978"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3014"/>
         <source>Show hidden objects that are selected</source>
         <translation>顯示選取但被隱藏的物件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2987"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3023"/>
         <source>Show all hidden objects</source>
         <translation>顯示所有隱藏物件</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2996"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3032"/>
         <source>Show selected parts one step earlier</source>
         <translation>將選取零件提前一個步驟顯示</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3005"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3041"/>
         <source>Show selected parts one step later</source>
         <translation>將選取零件推遲一個步驟顯示</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3401"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3437"/>
         <source>Click a control to read its contextual help</source>
         <translation>按一下控制項即可閱讀其情境說明</translation>
     </message>
@@ -8343,7 +8408,7 @@ File format is not recognized.</source>
         <translation type="vanished">檢查是否有更新的 StudWorx 版本或零件庫發佈</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3428"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3464"/>
         <source>Display program version number and system information</source>
         <translation>顯示程式版本號碼和系統資訊</translation>
     </message>
@@ -8663,9 +8728,8 @@ File format is not recognized.</source>
         <translation>&lt;p&gt;&lt;b&gt;零件連接&lt;/b&gt;&lt;/p&gt;&lt;p&gt;使用 LDCad 陰影程式庫的連接形狀尋找相連的零件，供「選取相連零件」、關節和分解使用。陰影程式庫資料夾請在偏好設定中選擇。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="443"/>
         <source>&lt;p&gt;&lt;b&gt;Snap to Connections&lt;/b&gt;&lt;/p&gt;&lt;p&gt;While a part is dragged or inserted over another part, seat it on the nearest matching stud, anti stud, hole, axle or bar under the pointer, turned in quarter turns to fit. Hold Alt for a free move. Works while Part Connections is on.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;&lt;b&gt;吸附到連接點&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在零件拖曳或插入到另一個零件上時，將它放到指標下最近的相符凸點、反凸點、孔、軸或桿上，並以四分之一圈為單位旋轉以便對齊。按住 Alt 可自由移動。零件連接開啟時才有作用。&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;&lt;b&gt;吸附到連接點&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在零件拖曳或插入到另一個零件上時，將它放到指標下最近的相符凸點、反凸點、孔、軸或桿上，並以四分之一圈為單位旋轉以便對齊。按住 Alt 可自由移動。零件連接開啟時才有作用。&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="452"/>
@@ -8674,68 +8738,80 @@ File format is not recognized.</source>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="461"/>
+        <source>&lt;p&gt;&lt;b&gt;Grab and Pointer&lt;/b&gt;&lt;/p&gt;&lt;p&gt;The end you grab is the end that goes in, and the opening nearest the pointer is where it goes in. The two face each other and the part turns to fit, so a through hole takes the part from whichever side you point at. Good for pins, axles and bars in Technic beams.&lt;/p&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_commands.cpp" line="470"/>
+        <source>&lt;p&gt;&lt;b&gt;Least Turn&lt;/b&gt;&lt;/p&gt;&lt;p&gt;The part stays as close as it can to how you hold it, and goes into whichever side of a through hole needs the smaller turn. Where you grab decides which shape seats, not which end. Good for placing many parts quickly without flipping them.&lt;/p&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_commands.cpp" line="479"/>
+        <source>&lt;p&gt;&lt;b&gt;Front Only&lt;/b&gt;&lt;/p&gt;&lt;p&gt;The part always lines up with the direction the target shape is written in, so a through hole only takes parts from its front. This is how dragging worked before Connection Side.&lt;/p&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_commands.cpp" line="488"/>
         <source>&lt;p&gt;&lt;b&gt;Select by Name&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Open a checklist of every object in the model and select them by name, with All, None and Invert.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;依名稱選取&lt;/b&gt;&lt;/p&gt;&lt;p&gt;開啟模型中所有物件的核取清單，依名稱選取，並提供全選、全不選和反向選取。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="470"/>
+        <location filename="../../source/application/sw_commands.cpp" line="497"/>
         <source>&lt;p&gt;&lt;b&gt;Single Selection&lt;/b&gt;&lt;/p&gt;&lt;p&gt;A click selects only the part under the pointer.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;單一選取&lt;/b&gt;&lt;/p&gt;&lt;p&gt;按一下時只選取指標下的零件。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="479"/>
+        <location filename="../../source/application/sw_commands.cpp" line="506"/>
         <source>&lt;p&gt;&lt;b&gt;Part Selection&lt;/b&gt;&lt;/p&gt;&lt;p&gt;A click selects every part of the same type as the one under the pointer.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;零件選取&lt;/b&gt;&lt;/p&gt;&lt;p&gt;按一下時選取與指標下零件相同類型的每個零件。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="488"/>
+        <location filename="../../source/application/sw_commands.cpp" line="515"/>
         <source>&lt;p&gt;&lt;b&gt;Color Selection&lt;/b&gt;&lt;/p&gt;&lt;p&gt;A click selects every part of the same color as the one under the pointer.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;顏色選取&lt;/b&gt;&lt;/p&gt;&lt;p&gt;按一下時選取與指標下零件相同顏色的每個零件。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="497"/>
+        <location filename="../../source/application/sw_commands.cpp" line="524"/>
         <source>&lt;p&gt;&lt;b&gt;Part and Color Selection&lt;/b&gt;&lt;/p&gt;&lt;p&gt;A click selects every part of the same type and color as the one under the pointer.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;零件與顏色選取&lt;/b&gt;&lt;/p&gt;&lt;p&gt;按一下時選取與指標下零件類型和顏色皆相同的每個零件。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="506"/>
+        <location filename="../../source/application/sw_commands.cpp" line="533"/>
         <source>&lt;p&gt;&lt;b&gt;Relative Transforms&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move and rotate the selection along the axes of the part that has focus.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;相對變換&lt;/b&gt;&lt;/p&gt;&lt;p&gt;沿著取得焦點的零件之軸移動和旋轉選取項目。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="515"/>
+        <location filename="../../source/application/sw_commands.cpp" line="542"/>
         <source>&lt;p&gt;&lt;b&gt;Absolute Transforms&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move and rotate the selection along the model axes.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;絕對變換&lt;/b&gt;&lt;/p&gt;&lt;p&gt;沿著模型軸移動和旋轉選取項目。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="524"/>
+        <location filename="../../source/application/sw_commands.cpp" line="551"/>
         <source>&lt;p&gt;&lt;b&gt;Toggle Relative Transforms&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Switch between relative and absolute transforms.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;切換相對變換&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在相對與絕對變換之間切換。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="533"/>
+        <location filename="../../source/application/sw_commands.cpp" line="560"/>
         <source>&lt;p&gt;&lt;b&gt;Rotate Separately&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Turn each selected part around its own pivot point.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;分別旋轉&lt;/b&gt;&lt;/p&gt;&lt;p&gt;讓每個所選零件繞自己的樞軸點轉動。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="542"/>
+        <location filename="../../source/application/sw_commands.cpp" line="569"/>
         <source>&lt;p&gt;&lt;b&gt;Rotate Together&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Turn the selection as one around the pivot of the part that has focus.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;一起旋轉&lt;/b&gt;&lt;/p&gt;&lt;p&gt;讓選取項目整體繞取得焦點之零件的樞軸轉動。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="551"/>
+        <location filename="../../source/application/sw_commands.cpp" line="578"/>
         <source>&lt;p&gt;&lt;b&gt;Toggle Separate Transforms&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Switch between rotating the selected parts separately and together.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;切換分別變換&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在分別旋轉與一起旋轉所選零件之間切換。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="560"/>
+        <location filename="../../source/application/sw_commands.cpp" line="587"/>
         <source>&lt;p&gt;&lt;b&gt;Move Snap&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Turn move snapping on or off. With it on, moves go in the horizontal and vertical steps chosen below.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;移動吸附&lt;/b&gt;&lt;/p&gt;&lt;p&gt;開啟或關閉移動吸附。開啟時，移動會依下方所選的水平和垂直步進進行。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="569"/>
-        <location filename="../../source/application/sw_commands.cpp" line="578"/>
-        <location filename="../../source/application/sw_commands.cpp" line="587"/>
         <location filename="../../source/application/sw_commands.cpp" line="596"/>
         <location filename="../../source/application/sw_commands.cpp" line="605"/>
         <location filename="../../source/application/sw_commands.cpp" line="614"/>
@@ -8743,13 +8819,13 @@ File format is not recognized.</source>
         <location filename="../../source/application/sw_commands.cpp" line="632"/>
         <location filename="../../source/application/sw_commands.cpp" line="641"/>
         <location filename="../../source/application/sw_commands.cpp" line="650"/>
+        <location filename="../../source/application/sw_commands.cpp" line="659"/>
+        <location filename="../../source/application/sw_commands.cpp" line="668"/>
+        <location filename="../../source/application/sw_commands.cpp" line="677"/>
         <source>&lt;p&gt;&lt;b&gt;Horizontal Move Snap&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move parts across the horizontal plane in this step, or freely with No XY Snap.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;水平移動吸附&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以此步進在水平面上移動零件，或選擇「無 XY 吸附」自由移動。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="659"/>
-        <location filename="../../source/application/sw_commands.cpp" line="668"/>
-        <location filename="../../source/application/sw_commands.cpp" line="677"/>
         <location filename="../../source/application/sw_commands.cpp" line="686"/>
         <location filename="../../source/application/sw_commands.cpp" line="695"/>
         <location filename="../../source/application/sw_commands.cpp" line="704"/>
@@ -8757,18 +8833,18 @@ File format is not recognized.</source>
         <location filename="../../source/application/sw_commands.cpp" line="722"/>
         <location filename="../../source/application/sw_commands.cpp" line="731"/>
         <location filename="../../source/application/sw_commands.cpp" line="740"/>
+        <location filename="../../source/application/sw_commands.cpp" line="749"/>
+        <location filename="../../source/application/sw_commands.cpp" line="758"/>
+        <location filename="../../source/application/sw_commands.cpp" line="767"/>
         <source>&lt;p&gt;&lt;b&gt;Vertical Move Snap&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move parts up and down in this step, or freely with No Z Snap.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;垂直移動吸附&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以此步進上下移動零件，或選擇「無 Z 吸附」自由移動。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="749"/>
+        <location filename="../../source/application/sw_commands.cpp" line="776"/>
         <source>&lt;p&gt;&lt;b&gt;Rotation Snap&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Turn rotation snapping on or off. With it on, rotations go in the angle chosen below.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;旋轉吸附&lt;/b&gt;&lt;/p&gt;&lt;p&gt;開啟或關閉旋轉吸附。開啟時，旋轉會依下方所選的角度進行。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="758"/>
-        <location filename="../../source/application/sw_commands.cpp" line="767"/>
-        <location filename="../../source/application/sw_commands.cpp" line="776"/>
         <location filename="../../source/application/sw_commands.cpp" line="785"/>
         <location filename="../../source/application/sw_commands.cpp" line="794"/>
         <location filename="../../source/application/sw_commands.cpp" line="803"/>
@@ -8776,111 +8852,119 @@ File format is not recognized.</source>
         <location filename="../../source/application/sw_commands.cpp" line="821"/>
         <location filename="../../source/application/sw_commands.cpp" line="830"/>
         <location filename="../../source/application/sw_commands.cpp" line="839"/>
+        <location filename="../../source/application/sw_commands.cpp" line="848"/>
+        <location filename="../../source/application/sw_commands.cpp" line="857"/>
+        <location filename="../../source/application/sw_commands.cpp" line="866"/>
         <source>&lt;p&gt;&lt;b&gt;Rotation Snap Angle&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Rotate parts in steps of this angle, or freely with No Rotation Snap. Turns land exactly on square angles, so later moves keep whole coordinates.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;旋轉吸附角度&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以此角度為步進旋轉零件，或選擇「無旋轉吸附」自由旋轉。旋轉會精確落在方形角度上，因此之後的移動能保持整數座標。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="848"/>
+        <location filename="../../source/application/sw_commands.cpp" line="875"/>
         <source>&lt;p&gt;&lt;b&gt;Custom Angle&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Type your own rotation snap angle in degrees.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;自訂角度&lt;/b&gt;&lt;/p&gt;&lt;p&gt;輸入您自己的旋轉吸附角度（單位為度）。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="857"/>
+        <location filename="../../source/application/sw_commands.cpp" line="884"/>
         <source>&lt;p&gt;&lt;b&gt;Camera Snap&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Orbit the view in steps of the rotation snap angle.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;相機吸附&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以旋轉吸附角度為步進環繞視圖。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="866"/>
+        <location filename="../../source/application/sw_commands.cpp" line="893"/>
         <source>&lt;p&gt;&lt;b&gt;Transform&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Apply the position or rotation typed in the Transform toolbar to the selection.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;變換&lt;/b&gt;&lt;/p&gt;&lt;p&gt;將在變換工具列中輸入的位置或旋轉套用到選取項目。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="875"/>
+        <location filename="../../source/application/sw_commands.cpp" line="902"/>
         <source>&lt;p&gt;&lt;b&gt;Absolute Translation&lt;/b&gt;&lt;/p&gt;&lt;p&gt;The Transform toolbar moves the selection to the typed position in model coordinates.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;絕對平移&lt;/b&gt;&lt;/p&gt;&lt;p&gt;變換工具列會將選取項目移到以模型座標輸入的位置。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="884"/>
+        <location filename="../../source/application/sw_commands.cpp" line="911"/>
         <source>&lt;p&gt;&lt;b&gt;Relative Translation&lt;/b&gt;&lt;/p&gt;&lt;p&gt;The Transform toolbar moves the selection by the typed distance.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;相對平移&lt;/b&gt;&lt;/p&gt;&lt;p&gt;變換工具列會將選取項目移動所輸入的距離。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="893"/>
+        <location filename="../../source/application/sw_commands.cpp" line="920"/>
         <source>&lt;p&gt;&lt;b&gt;Absolute Rotation&lt;/b&gt;&lt;/p&gt;&lt;p&gt;The Transform toolbar turns the selection to the typed angles.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;絕對旋轉&lt;/b&gt;&lt;/p&gt;&lt;p&gt;變換工具列會將選取項目轉到所輸入的角度。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="902"/>
+        <location filename="../../source/application/sw_commands.cpp" line="929"/>
         <source>&lt;p&gt;&lt;b&gt;Relative Rotation&lt;/b&gt;&lt;/p&gt;&lt;p&gt;The Transform toolbar turns the selection by the typed angles.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;相對旋轉&lt;/b&gt;&lt;/p&gt;&lt;p&gt;變換工具列會將選取項目轉動所輸入的角度。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="911"/>
+        <location filename="../../source/application/sw_commands.cpp" line="938"/>
         <source>&lt;p&gt;&lt;b&gt;Insert Part Tool&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Choose a part in the Parts dock and a color in Colors, then use this tool in the model view to place the part. Movement snapping controls placement increments. Use the preview to check placement before inserting the part.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;插入零件工具&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在「零件」停靠面板中選擇零件，並在「顏色」中選擇顏色，然後在模型視圖中使用此工具放置零件。移動吸附決定放置時的步進間距。插入零件前可透過預覽檢查位置。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="920"/>
+        <location filename="../../source/application/sw_commands.cpp" line="947"/>
         <source>&lt;p&gt;&lt;b&gt;Point Light Tool&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Use the model view to place a light that emits in all directions from a point. Select the light afterward to edit its color, shadow settings, and renderer-specific power in Properties.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;點光源工具&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在模型視圖中放置一個從單一點向四面八方發光的燈光。之後選取該燈光，即可在「屬性」中編輯其顏色、陰影設定和各算圖器專用的功率。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="929"/>
+        <location filename="../../source/application/sw_commands.cpp" line="956"/>
         <source>&lt;p&gt;&lt;b&gt;Spotlight Tool&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Use the model view to create a directed cone of light. In Properties, adjust its position and target, cone angle, penumbra, and renderer-specific power.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;聚光燈工具&lt;/b&gt;&lt;/p&gt;&lt;p&gt;使用模型視圖建立定向光錐。在「屬性」中，調整其位置和目標、錐角、半影和算圖器特定的功率。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="938"/>
+        <location filename="../../source/application/sw_commands.cpp" line="965"/>
         <source>&lt;p&gt;&lt;b&gt;Directional Light Tool&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Create a light with parallel rays, such as sunlight. Its direction determines the illumination. Select it to adjust its transform, color, and renderer-specific settings in Properties.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;定向光工具&lt;/b&gt;&lt;/p&gt;&lt;p&gt;建立具有平行光線的燈光，例如陽光。其方向決定照明效果。選取後可在「屬性」中調整其變換、顏色和各算圖器專用的設定。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="947"/>
+        <location filename="../../source/application/sw_commands.cpp" line="974"/>
         <source>&lt;p&gt;&lt;b&gt;Area Light Tool&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Create a light that emits over an area. Select it to set the area shape and size in Properties, along with color and renderer-specific settings.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;區域光工具&lt;/b&gt;&lt;/p&gt;&lt;p&gt;建立在某個區域上發射的光。選擇它可以在「屬性」中設定區域形狀和大小，以及顏色和算圖器特定的設定。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="956"/>
+        <location filename="../../source/application/sw_commands.cpp" line="983"/>
         <source>&lt;p&gt;&lt;b&gt;Camera Tool&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Create a camera in the model view. Select the camera to edit its position, target, projection, and field of view in Properties. To look through the camera, choose it from View &amp;gt; Cameras.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;相機工具&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在模型視圖中建立相機。選取相機後，可在「屬性」中編輯其位置、目標、投影和視野。若要透過相機檢視，請從「視圖」&amp;gt;「相機」中選擇它。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="965"/>
+        <location filename="../../source/application/sw_commands.cpp" line="992"/>
         <source>&lt;p&gt;&lt;b&gt;Select Tool&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Pick objects in the model view or drag a selection rectangle. Selection Mode controls whether matching part types or colors are included. The focused object provides the reference for relative transforms.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;選擇工具&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在模型視圖中點選物件，或拖曳出選取矩形。選擇模式決定是否一併選取相同類型或相同顏色的零件。聚焦物件是相對變換的參考。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="974"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1001"/>
         <source>&lt;p&gt;&lt;b&gt;Move Tool&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Select the objects to move, then drag in the model view. Use the manipulator to constrain movement to an axis or plane. Movement Snap sets the increments, and Transform Options selects the coordinate reference.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;移動工具&lt;/b&gt;&lt;/p&gt;&lt;p&gt;選擇要移動的物件，然後在模型視圖中拖曳。使用操縱器將運動限制在軸或平面上。移動吸附設定增量，變換選項選擇座標參考。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="983"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1010"/>
         <source>&lt;p&gt;&lt;b&gt;Rotate Tool&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Select objects, then drag a rotation handle in the model view. Rotation Snap sets the angle increments. Transform Options chooses relative or model axes and whether parts rotate together or separately.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;旋轉工具&lt;/b&gt;&lt;/p&gt;&lt;p&gt;選擇物件，然後在模型視圖中拖曳旋轉手柄。旋轉吸附設定角度增量。變換選項選擇相對軸或模型軸以及零件是一起旋轉還是單獨旋轉。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1657"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1019"/>
+        <source>&lt;p&gt;&lt;b&gt;Vector Connection Tool&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Click a stud, socket, pin, hole, bar, clip, ball or hinge on the part to move, then click the connection it goes into on another part. A line shows the pick and the part shows where it will seat. Right-click, Enter or a double click on the target seats it, as one undo step, with the selected parts moving together when the picked part is selected. The Left and Right arrow keys turn the part a quarter turn about the connection before it seats, and Esc drops the target, then the first pick. Only the connections that fit the first pick light up, and a hole open at both ends takes a part from either side. Parts need the shadow library, set in Preferences.&lt;/p&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_commands.cpp" line="1693"/>
         <source>&lt;p&gt;&lt;b&gt;Keyframes&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show or hide the Keyframes panel, a chart of the animation keys of the objects per step.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;關鍵影格&lt;/b&gt;&lt;/p&gt;&lt;p&gt;顯示或隱藏關鍵影格面板，這是依步驟顯示物件動畫關鍵影格的圖表。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1819"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1855"/>
         <source>&lt;p&gt;&lt;b&gt;Add Step View&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Turn the model with the view cube, then save that view in the current step, written as an MLCad ROTSTEP line.&lt;/p&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2610"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2646"/>
         <source>&lt;p&gt;&lt;b&gt;Joint Mode&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Works on the joint of the selected submodel, the same as clicking it in the Joints panel. With a part selected inside a submodel that has a joint, it goes up to that submodel. With nothing selected, it opens the joint picked in the Joints panel, or, with none picked, an overview of every joint in the model: click a ring or an outlined part to open its joint. The Joint Mode Start preference picks which joint opens: the first joint, the last used joint, or the overview. With Select Joints by Submodel on, clicking anywhere on a jointed submodel in the overview opens its nearest joint. Ctrl+Shift+W or Esc leaves it.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;關節模式&lt;/b&gt;&lt;/p&gt;&lt;p&gt;編輯所選子模型的關節，與在關節面板中點擊它相同。若選中的是帶關節子模型中的零件，則向上轉到該子模型。若未選中任何內容，則開啟關節面板中選定的關節；若也未選定關節，則開啟模型中所有關節的概覽：點擊圓環或描邊的零件即可開啟其關節。「關節模式起始」偏好設定決定開啟哪個關節：第一個、上次使用的，或概覽。開啟「依子模型選擇關節」後，在概覽中點擊帶關節子模型的任意位置即可開啟其最近的關節。按 Ctrl+Shift+W 或 Esc 退出。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3438"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3474"/>
         <source>&lt;p&gt;&lt;b&gt;Insert Step Before&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Add an empty step before this step in the Steps panel.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;在前面插入步驟&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在步驟面板中此步驟之前加入空白步驟。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3447"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3483"/>
         <source>&lt;p&gt;&lt;b&gt;Insert Step After&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Add an empty step after this step in the Steps panel.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;在後面插入步驟&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在步驟面板中此步驟之後加入空白步驟。&lt;/p&gt;</translation>
     </message>
@@ -8893,7 +8977,7 @@ File format is not recognized.</source>
         <translation type="vanished">&lt;p&gt;&lt;b&gt;關節模式&lt;/b&gt;&lt;/p&gt;&lt;p&gt;編輯所選子模型的關節，與在關節面板中點擊它相同。若選中的是帶關節子模型中的零件，則向上轉到該子模型。若未選中任何內容，則開啟關節面板中選定的關節。「關節模式起始」偏好設定決定開啟哪個關節：第一個、上次使用的，或顯示可供選擇的圓環概覽。按 Ctrl+Shift+W 或 Esc 退出。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2907"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2943"/>
         <source>&lt;p&gt;&lt;b&gt;Exit Mode&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Exits one mode per press, innermost first: a face or cutaway pick, joint mode, the cutaway, then in-place submodel editing one level up. The selection stays as it is.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;結束模式&lt;/b&gt;&lt;/p&gt;&lt;p&gt;每按一次結束一個模式，從最內層開始：面或剖切拾取、關節模式、剖切，然後向上一級結束子模型就地編輯。選擇保持不變。&lt;/p&gt;</translation>
     </message>
@@ -8906,61 +8990,57 @@ File format is not recognized.</source>
         <translation type="vanished">&lt;p&gt;&lt;b&gt;取消動作&lt;/b&gt;&lt;/p&gt;&lt;p&gt;取消目前的滑鼠動作、面或剖面選取、剖面調整大小，關閉尋找與取代列，或清除選取。未選取任何項目時會移除剖面。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1082"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1118"/>
         <source>&lt;p&gt;&lt;b&gt;Preferences&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Open the program settings: General, Rendering, Views, Interface, Instructions, Categories, Context Menu, Keyboard and Mouse.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;偏好設定&lt;/b&gt;&lt;/p&gt;&lt;p&gt;開啟程式設定：一般、算圖、視圖、介面、說明書、類別、右鍵選單、鍵盤與滑鼠。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1091"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1127"/>
         <source>&lt;p&gt;&lt;b&gt;Zoom In&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the camera closer to the model.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;放大&lt;/b&gt;&lt;/p&gt;&lt;p&gt;讓相機更靠近模型。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1100"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1136"/>
         <source>&lt;p&gt;&lt;b&gt;Zoom Out&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the camera away from the model.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;縮小&lt;/b&gt;&lt;/p&gt;&lt;p&gt;讓相機遠離模型。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1109"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1145"/>
         <source>&lt;p&gt;&lt;b&gt;Zoom Extents&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the camera until every part fits in the view.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;縮放至全部&lt;/b&gt;&lt;/p&gt;&lt;p&gt;移動相機直到每個零件都納入檢視。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1118"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1154"/>
         <source>&lt;p&gt;&lt;b&gt;Look At&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Turn the view so the selected parts are at its center.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;置中選取物件&lt;/b&gt;&lt;/p&gt;&lt;p&gt;轉動視圖，使選取零件位於中央。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1127"/>
-        <location filename="../../source/application/sw_commands.cpp" line="1136"/>
-        <location filename="../../source/application/sw_commands.cpp" line="1145"/>
-        <location filename="../../source/application/sw_commands.cpp" line="1154"/>
         <location filename="../../source/application/sw_commands.cpp" line="1163"/>
         <location filename="../../source/application/sw_commands.cpp" line="1172"/>
-        <source>&lt;p&gt;&lt;b&gt;Move View&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the camera of the current view, keeping its direction, from the keyboard or a gamepad.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;&lt;b&gt;移動視圖&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以鍵盤或遊戲手把移動目前視圖的相機，並保持其方向。&lt;/p&gt;</translation>
-    </message>
-    <message>
         <location filename="../../source/application/sw_commands.cpp" line="1181"/>
         <location filename="../../source/application/sw_commands.cpp" line="1190"/>
         <location filename="../../source/application/sw_commands.cpp" line="1199"/>
         <location filename="../../source/application/sw_commands.cpp" line="1208"/>
+        <source>&lt;p&gt;&lt;b&gt;Move View&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the camera of the current view, keeping its direction, from the keyboard or a gamepad.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;b&gt;移動視圖&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以鍵盤或遊戲手把移動目前視圖的相機，並保持其方向。&lt;/p&gt;</translation>
+    </message>
+    <message>
         <location filename="../../source/application/sw_commands.cpp" line="1217"/>
         <location filename="../../source/application/sw_commands.cpp" line="1226"/>
         <location filename="../../source/application/sw_commands.cpp" line="1235"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1244"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1253"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1262"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1271"/>
         <source>&lt;p&gt;&lt;b&gt;Viewpoint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Look at the model from this side, or from the default angle with Home.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;視點&lt;/b&gt;&lt;/p&gt;&lt;p&gt;從這一側觀看模型，或按 Home 從預設角度觀看。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1244"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1280"/>
         <source>&lt;p&gt;&lt;b&gt;No Camera&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Leave the model&apos;s cameras and use the free view.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;無相機&lt;/b&gt;&lt;/p&gt;&lt;p&gt;離開模型的相機並使用自由視圖。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1253"/>
-        <location filename="../../source/application/sw_commands.cpp" line="1262"/>
-        <location filename="../../source/application/sw_commands.cpp" line="1271"/>
-        <location filename="../../source/application/sw_commands.cpp" line="1280"/>
         <location filename="../../source/application/sw_commands.cpp" line="1289"/>
         <location filename="../../source/application/sw_commands.cpp" line="1298"/>
         <location filename="../../source/application/sw_commands.cpp" line="1307"/>
@@ -8973,75 +9053,79 @@ File format is not recognized.</source>
         <location filename="../../source/application/sw_commands.cpp" line="1370"/>
         <location filename="../../source/application/sw_commands.cpp" line="1379"/>
         <location filename="../../source/application/sw_commands.cpp" line="1388"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1397"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1406"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1415"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1424"/>
         <source>&lt;p&gt;&lt;b&gt;Camera&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Look through this camera of the model. The menu lists the first sixteen cameras.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;相機&lt;/b&gt;&lt;/p&gt;&lt;p&gt;透過模型的這部相機觀看。選單列出前十六部相機。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1415"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1451"/>
         <source>&lt;p&gt;&lt;b&gt;Next Step&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Display the next building step to reveal the next stage of the model. Use the Steps panel to change which step introduces a part.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;下一步&lt;/b&gt;&lt;/p&gt;&lt;p&gt;顯示下一個搭建步驟以揭示模型的下一階段。使用步驟面板變更加入零件的步驟。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1433"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1469"/>
         <source>&lt;p&gt;&lt;b&gt;Insert Before&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Add an empty step before the current step. The current step and the ones after it move one step later.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;在前面插入&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在目前步驟之前加入空白步驟。目前步驟及其後的步驟各延後一步。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1442"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1478"/>
         <source>&lt;p&gt;&lt;b&gt;Insert After&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Add an empty step after the current step. The steps after it move one step later.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;在後面插入&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在目前步驟之後加入空白步驟。其後的步驟各延後一步。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1451"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1487"/>
         <source>&lt;p&gt;&lt;b&gt;Delete Step&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Remove the current step. Its parts join the step before it and later steps move one step earlier.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;刪除步驟&lt;/b&gt;&lt;/p&gt;&lt;p&gt;移除目前步驟。其零件併入前一個步驟，後面的步驟各提前一步。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1460"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1496"/>
         <source>&lt;p&gt;&lt;b&gt;Add Keys&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Enable this when an edit should create a new animation key at the current step. For example, moving a part at a later step can give it a different position there. The round key buttons in Properties show and toggle keys for individual properties.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;新增關鍵影格&lt;/b&gt;&lt;/p&gt;&lt;p&gt;當編輯應在目前步驟建立新的動畫關鍵影格時啟用。例如，在較後面的步驟移動零件，可讓它在該處有不同的位置。屬性中的圓形關鍵影格按鈕可顯示並切換個別屬性的關鍵影格。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1469"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1505"/>
         <source>&lt;p&gt;&lt;b&gt;Set Keys&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Add position and rotation keys to the selected objects at the current step, holding their values at that step. The full diamond in the Keyframes panel does the same.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;設定關鍵影格&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在目前步驟為所選物件加入位置和旋轉關鍵影格，保持其在該步驟的值。關鍵影格面板中的實心菱形有相同作用。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1478"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1514"/>
         <source>&lt;p&gt;&lt;b&gt;Remove Keys&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Remove every key the selected objects have at the current step. The hollow diamond in the Keyframes panel does the same.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;移除關鍵影格&lt;/b&gt;&lt;/p&gt;&lt;p&gt;移除所選物件在目前步驟的每個關鍵影格。關鍵影格面板中的空心菱形有相同作用。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1487"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1523"/>
         <source>&lt;p&gt;&lt;b&gt;Play or Pause&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Step through the model one step at a time to the last step, showing the keyed motion. Use it again to pause.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;播放或暫停&lt;/b&gt;&lt;/p&gt;&lt;p&gt;逐步瀏覽模型直到最後一步，並顯示關鍵影格動作。再次使用即可暫停。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1496"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1532"/>
         <source>&lt;p&gt;&lt;b&gt;Stop&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Stop playing through the steps and go back to the step playing started from.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;停止&lt;/b&gt;&lt;/p&gt;&lt;p&gt;停止逐步播放，並回到開始播放時的步驟。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1523"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1559"/>
         <source>&lt;p&gt;&lt;b&gt;Remove View&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Close the active split view.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;移除視圖&lt;/b&gt;&lt;/p&gt;&lt;p&gt;關閉作用中的分割視圖。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1532"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1568"/>
         <source>&lt;p&gt;&lt;b&gt;Reset Views&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Remove every split and go back to one view.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;重設視圖&lt;/b&gt;&lt;/p&gt;&lt;p&gt;移除所有分割並回到單一視圖。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1541"/>
-        <location filename="../../source/application/sw_commands.cpp" line="1550"/>
-        <location filename="../../source/application/sw_commands.cpp" line="1559"/>
-        <location filename="../../source/application/sw_commands.cpp" line="1568"/>
         <location filename="../../source/application/sw_commands.cpp" line="1577"/>
         <location filename="../../source/application/sw_commands.cpp" line="1586"/>
         <location filename="../../source/application/sw_commands.cpp" line="1595"/>
         <location filename="../../source/application/sw_commands.cpp" line="1604"/>
         <location filename="../../source/application/sw_commands.cpp" line="1613"/>
         <location filename="../../source/application/sw_commands.cpp" line="1622"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1631"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1640"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1649"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1658"/>
         <source>&lt;p&gt;&lt;b&gt;Show or Hide&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show or hide this toolbar or panel. A right click on any toolbar or panel title gives the same list.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;顯示或隱藏&lt;/b&gt;&lt;/p&gt;&lt;p&gt;顯示或隱藏此工具列或面板。在任何工具列或面板標題上按右鍵可得到相同的清單。&lt;/p&gt;</translation>
     </message>
@@ -9050,77 +9134,77 @@ File format is not recognized.</source>
         <translation type="obsolete">&lt;p&gt;&lt;b&gt;關鍵影格&lt;/b&gt;&lt;/p&gt;&lt;p&gt;顯示或隱藏關鍵影格面板，這是一條時間軸，每個步驟一欄、每個物件一列，可展開至其屬性。菱形代表關鍵影格，連線連接同一屬性的關鍵影格。點擊步驟可跳至該步驟，連按兩下儲存格可新增或移除關鍵影格，拖曳關鍵影格可移到其他步驟，按右鍵可取得更多選項。「已選取」列出所選物件，「全部」列出所有含關鍵影格的物件。實心和空心菱形可在目前步驟為所選物件新增或移除關鍵影格，「新增關鍵影格」讓編輯時建立關鍵影格，播放按鈕可倒轉、播放或暫停、停止，以及跳至最後一步。數值請在屬性面板中編輯。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1666"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1702"/>
         <source>&lt;p&gt;&lt;b&gt;Lock Interface&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Keep the panels and toolbars where they are: panel title bars are hidden to save space, and panels and toolbars can no longer be dragged, floated or docked elsewhere. Panels still resize, and they can still be shown or hidden from this menu. Right-click a toolbar, or use View, Toolbars, to lock or unlock.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;鎖定介面&lt;/b&gt;&lt;/p&gt;&lt;p&gt;讓面板和工具列保持原位：面板標題列會隱藏以節省空間，面板和工具列不能再被拖曳、浮動或停駐到其他位置。面板仍可調整大小，也仍可從此選單顯示或隱藏。在工具列上按右鍵，或使用視圖、工具列，即可鎖定或解除鎖定。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1675"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1711"/>
         <source>&lt;p&gt;&lt;b&gt;Full Screen&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Fill the whole screen with the StudWorx window, or go back to a normal window.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;全螢幕&lt;/b&gt;&lt;/p&gt;&lt;p&gt;讓 StudWorx 視窗填滿整個螢幕，或回到一般視窗。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1684"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1720"/>
         <source>&lt;p&gt;&lt;b&gt;Close Tab&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Close the current model tab, asking to save its changes first.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;關閉標籤頁&lt;/b&gt;&lt;/p&gt;&lt;p&gt;關閉目前的模型分頁，並先詢問是否儲存其變更。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1693"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1729"/>
         <source>&lt;p&gt;&lt;b&gt;Wireframe&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Draw the model view as lines only, without faces.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;線框&lt;/b&gt;&lt;/p&gt;&lt;p&gt;僅以線條繪製模型視圖，不含面。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1702"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1738"/>
         <source>&lt;p&gt;&lt;b&gt;Flat Shading&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Draw the model view in plain colors, without shading or lights.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;平面著色&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以純色繪製模型視圖，不含陰影或燈光。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1711"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1747"/>
         <source>&lt;p&gt;&lt;b&gt;Default Lights&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Light the model view with the built-in lights instead of the lights placed in the model.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;預設燈光&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以內建燈光而非模型中放置的燈光照亮模型視圖。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1756"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1792"/>
         <source>&lt;p&gt;&lt;b&gt;Perspective&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show the view with perspective, distant parts smaller.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;透視&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以透視方式顯示視圖，遠處的零件較小。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1765"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1801"/>
         <source>&lt;p&gt;&lt;b&gt;Orthographic&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show the view without perspective, parallel lines staying parallel.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;正交&lt;/b&gt;&lt;/p&gt;&lt;p&gt;不使用透視顯示視圖，平行線保持平行。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1810"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1846"/>
         <source>&lt;p&gt;&lt;b&gt;Step View&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Set the view rotation of the current step, saved as an MLCad ROTSTEP.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;步驟視圖&lt;/b&gt;&lt;/p&gt;&lt;p&gt;設定目前步驟的視圖旋轉，儲存為 MLCad ROTSTEP。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1828"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1864"/>
         <source>&lt;p&gt;&lt;b&gt;Remove Step View&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Clear the view rotation of the current step.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;移除步驟視圖&lt;/b&gt;&lt;/p&gt;&lt;p&gt;清除目前步驟的視圖旋轉。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1837"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1873"/>
         <source>&lt;p&gt;&lt;b&gt;Follow Step Views&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Turn the view to each step&apos;s view rotation when the step changes.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;跟隨步驟視圖&lt;/b&gt;&lt;/p&gt;&lt;p&gt;步驟變更時，將視圖轉到各步驟的視圖旋轉。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1882"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1918"/>
         <source>&lt;p&gt;&lt;b&gt;Grow&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Make the cutaway larger.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;放大&lt;/b&gt;&lt;/p&gt;&lt;p&gt;讓剖面變大。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1891"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1927"/>
         <source>&lt;p&gt;&lt;b&gt;Shrink&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Make the cutaway smaller.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;縮小&lt;/b&gt;&lt;/p&gt;&lt;p&gt;讓剖面變小。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1900"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1936"/>
         <source>&lt;p&gt;&lt;b&gt;Push In&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the cutaway one plate deeper into the model.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;推入&lt;/b&gt;&lt;/p&gt;&lt;p&gt;將剖面向模型內部再深入一個薄板。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1909"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1945"/>
         <source>&lt;p&gt;&lt;b&gt;Pull Out&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the cutaway one plate back out of the model.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;拉出&lt;/b&gt;&lt;/p&gt;&lt;p&gt;將剖面向模型外部退回一個薄板。&lt;/p&gt;</translation>
     </message>
@@ -9129,17 +9213,17 @@ File format is not recognized.</source>
         <translation type="obsolete">&lt;p&gt;&lt;b&gt;陰影顏色&lt;/b&gt;&lt;/p&gt;&lt;p&gt;選擇繪製在剖面上的淺色陰影。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1927"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1963"/>
         <source>&lt;p&gt;&lt;b&gt;Remove&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Remove the cutaway and show the whole model again. Esc with nothing selected does the same.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;移除&lt;/b&gt;&lt;/p&gt;&lt;p&gt;移除剖面並再次顯示整個模型。未選取任何項目時按 Esc 有相同作用。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1972"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2008"/>
         <source>&lt;p&gt;&lt;b&gt;X Axis Line&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show or hide the X axis line through the grid origin.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;X 軸線&lt;/b&gt;&lt;/p&gt;&lt;p&gt;顯示或隱藏透過格線原點的 X 軸線。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1981"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2017"/>
         <source>&lt;p&gt;&lt;b&gt;Y Axis Line&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show or hide the Y axis line through the grid origin.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Y 軸線&lt;/b&gt;&lt;/p&gt;&lt;p&gt;顯示或隱藏透過格線原點的 Y 軸線。&lt;/p&gt;</translation>
     </message>
@@ -9148,62 +9232,62 @@ File format is not recognized.</source>
         <translation type="obsolete">&lt;p&gt;&lt;b&gt;Z 軸線&lt;/b&gt;&lt;/p&gt;&lt;p&gt;顯示或隱藏通過格線原點和高度格線的 Z 軸線。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1999"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2035"/>
         <source>&lt;p&gt;&lt;b&gt;Follow Model Folder&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the terminal to the folder of each model you open.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;跟隨模型資料夾&lt;/b&gt;&lt;/p&gt;&lt;p&gt;將終端機移到您開啟的每個模型所在的資料夾。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2008"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2044"/>
         <source>&lt;p&gt;&lt;b&gt;Go to Model Folder&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the terminal to the folder of the current model.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;前往模型資料夾&lt;/b&gt;&lt;/p&gt;&lt;p&gt;將終端機移到目前模型所在的資料夾。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2026"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2062"/>
         <source>&lt;p&gt;&lt;b&gt;Solid Colors&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Expand or collapse the solid colors in the Colors panel.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;實色&lt;/b&gt;&lt;/p&gt;&lt;p&gt;展開或收合顏色面板中的實色。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2035"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2071"/>
         <source>&lt;p&gt;&lt;b&gt;Translucent Colors&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Expand or collapse the translucent colors in the Colors panel.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;半透明色&lt;/b&gt;&lt;/p&gt;&lt;p&gt;展開或收合顏色面板中的半透明色。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2044"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2080"/>
         <source>&lt;p&gt;&lt;b&gt;Special Colors&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Expand or collapse the special colors in the Colors panel.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;特殊色&lt;/b&gt;&lt;/p&gt;&lt;p&gt;展開或收合顏色面板中的特殊色。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2053"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2089"/>
         <source>&lt;p&gt;&lt;b&gt;Current Color&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Insert new parts in the color chosen in the Colors panel.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;目前顏色&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以顏色面板中選擇的顏色插入新零件。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2062"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2098"/>
         <source>&lt;p&gt;&lt;b&gt;Selected Part Color&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Insert new parts in the color of the selected part.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;選取零件顏色&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以選取零件的顏色插入新零件。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2071"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2107"/>
         <source>&lt;p&gt;&lt;b&gt;Last Inserted Part Color&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Insert new parts in the color of the last part inserted.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;上次插入的零件顏色&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以上次插入零件的顏色插入新零件。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2080"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2116"/>
         <source>&lt;p&gt;&lt;b&gt;Lock Parts Color&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Keep the Parts panel thumbnails in one color instead of following the insert color.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;鎖定零件顏色&lt;/b&gt;&lt;/p&gt;&lt;p&gt;讓零件面板的縮圖保持同一種顏色，而不跟隨插入顏色。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2089"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2125"/>
         <source>&lt;p&gt;&lt;b&gt;Open Most Recent File on Startup&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Reopen the last model you worked on each time StudWorx starts.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;啟動時開啟最近的檔案&lt;/b&gt;&lt;/p&gt;&lt;p&gt;每次 StudWorx 啟動時，重新開啟您上次作業的模型。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2098"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2134"/>
         <source>&lt;p&gt;&lt;b&gt;Restore Tab Layout&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Bring back the saved model tabs and view splits of a model when it opens.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;還原標籤頁版面&lt;/b&gt;&lt;/p&gt;&lt;p&gt;開啟模型時，還原其已儲存的模型分頁和視圖分割。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2107"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2143"/>
         <source>&lt;p&gt;&lt;b&gt;Fixed Direction Keys&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Keep the arrow keys on the model axes instead of following the direction of the view.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;固定方向鍵&lt;/b&gt;&lt;/p&gt;&lt;p&gt;讓方向鍵固定在模型軸上，而不跟隨視圖的方向。&lt;/p&gt;</translation>
     </message>
@@ -9212,22 +9296,22 @@ File format is not recognized.</source>
         <translation type="obsolete">&lt;p&gt;&lt;b&gt;網格 LOD&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以較簡單的網格（細節層次）繪製遠處的零件，距離在偏好設定中設定，使大型模型保持流暢。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2143"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2179"/>
         <source>&lt;p&gt;&lt;b&gt;Fade on Joint Set&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Tint all but the selected submodel with the chosen color while setting a joint or in joint mode.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;關節設定時淡化&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在設定關節或處於關節模式時，以所選顏色為所選子模型以外的所有項目著色。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2161"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2197"/>
         <source>&lt;p&gt;&lt;b&gt;Submodel Hover Outline&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Outline the innermost submodel under the pointer with the hover outline color, or the submodel a joint would go on while setting a joint.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;子模型懸停輪廓&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以懸停外框顏色勾勒指標下最內層的子模型；設定關節時，則勾勒關節將放置的子模型。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2178"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2214"/>
         <source>&lt;p&gt;&lt;b&gt;Grid Studs&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show or hide the studs of the base grid.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;網格凸點&lt;/b&gt;&lt;/p&gt;&lt;p&gt;顯示或隱藏基礎網格的凸點。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2187"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2223"/>
         <source>&lt;p&gt;&lt;b&gt;Grid Lines&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show or hide the lines of the base grid.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;網格線&lt;/b&gt;&lt;/p&gt;&lt;p&gt;顯示或隱藏基礎網格的線條。&lt;/p&gt;</translation>
     </message>
@@ -9236,159 +9320,159 @@ File format is not recognized.</source>
         <translation type="obsolete">&lt;p&gt;&lt;b&gt;網格原點線&lt;/b&gt;&lt;/p&gt;&lt;p&gt;顯示或隱藏基礎網格的原點線。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2196"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2232"/>
         <source>&lt;p&gt;&lt;b&gt;Automate Edge Color&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Compute edge colors from each part color, with the edge contrast, saturation and light to dark settings in Preferences.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;自動邊緣顏色&lt;/b&gt;&lt;/p&gt;&lt;p&gt;依每個零件的顏色計算邊緣顏色，使用偏好設定中的邊緣對比、飽和度和明暗設定。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2205"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2241"/>
         <source>&lt;p&gt;&lt;b&gt;Outline Highlight&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Mark selected and new parts with an outline.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;輪廓醒目提示&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以外框標示選取和新增的零件。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2214"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2250"/>
         <source>&lt;p&gt;&lt;b&gt;Tint and Edges Highlight&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Mark selected and new parts with tinted faces and colored edges.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;色調與邊緣醒目提示&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以著色的面和彩色邊線標示選取和新增的零件。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2223"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2259"/>
         <source>&lt;p&gt;&lt;b&gt;Increase Outline Width&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Make the selection outline thicker.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;增加輪廓寬度&lt;/b&gt;&lt;/p&gt;&lt;p&gt;讓選取外框更粗。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2232"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2268"/>
         <source>&lt;p&gt;&lt;b&gt;Decrease Outline Width&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Make the selection outline thinner.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;減小輪廓寬度&lt;/b&gt;&lt;/p&gt;&lt;p&gt;讓選取外框更細。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2241"/>
-        <location filename="../../source/application/sw_commands.cpp" line="2250"/>
-        <location filename="../../source/application/sw_commands.cpp" line="2259"/>
-        <location filename="../../source/application/sw_commands.cpp" line="2268"/>
         <location filename="../../source/application/sw_commands.cpp" line="2277"/>
         <location filename="../../source/application/sw_commands.cpp" line="2286"/>
         <location filename="../../source/application/sw_commands.cpp" line="2295"/>
         <location filename="../../source/application/sw_commands.cpp" line="2304"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2313"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2322"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2331"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2340"/>
         <source>&lt;p&gt;&lt;b&gt;Stud Style&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Draw studs in this style: plain, with one of the logo styles, or in high contrast.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;凸點樣式&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以此樣式繪製凸點：普通、其中一種標誌樣式或高對比。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2313"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2349"/>
         <source>&lt;p&gt;&lt;b&gt;Edge Lines&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show or hide the edge lines of parts in the model view.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;邊線&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在模型視圖中顯示或隱藏零件的邊線。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2322"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2358"/>
         <source>&lt;p&gt;&lt;b&gt;Conditional Lines&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show or hide the conditional lines that outline curved surfaces in the model view.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;條件線&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在模型視圖中顯示或隱藏勾勒曲面輪廓的條件線。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2331"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2367"/>
         <source>&lt;p&gt;&lt;b&gt;Preview Uses Model View Settings&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Draw the preview with the rendering settings of the model view instead of its own.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;預覽使用模型視圖設定&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以模型視圖的算圖設定而非預覽自己的設定繪製預覽。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2340"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2376"/>
         <source>&lt;p&gt;&lt;b&gt;Preview Wireframe&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Draw the preview as lines only, without faces.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;預覽線框&lt;/b&gt;&lt;/p&gt;&lt;p&gt;僅以線條繪製預覽，不含面。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2349"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2385"/>
         <source>&lt;p&gt;&lt;b&gt;Preview Flat Shading&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Draw the preview in plain colors, without shading or lights.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;預覽平面著色&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以純色繪製預覽，不含陰影或燈光。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2358"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2394"/>
         <source>&lt;p&gt;&lt;b&gt;Preview Default Lights&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Light the preview with the built-in lights.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;預覽預設燈光&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以內建燈光照亮預覽。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2367"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2403"/>
         <source>&lt;p&gt;&lt;b&gt;Preview Edge Lines&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show or hide edge lines in the preview.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;預覽邊線&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在預覽中顯示或隱藏邊線。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2376"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2412"/>
         <source>&lt;p&gt;&lt;b&gt;Preview Conditional Lines&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show or hide conditional lines in the preview.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;預覽條件線&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在預覽中顯示或隱藏條件線。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2385"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2421"/>
         <source>&lt;p&gt;&lt;b&gt;Parts Use Model View Settings&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Draw the parts list with the rendering settings of the model view instead of its own.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;零件使用模型視圖設定&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以模型視圖的算圖設定而非零件清單自己的設定繪製零件清單。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2394"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2430"/>
         <source>&lt;p&gt;&lt;b&gt;Parts Wireframe&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Draw the parts list as lines only, without faces.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;零件線框&lt;/b&gt;&lt;/p&gt;&lt;p&gt;僅以線條繪製零件清單，不含面。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2403"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2439"/>
         <source>&lt;p&gt;&lt;b&gt;Parts Flat Shading&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Draw the parts list in plain colors, without shading or lights.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;零件平面著色&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以純色繪製零件清單，不含陰影或燈光。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2412"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2448"/>
         <source>&lt;p&gt;&lt;b&gt;Parts Default Lights&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Light the parts list with the built-in lights.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;零件預設燈光&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以內建燈光照亮零件清單。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2421"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2457"/>
         <source>&lt;p&gt;&lt;b&gt;Parts Edge Lines&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show or hide edge lines in the parts list.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;零件邊線&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在零件清單中顯示或隱藏邊線。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2430"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2466"/>
         <source>&lt;p&gt;&lt;b&gt;Parts Conditional Lines&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show or hide conditional lines in the parts list.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;零件條件線&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在零件清單中顯示或隱藏條件線。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2439"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2475"/>
         <source>&lt;p&gt;&lt;b&gt;Minifigure Builder Uses Model View Settings&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Draw the Minifigure Builder preview with the rendering settings of the model view instead of its own.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;迷你人偶製作器使用模型視圖設定&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以模型視圖的算圖設定而非自己的設定繪製迷你人偶製作器預覽。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2448"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2484"/>
         <source>&lt;p&gt;&lt;b&gt;Minifigure Builder Wireframe&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Draw the Minifigure Builder preview as lines only, without faces.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;迷你人偶製作器線框&lt;/b&gt;&lt;/p&gt;&lt;p&gt;僅以線條繪製迷你人偶製作器預覽，不含面。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2457"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2493"/>
         <source>&lt;p&gt;&lt;b&gt;Minifigure Builder Flat Shading&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Draw the Minifigure Builder preview in plain colors, without shading or lights.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;迷你人偶製作器平面著色&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以純色繪製迷你人偶製作器預覽，不含陰影或燈光。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2466"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2502"/>
         <source>&lt;p&gt;&lt;b&gt;Minifigure Builder Default Lights&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Light the Minifigure Builder preview with the built-in lights.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;迷你人偶製作器預設燈光&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以內建燈光照亮迷你人偶製作器預覽。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2475"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2511"/>
         <source>&lt;p&gt;&lt;b&gt;Minifigure Builder Edge Lines&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show or hide edge lines in the Minifigure Builder preview.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;迷你人偶製作器邊線&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在迷你人偶製作器預覽中顯示或隱藏邊線。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2484"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2520"/>
         <source>&lt;p&gt;&lt;b&gt;Minifigure Builder Conditional Lines&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show or hide conditional lines in the Minifigure Builder preview.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;迷你人偶製作器條件線&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在迷你人偶製作器預覽中顯示或隱藏條件線。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2493"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2529"/>
         <source>&lt;p&gt;&lt;b&gt;Snap Panel Width to Tiles&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Snap the Parts panel width to whole thumbnail tiles, and the categories to the longest name.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;將面板寬度吸附到縮圖&lt;/b&gt;&lt;/p&gt;&lt;p&gt;讓零件面板的寬度吸附至完整的縮圖圖塊，類別則吸附至最長的名稱。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2502"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2538"/>
         <source>&lt;p&gt;&lt;b&gt;Preview View Cube&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show or hide the view cube in the preview.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;預覽視圖立方體&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在預覽中顯示或隱藏視圖立方體。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2511"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2547"/>
         <source>&lt;p&gt;&lt;b&gt;Preview Axis Icon&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show or hide the axis icon in the preview.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;預覽軸向圖示&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在預覽中顯示或隱藏軸向圖示。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2520"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2556"/>
         <source>&lt;p&gt;&lt;b&gt;Load All Parts Before Showing&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Wait until every part of a model has loaded before showing it, instead of showing parts as they load.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;顯示前載入所有零件&lt;/b&gt;&lt;/p&gt;&lt;p&gt;等到模型的每個零件都載入完成後才顯示，而非邊載入邊顯示零件。&lt;/p&gt;</translation>
     </message>
@@ -9397,17 +9481,17 @@ File format is not recognized.</source>
         <translation type="obsolete">&lt;p&gt;&lt;b&gt;方形視埠&lt;/b&gt;&lt;/p&gt;&lt;p&gt;讓預覽保持方形，比例為 1:1。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2529"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2565"/>
         <source>&lt;p&gt;&lt;b&gt;Keep Last Selection&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Keep showing the last selected part in the preview after the selection is cleared.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;保留上次選取&lt;/b&gt;&lt;/p&gt;&lt;p&gt;選取清除後，仍在預覽中顯示最後選取的零件。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2538"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2574"/>
         <source>&lt;p&gt;&lt;b&gt;Insert Part&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Add the part chosen in the Parts panel to the model, next to the part that has focus or the last part added.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;插入零件&lt;/b&gt;&lt;/p&gt;&lt;p&gt;將零件面板中選擇的零件加入模型，放在取得焦點的零件或上次加入的零件旁。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2547"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2583"/>
         <source>&lt;p&gt;&lt;b&gt;Insert First Part at Origin&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Place the first part of an empty model at 0, 0, 0.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;在原點插入第一個零件&lt;/b&gt;&lt;/p&gt;&lt;p&gt;將空白模型的第一個零件放在 0, 0, 0。&lt;/p&gt;</translation>
     </message>
@@ -9416,17 +9500,17 @@ File format is not recognized.</source>
         <translation type="vanished">&lt;p&gt;&lt;b&gt;刪除&lt;/b&gt;&lt;/p&gt;&lt;p&gt;從模型中移除所選物件。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2565"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2601"/>
         <source>&lt;p&gt;&lt;b&gt;Duplicate&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Add a copy of each selected part in the same place, with copies of their groups, and select the copies.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;複製一份&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在原位置為每個所選零件加入副本，連同其群組的副本，並選取這些副本。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2574"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2610"/>
         <source>&lt;p&gt;&lt;b&gt;Paint Selected&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Change the selected parts to the color chosen in the Colors panel.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;上色所選項目&lt;/b&gt;&lt;/p&gt;&lt;p&gt;將所選零件改為顏色面板中選擇的顏色。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2583"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2619"/>
         <source>&lt;p&gt;&lt;b&gt;Set Joint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Select one submodel, choose Part &amp;gt; Joint &amp;gt; Set Joint, also in the right-click menu of the model view, then click one of its connections with the Set Joint pointer, which outlines the part under it in red. The click sets the joint and goes back to the Select tool in joint mode on the new joint. Set Joint again at another connection adds a joint, and Set Joint at a joint already there resets it. A round connection makes a hinge on its axis and a sphere makes a ball. A part without shadow data gets a hinge on its origin. The joint shows in the Joints panel and setting it can be undone.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;設定關節&lt;/b&gt;&lt;/p&gt;&lt;p&gt;選取一個子模型，選擇「零件 &amp;gt; 關節 &amp;gt; 設定關節」（也可在模型視圖的右鍵選單中選擇），再用設定關節指標按一下它的其中一個連接，該指標會以紅色勾勒其下的零件。按一下後即設定關節，並以關節模式回到選取工具，停在新的關節上。在另一個連接再次設定關節會新增關節，在已有關節處設定關節則會重設它。圓形連接會在其軸上形成鉸鏈，球形連接則形成球窩關節。沒有陰影資料的零件會在其原點形成鉸鏈。關節會顯示在關節面板中，設定動作可復原。&lt;/p&gt;</translation>
     </message>
@@ -9435,12 +9519,12 @@ File format is not recognized.</source>
         <translation type="vanished">&lt;p&gt;&lt;b&gt;關節模式&lt;/b&gt;&lt;/p&gt;&lt;p&gt;編輯所選子模型的關節，與在關節面板中點擊它相同。若選中的是帶關節子模型中的零件，則向上轉到該子模型。若未選中任何內容，則開啟關節面板中選定的關節。再按一次退出關節模式。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2619"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2655"/>
         <source>&lt;p&gt;&lt;b&gt;End Joint Mode&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Leaves joint mode and goes back to the model you were in before, the same as the way back on the bar over the view.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;結束關節模式&lt;/b&gt;&lt;/p&gt;&lt;p&gt;退出關節模式並回到之前所在的模型，與視圖上方列中的返回路徑相同。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2898"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2934"/>
         <source>&lt;p&gt;&lt;b&gt;Edit Selected Submodel&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Edit the selected submodel in place, inside its parent. A path bar shows where you are.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;編輯所選子模型&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在其父模型內就地編輯所選子模型。路徑列會顯示您所在的位置。&lt;/p&gt;</translation>
     </message>
@@ -9449,80 +9533,76 @@ File format is not recognized.</source>
         <translation type="vanished">&lt;p&gt;&lt;b&gt;結束子模型編輯&lt;/b&gt;&lt;/p&gt;&lt;p&gt;離開就地編輯並回到父模型。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2916"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2952"/>
         <source>&lt;p&gt;&lt;b&gt;Group&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Group the selected parts under a unique name, so they select and move as one.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;群組&lt;/b&gt;&lt;/p&gt;&lt;p&gt;將所選零件以唯一名稱群組，使其作為一體選取和移動。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2925"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2961"/>
         <source>&lt;p&gt;&lt;b&gt;Ungroup&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Remove the selected group, keeping its parts.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;取消群組&lt;/b&gt;&lt;/p&gt;&lt;p&gt;移除所選群組，保留其零件。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2934"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2970"/>
         <source>&lt;p&gt;&lt;b&gt;Add to Group&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Add the part that has focus to the selected group.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;加入群組&lt;/b&gt;&lt;/p&gt;&lt;p&gt;將取得焦點的零件加入所選群組。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2943"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2979"/>
         <source>&lt;p&gt;&lt;b&gt;Remove from Group&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Take the part that has focus out of its group.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;從群組移除&lt;/b&gt;&lt;/p&gt;&lt;p&gt;將取得焦點的零件移出其群組。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2952"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2988"/>
         <source>&lt;p&gt;&lt;b&gt;Edit Groups&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Create, rename and nest groups and drag parts between them in a tree of parts and groups.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;編輯群組&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在零件與群組的樹狀結構中建立、重新命名和巢狀排列群組，並在其間拖曳零件。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2961"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2997"/>
         <source>&lt;p&gt;&lt;b&gt;Hide Selected&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Hide the selected objects.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;隱藏所選項目&lt;/b&gt;&lt;/p&gt;&lt;p&gt;隱藏所選物件。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2970"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3006"/>
         <source>&lt;p&gt;&lt;b&gt;Hide Unselected&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Hide every object that is not selected.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;隱藏未選取項目&lt;/b&gt;&lt;/p&gt;&lt;p&gt;隱藏每個未被選取的物件。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2979"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3015"/>
         <source>&lt;p&gt;&lt;b&gt;Unhide Selected&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show the selected hidden objects again.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;顯示所選項目&lt;/b&gt;&lt;/p&gt;&lt;p&gt;再次顯示所選的已隱藏物件。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2988"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3024"/>
         <source>&lt;p&gt;&lt;b&gt;Unhide All&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show every hidden object again.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;全部顯示&lt;/b&gt;&lt;/p&gt;&lt;p&gt;再次顯示每個已隱藏的物件。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2997"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3033"/>
         <source>&lt;p&gt;&lt;b&gt;Show Earlier&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the selected parts one step earlier.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;提前顯示&lt;/b&gt;&lt;/p&gt;&lt;p&gt;將所選零件提前一步。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3006"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3042"/>
         <source>&lt;p&gt;&lt;b&gt;Show Later&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the selected parts one step later.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;延後顯示&lt;/b&gt;&lt;/p&gt;&lt;p&gt;將所選零件延後一步。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3015"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3051"/>
         <source>&lt;p&gt;&lt;b&gt;New Submodel&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Add a new, empty submodel to the file and switch to it.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;新增子模型&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在檔案中加入新的空白子模型並切換到該子模型。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3024"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3060"/>
         <source>&lt;p&gt;&lt;b&gt;Properties&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Edit the name, author, description and comments of the current submodel, and see its parts, counts, size and weight, with BrickLink and CSV export.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;屬性&lt;/b&gt;&lt;/p&gt;&lt;p&gt;編輯目前子模型的名稱、作者、說明和註解，並檢視其零件、數量、大小和重量，可匯出 BrickLink 和 CSV。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3033"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3069"/>
         <source>&lt;p&gt;&lt;b&gt;Submodels&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Create, rename, duplicate, delete, reorder and export the submodels of the file, and set the active one.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;子模型&lt;/b&gt;&lt;/p&gt;&lt;p&gt;建立、重新命名、複製、刪除、重新排序和匯出檔案的子模型，並設定作用中的子模型。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3042"/>
-        <location filename="../../source/application/sw_commands.cpp" line="3051"/>
-        <location filename="../../source/application/sw_commands.cpp" line="3060"/>
-        <location filename="../../source/application/sw_commands.cpp" line="3069"/>
         <location filename="../../source/application/sw_commands.cpp" line="3078"/>
         <location filename="../../source/application/sw_commands.cpp" line="3087"/>
         <location filename="../../source/application/sw_commands.cpp" line="3096"/>
@@ -9559,26 +9639,30 @@ File format is not recognized.</source>
         <location filename="../../source/application/sw_commands.cpp" line="3375"/>
         <location filename="../../source/application/sw_commands.cpp" line="3384"/>
         <location filename="../../source/application/sw_commands.cpp" line="3393"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3402"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3411"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3420"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3429"/>
         <source>&lt;p&gt;&lt;b&gt;Submodel&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Switch to this submodel. The Models menu lists up to forty submodels of the file.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;子模型&lt;/b&gt;&lt;/p&gt;&lt;p&gt;切換到此子模型。模型選單最多列出檔案的四十個子模型。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3402"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3438"/>
         <source>&lt;p&gt;&lt;b&gt;What&apos;s This?&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Click any control after this to read what it does. F1 explains the focused control.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;這是什麼？&lt;/b&gt;&lt;/p&gt;&lt;p&gt;按一下此後的任何控制項即可閱讀其功能。按 F1 可說明取得焦點的控制項。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3411"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3447"/>
         <source>&lt;p&gt;&lt;b&gt;Home Page&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Open the StudWorx repository on GitHub in your web browser.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;首頁&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在網頁瀏覽器中開啟 GitHub 上的 StudWorx 儲存庫。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3420"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3456"/>
         <source>&lt;p&gt;&lt;b&gt;Report a Bug&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Open the StudWorx issues on GitHub in your web browser to report a problem.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;回報錯誤&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在網頁瀏覽器中開啟 GitHub 上的 StudWorx 問題頁面以回報問題。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3429"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3465"/>
         <source>&lt;p&gt;&lt;b&gt;About&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show the StudWorx version, a link to its home page, and system information to copy into a bug report.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;關於&lt;/b&gt;&lt;/p&gt;&lt;p&gt;顯示 StudWorx 版本、首頁連結，以及可複製到錯誤回報中的系統資訊。&lt;/p&gt;</translation>
     </message>
@@ -9591,27 +9675,27 @@ File format is not recognized.</source>
         <translation type="vanished">&lt;p&gt;&lt;b&gt;在後面插入步驟&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在時間軸中此步驟之後加入空白步驟。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3456"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3492"/>
         <source>&lt;p&gt;&lt;b&gt;Delete Step&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Remove this step. Its parts join the step before it and later steps move one step earlier.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;刪除步驟&lt;/b&gt;&lt;/p&gt;&lt;p&gt;移除此步驟。其零件併入前一個步驟，後面的步驟各提前一步。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3465"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3501"/>
         <source>&lt;p&gt;&lt;b&gt;Move Selection Here&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the selected parts into this step.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;將選取項目移到此處&lt;/b&gt;&lt;/p&gt;&lt;p&gt;將所選零件移到此步驟。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3474"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3510"/>
         <source>&lt;p&gt;&lt;b&gt;Move Selection Before&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the selected parts into a new step before this one.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;將選取項目移到前面&lt;/b&gt;&lt;/p&gt;&lt;p&gt;將所選零件移到此步驟之前的新步驟。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3483"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3519"/>
         <source>&lt;p&gt;&lt;b&gt;Move Selection After&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the selected parts into a new step after this one.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;將選取項目移到後面&lt;/b&gt;&lt;/p&gt;&lt;p&gt;將所選零件移到此步驟之後的新步驟。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="3492"/>
+        <location filename="../../source/application/sw_commands.cpp" line="3528"/>
         <source>&lt;p&gt;&lt;b&gt;Set Current Step&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show the model at this step.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;設為目前步驟&lt;/b&gt;&lt;/p&gt;&lt;p&gt;顯示模型在此步驟的狀態。&lt;/p&gt;</translation>
     </message>
@@ -9621,52 +9705,52 @@ File format is not recognized.</source>
         <translation type="obsolete">&lt;p&gt;&lt;b&gt;橡皮擦工具&lt;/b&gt;&lt;/p&gt;&lt;p&gt;使用此工具可通過在模型視圖中單擊對像來刪除物件。這與作為單個命令刪除目前選擇不同。復原可恢復被工具刪除的物件。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1001"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1037"/>
         <source>&lt;p&gt;&lt;b&gt;Paint Tool&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Choose the replacement color in the Colors dock, then click parts in the model view to recolor them. To recolor the current selection together, use the color button above the swatches.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;上色工具&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在「顏色」停靠面板中選擇要換上的顏色，然後按一下模型視圖中的零件即可重新上色。若要一次為目前選取的零件重新上色，請使用色票上方的顏色按鈕。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1019"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1055"/>
         <source>&lt;p&gt;&lt;b&gt;Color Picker Tool&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Click a part in the model view to make its color the current color. You can then use that color for insertion or painting; sampling it does not recolor the part.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;取色工具&lt;/b&gt;&lt;/p&gt;&lt;p&gt;按一下模型視圖中的零件，即可將其顏色設為目前顏色。之後可用該顏色插入零件或上色；取色不會改變原零件的顏色。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1028"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1064"/>
         <source>&lt;p&gt;&lt;b&gt;Zoom Tool&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Drag in the model view to move the viewpoint closer to or farther from the model. This changes the view rather than resizing parts. Use Zoom Region to frame a particular area.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;縮放工具&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在模型視圖中拖曳可將視點移近或遠離模型。這會變更視圖而不是調整零件的大小。使用縮放區域來框定特定區域。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1037"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1073"/>
         <source>&lt;p&gt;&lt;b&gt;Pan Tool&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Drag to shift the view sideways or vertically without moving the model. Use this to reposition the model on screen while keeping the viewing direction.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;平移工具&lt;/b&gt;&lt;/p&gt;&lt;p&gt;拖曳可橫向或縱向移動視圖，而無需移動模型。使用它可以在螢幕上重新定位模型，同時保持觀察方向。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1046"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1082"/>
         <source>&lt;p&gt;&lt;b&gt;Orbit Tool&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Drag to orbit the view around its center and inspect the model from another direction. This rotates the viewpoint rather than the selected parts; use Rotate for object edits.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;環繞工具&lt;/b&gt;&lt;/p&gt;&lt;p&gt;拖曳可讓視圖繞著中心環繞，從不同方向檢查模型。這會旋轉視點而非所選零件；若要編輯物件，請使用旋轉。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1055"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1091"/>
         <source>&lt;p&gt;&lt;b&gt;Roll Tool&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Drag to turn the view around its viewing axis, tilting what appears upright on screen. Model parts keep their positions and orientations.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;側滾工具&lt;/b&gt;&lt;/p&gt;&lt;p&gt;拖曳可讓視圖繞著視線軸旋轉，使螢幕上原本直立的內容傾斜。模型零件的位置和方向不會改變。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1064"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1100"/>
         <source>&lt;p&gt;&lt;b&gt;Zoom Region Tool&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Drag a rectangle around the area you want to inspect. The view zooms to frame that region without changing model geometry.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;縮放區域工具&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在要檢查的區域周圍拖曳一個矩形。視圖會縮放以框定該區域，而不變更模型幾何形狀。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1073"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1109"/>
         <source>&lt;p&gt;&lt;b&gt;Cancel Action&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Steps back one layer per press: closes the Find and Replace bar, cancels a face or cutaway pick or a cutaway resize, clears the selection, then leaves joint mode, removes the cutaway, and ends in-place submodel editing one level up.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;取消操作&lt;/b&gt;&lt;/p&gt;&lt;p&gt;每按一次後退一層：關閉尋找與取代列，取消面或剖切拾取或剖切大小調整，清除選擇，然後退出關節模式，移除剖切，並向上一級結束子模型就地編輯。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1397"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1433"/>
         <source>&lt;p&gt;&lt;b&gt;First Step&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Display the model at its first building step. Step navigation changes which parts are visible; it does not move parts to a different step.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;第一步&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在第一個搭建步驟中顯示模型。步驟導覽會變更哪些零件可見；它不會將零件移動到不同的步驟。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1406"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1442"/>
         <source>&lt;p&gt;&lt;b&gt;Previous Step&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Display the model one building step earlier. Parts introduced in later steps are hidden so you can inspect the earlier stage of construction.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;上一步&lt;/b&gt;&lt;/p&gt;&lt;p&gt;顯示前一個搭建步驟的模型。後面步驟中加入的零件被隱藏，以便您可以檢查搭建的早期階段。&lt;/p&gt;</translation>
     </message>
@@ -9675,7 +9759,7 @@ File format is not recognized.</source>
         <translation type="vanished">&lt;p&gt;&lt;b&gt;下一步&lt;/b&gt;&lt;/p&gt;&lt;p&gt;顯示下一個搭建步驟以揭示模型的下一階段。使用時間軸變更加入零件的步驟。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1424"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1460"/>
         <source>&lt;p&gt;&lt;b&gt;Last Step&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Display the last building step of the current model. Use this to return to the completed model after inspecting earlier steps.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;最後一步&lt;/b&gt;&lt;/p&gt;&lt;p&gt;顯示目前模型的最後搭建步驟。在檢查前面的步驟後，使用它帶回已完成的模型。&lt;/p&gt;</translation>
     </message>
@@ -9685,12 +9769,12 @@ File format is not recognized.</source>
         <translation type="obsolete">&lt;p&gt;&lt;b&gt;添加關鍵影格&lt;/b&gt;&lt;/p&gt;&lt;p&gt;若希望編輯操作在目前步驟創建新的動畫關鍵格，請啟用此功能。例如，在後續步驟中移動零件，可以使其在該步驟具有不同的位置。“屬性”中的菱形控件用於顯示和切換各個屬性的關鍵格。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1505"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1541"/>
         <source>&lt;p&gt;&lt;b&gt;Split Horizontal&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Split the current view into two views stacked one above the other, each with its own camera. The view cube and axis icon stay on the top left view.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;水平分割&lt;/b&gt;&lt;/p&gt;&lt;p&gt;將目前視圖分割為上下堆疊的兩個視圖，各有自己的相機。視圖立方體和軸向圖示會保留在左上方的視圖。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1514"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1550"/>
         <source>&lt;p&gt;&lt;b&gt;Split Vertical&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Split the current view into two views side by side, each with its own camera. The view cube and axis icon stay on the top left view.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;垂直分割&lt;/b&gt;&lt;/p&gt;&lt;p&gt;將目前視圖分割為左右並排的兩個視圖，各有自己的相機。視圖立方體和軸向圖示會保留在左上方的視圖。&lt;/p&gt;</translation>
     </message>
@@ -9703,62 +9787,62 @@ File format is not recognized.</source>
         <translation type="obsolete">&lt;p&gt;&lt;b&gt;姿勢&lt;/b&gt;&lt;/p&gt;&lt;p&gt;顯示或隱藏姿勢面板，列出在關節面板中選取之模型或目前模型的姿勢。「儲存」將該模型的關節角度存為具名姿勢，「還原」以一次復原步驟將其套回，「重新命名」和「刪除」變更所選姿勢，影像對話框中的關節動作會將主模型的姿勢播放為動畫。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1774"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1810"/>
         <source>&lt;p&gt;&lt;b&gt;View Cube&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show or hide the view cube. Click its faces, edges and corners to turn the camera. With split views it shows on the top left view only.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;視圖立方體&lt;/b&gt;&lt;/p&gt;&lt;p&gt;顯示或隱藏視圖立方體。按一下其面、邊和角即可轉動相機。使用分割視圖時，只會顯示在左上方的視圖。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1783"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1819"/>
         <source>&lt;p&gt;&lt;b&gt;Axis Icon&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show or hide the X, Y and Z axis icon. With split views it shows on the top left view only.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;軸向圖示&lt;/b&gt;&lt;/p&gt;&lt;p&gt;顯示或隱藏 X、Y、Z 軸向圖示。使用分割視圖時，只會顯示在左上方的視圖。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1801"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1837"/>
         <source>&lt;p&gt;&lt;b&gt;Fade Previous Steps&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Tint parts from previous building steps with the chosen fade color, so the parts of the current step stand out.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;淡化先前步驟&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以所選的淡化顏色為先前組裝步驟的零件著色，讓目前步驟的零件更突出。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1918"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1954"/>
         <source>&lt;p&gt;&lt;b&gt;Shade Color&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Choose the color and alpha of the light shade drawn on the cut faces, also set as Cutaway Shade in Preferences, Interface.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;陰影顏色&lt;/b&gt;&lt;/p&gt;&lt;p&gt;選擇繪製在剖面上的淺色陰影之顏色和透明度，也可在偏好設定的介面中以剖面陰影設定。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2116"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2152"/>
         <source>&lt;p&gt;&lt;b&gt;Mesh Detail Control&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Draw distant parts with simpler meshes, from the Mesh Level of Detail distance set in Preferences, so large models stay smooth.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;網格細節控制&lt;/b&gt;&lt;/p&gt;&lt;p&gt;從偏好設定中設定的網格細節層級距離起，以較簡單的網格繪製遠處的零件，讓大型模型保持流暢。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2125"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2161"/>
         <source>&lt;p&gt;&lt;b&gt;Highlight New Parts&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Highlight the parts added in the current building step with the chosen highlight color.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;醒目提示新零件&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以所選的醒目提示顏色標示目前組裝步驟中加入的零件。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2134"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2170"/>
         <source>&lt;p&gt;&lt;b&gt;Fade on Edit&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Tint the rest of the model with the chosen color while editing a submodel in place. When off, the rest of the model stays in its own colors, slightly translucent.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;編輯時淡化&lt;/b&gt;&lt;/p&gt;&lt;p&gt;就地編輯子模型時，以所選顏色為模型的其餘部分著色。關閉時，其餘部分會保持原本的顏色並略呈半透明。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2152"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2188"/>
         <source>&lt;p&gt;&lt;b&gt;Fade on Joint Move and Rotate&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Keep the joint fade while moving or rotating a joint. Leave it off to check parts for collisions in their own colors.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;移動與旋轉關節時淡化&lt;/b&gt;&lt;/p&gt;&lt;p&gt;移動或旋轉關節時保持關節淡化。關閉此選項可用零件本身的顏色檢查零件是否碰撞。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2169"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2205"/>
         <source>&lt;p&gt;&lt;b&gt;Connection Points&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Mark the studs, tubes, axle holes, clips and other connection points of the hovered part within a 2x2 stud area of the pointer, when Part Connections is on in the preferences. Filled marks are male points, hollow marks are female points, and only the points facing the camera show.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;連接點&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在偏好設定中開啟零件連接時，標示指標周圍 2x2 凸點範圍內被懸停零件的凸點、管、軸孔、夾子和其他連接點。實心標記為公點，空心標記為母點，且只會顯示面向相機的點。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2556"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2592"/>
         <source>&lt;p&gt;&lt;b&gt;Delete&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Removes only what is selected, picked by where you work: the joint in the Joints panel, the step in the Steps panel, the picked keys in the Keyframes panel, or the selected keys at the current step when none are picked, and the selected pointers, notices or blank page in the instructions. In the view it removes a focused control point alone, otherwise the selected objects. With nothing selected it does nothing.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;刪除&lt;/b&gt;&lt;/p&gt;&lt;p&gt;只移除所選內容，取決於你在哪裡操作：關節面板中的關節、步驟面板中的步驟、關鍵影格面板中選取的關鍵影格（若未選取任何關鍵影格，則為所選物件在目前步驟的關鍵影格），以及說明書中所選的指標、註記或空白頁。在檢視中，它只移除取得焦點的控制點，否則移除所選物件。未選取任何內容時不執行任何動作。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2592"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2628"/>
         <source>&lt;p&gt;&lt;b&gt;Joint Move&lt;/b&gt;&lt;/p&gt;&lt;p&gt;With one submodel with a joint selected, switches to the Move tool with the gizmo on the pivot of the picked joint, outlined by a red hexagon. Selecting something else goes back to the pivot point.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;關節移動&lt;/b&gt;&lt;/p&gt;&lt;p&gt;選取一個帶有關節的子模型時，切換到移動工具，並將操作軸放在所選關節的樞軸上，以紅色六角形勾勒。選取其他項目則會回到樞軸點。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2601"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2637"/>
         <source>&lt;p&gt;&lt;b&gt;Joint Rotate&lt;/b&gt;&lt;/p&gt;&lt;p&gt;With one submodel with a joint selected, switches to the Rotate tool with the gizmo on the pivot of the picked joint, outlined in red, and the rotate keys and the Rotate tool turn the joint around its own pivot and axis. A hinge only turns about its axis. Selecting something else goes back to the pivot point. Use Joint Rotation in the preferences does this whenever a selected submodel has a joint.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;關節旋轉&lt;/b&gt;&lt;/p&gt;&lt;p&gt;選取一個帶有關節的子模型時，切換到旋轉工具，並將操作軸放在所選關節的樞軸上，以紅色勾勒，旋轉鍵和旋轉工具會讓關節繞自己的樞軸和軸轉動。鉸鏈只會繞其軸轉動。選取其他項目則會回到樞軸點。偏好設定中的「使用關節旋轉」會在所選子模型帶有關節時一律這樣做。&lt;/p&gt;</translation>
     </message>
@@ -9767,127 +9851,132 @@ File format is not recognized.</source>
         <translation type="vanished">&lt;p&gt;&lt;b&gt;關節模式&lt;/b&gt;&lt;/p&gt;&lt;p&gt;編輯所選子模型的關節，與在關節面板中點擊它相同。若選中的是帶關節子模型中的零件，則向上轉到該子模型。若未選中任何內容，則開啟關節面板中選定的關節。「關節模式起始」偏好設定決定開啟哪個關節：第一個、上次使用的，或顯示可供選擇的圓環概覽。再按一次退出關節模式。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2628"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2664"/>
         <source>&lt;p&gt;&lt;b&gt;Reset Pivot Point&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Put the pivot point of each selected part back at its origin.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;重設樞軸點&lt;/b&gt;&lt;/p&gt;&lt;p&gt;將每個所選零件的樞軸點放回其原點。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2637"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2673"/>
         <source>&lt;p&gt;&lt;b&gt;Remove Keyframes&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Remove every animation key from the selected parts, lights and cameras.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;移除關鍵影格&lt;/b&gt;&lt;/p&gt;&lt;p&gt;移除所選零件、燈光和相機的每個動畫關鍵影格。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2646"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2682"/>
         <source>&lt;p&gt;&lt;b&gt;Insert Control Point&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Add a control point to the selected flexible part, where it bends.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;插入控制點&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在所選軟性零件彎曲處加入控制點。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2655"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2691"/>
         <source>&lt;p&gt;&lt;b&gt;Remove Control Point&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Remove the selected control point of a flexible part.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;移除控制點&lt;/b&gt;&lt;/p&gt;&lt;p&gt;移除軟性零件所選的控制點。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2664"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2700"/>
         <source>&lt;p&gt;&lt;b&gt;Clamp Tangent&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Hold the selected control point along the path, or release it to rotate freely.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;鎖定切線&lt;/b&gt;&lt;/p&gt;&lt;p&gt;讓所選控制點固定於路徑上，或放開使其自由旋轉。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2673"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2709"/>
         <source>&lt;p&gt;&lt;b&gt;Align to Tangent&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Turn the selected control point along the path once and keep it released.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;對齊切線&lt;/b&gt;&lt;/p&gt;&lt;p&gt;將所選控制點沿路徑轉動一次並保持放開。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2682"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2718"/>
         <source>&lt;p&gt;&lt;b&gt;X Axis&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Turn the selected control point along the X axis.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;X 軸&lt;/b&gt;&lt;/p&gt;&lt;p&gt;沿 X 軸轉動所選控制點。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2691"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2727"/>
         <source>&lt;p&gt;&lt;b&gt;Y Axis&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Turn the selected control point along the Y axis.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Y 軸&lt;/b&gt;&lt;/p&gt;&lt;p&gt;沿 Y 軸轉動所選控制點。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2700"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2736"/>
         <source>&lt;p&gt;&lt;b&gt;Z Axis&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Turn the selected control point along the Z axis.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Z 軸&lt;/b&gt;&lt;/p&gt;&lt;p&gt;沿 Z 軸轉動所選控制點。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2709"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2745"/>
         <source>&lt;p&gt;&lt;b&gt;Focus Next Connection&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the focus to the next connection of the selected track, where the next part joins.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;焦點移至下一個連接&lt;/b&gt;&lt;/p&gt;&lt;p&gt;將焦點移到所選軌道的下一個連接，即下一個零件連接之處。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2718"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2754"/>
         <source>&lt;p&gt;&lt;b&gt;Focus Previous Connection&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the focus to the previous connection of the selected track, where the next part joins.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;焦點移至上一個連接&lt;/b&gt;&lt;/p&gt;&lt;p&gt;將焦點移到所選軌道的上一個連接，即下一個零件連接之處。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2727"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2763"/>
         <source>&lt;p&gt;&lt;b&gt;Rotate Train Track&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Turn the focused track part to its next connection.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;旋轉火車軌道&lt;/b&gt;&lt;/p&gt;&lt;p&gt;將取得焦點的軌道零件轉到其下一個連接。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2736"/>
-        <location filename="../../source/application/sw_commands.cpp" line="2745"/>
-        <location filename="../../source/application/sw_commands.cpp" line="2754"/>
-        <location filename="../../source/application/sw_commands.cpp" line="2763"/>
         <location filename="../../source/application/sw_commands.cpp" line="2772"/>
         <location filename="../../source/application/sw_commands.cpp" line="2781"/>
-        <source>&lt;p&gt;&lt;b&gt;Move Selection&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the selected objects one move snap step along this axis.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;&lt;b&gt;移動選取項目&lt;/b&gt;&lt;/p&gt;&lt;p&gt;沿此軸將所選物件移動一個移動吸附步進。&lt;/p&gt;</translation>
-    </message>
-    <message>
         <location filename="../../source/application/sw_commands.cpp" line="2790"/>
         <location filename="../../source/application/sw_commands.cpp" line="2799"/>
         <location filename="../../source/application/sw_commands.cpp" line="2808"/>
         <location filename="../../source/application/sw_commands.cpp" line="2817"/>
+        <source>&lt;p&gt;&lt;b&gt;Move Selection&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the selected objects one move snap step along this axis.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;b&gt;移動選取項目&lt;/b&gt;&lt;/p&gt;&lt;p&gt;沿此軸將所選物件移動一個移動吸附步進。&lt;/p&gt;</translation>
+    </message>
+    <message>
         <location filename="../../source/application/sw_commands.cpp" line="2826"/>
         <location filename="../../source/application/sw_commands.cpp" line="2835"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2844"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2853"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2862"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2871"/>
         <source>&lt;p&gt;&lt;b&gt;Rotate Selection&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Rotate the selected objects one rotation snap step around this axis.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;旋轉選取項目&lt;/b&gt;&lt;/p&gt;&lt;p&gt;繞此軸將所選物件旋轉一個旋轉吸附步進。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2844"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2880"/>
         <source>&lt;p&gt;&lt;b&gt;Minifigure Builder&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show the Minifigure Builder panel to build a minifigure from templates and add it to the model.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;迷你人偶製作器&lt;/b&gt;&lt;/p&gt;&lt;p&gt;顯示迷你人偶製作器面板，用範本組出人偶並加入模型。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2853"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2889"/>
         <source>&lt;p&gt;&lt;b&gt;Array&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Repeat the selection along one, two or three axes, with a count, offset and rotation for each.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;陣列&lt;/b&gt;&lt;/p&gt;&lt;p&gt;沿一、二或三個軸重複選取項目，每個軸可設定數量、偏移和旋轉。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2862"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2898"/>
         <source>&lt;p&gt;&lt;b&gt;Open Selected Submodel&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Open the submodel used by the selected part in its own tab, to edit it on its own.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;開啟所選子模型&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在自己的分頁中開啟所選零件使用的子模型，以便單獨編輯。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2871"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2907"/>
         <source>&lt;p&gt;&lt;b&gt;Move to New Submodel&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the selected parts into a new submodel and put one reference to it in their place.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;移至新子模型&lt;/b&gt;&lt;/p&gt;&lt;p&gt;將所選零件移到新子模型，並在原處放入一個對它的參照。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2880"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2916"/>
         <source>&lt;p&gt;&lt;b&gt;Inline Selected Submodels&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Replace each selected submodel with its parts, in place.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;內嵌所選子模型&lt;/b&gt;&lt;/p&gt;&lt;p&gt;就地以其零件取代每個所選子模型。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2889"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2925"/>
         <source>&lt;p&gt;&lt;b&gt;Flatten Submodels&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Replace every submodel in the current model, and every submodel inside those, with its parts in one undo step. Each part keeps its place and color, and the groups inside the submodels are not kept.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;攤平子模型&lt;/b&gt;&lt;/p&gt;&lt;p&gt;以一次復原步驟，用其零件取代目前模型中的每個子模型，以及這些子模型內的每個子模型。每個零件都會保留位置和顏色，子模型內的群組則不會保留。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1720"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1756"/>
         <source>&lt;p&gt;&lt;b&gt;Standard Lighting&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Light parts drawn with the Default Lights shading mode using one light above the camera with a soft highlight. This is the classic look.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;標準照明&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在預設燈光著色模式下，使用相機上方的一盞燈和柔和的高光為零件打光。這是經典的外觀。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="992"/>
+        <location filename="../../source/application/sw_commands.cpp" line="443"/>
+        <source>&lt;p&gt;&lt;b&gt;Snap to Connections&lt;/b&gt;&lt;/p&gt;&lt;p&gt;While a part is dragged or inserted over another part, seat it on the nearest matching stud, anti stud, hole, axle or bar under the pointer, turned in quarter turns to fit. Hold Alt for a free move. Connection Side in Preferences &amp;gt; Editing chooses which way the part goes in. Works while Part Connections is on.&lt;/p&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_commands.cpp" line="1028"/>
         <source>&lt;p&gt;&lt;b&gt;Erase Tool&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Use this tool to remove objects by clicking them in the model view. This is different from deleting the current selection as a single command. Undo restores an object removed by the tool.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;刪除工具&lt;/b&gt;&lt;/p&gt;&lt;p&gt;使用此工具在模型視圖中按一下物件即可將其移除。這不同於以單一指令刪除目前選取項目。復原可還原被此工具移除的物件。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1010"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1046"/>
         <source>&lt;p&gt;&lt;b&gt;Joints Tool&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Drag a submodel that has a joint to turn it. Hinges turn about their axis with the horizontal drag, balls turn about the screen up and right directions. Rotation Snap sets the steps and one drag is one undo step. Use Part &amp;gt; Joint &amp;gt; Set Joint to give a submodel a joint.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;關節工具&lt;/b&gt;&lt;/p&gt;&lt;p&gt;拖曳帶有關節的子模型即可轉動它。鉸鏈會隨水平拖曳繞其軸轉動，球窩關節則繞螢幕的上下和左右方向轉動。旋轉吸附設定步進，一次拖曳為一個復原步驟。使用「零件 &amp;gt; 關節 &amp;gt; 設定關節」可為子模型加上關節。&lt;/p&gt;</translation>
     </message>
@@ -9896,17 +9985,17 @@ File format is not recognized.</source>
         <translation type="vanished">&lt;p&gt;&lt;b&gt;取消動作&lt;/b&gt;&lt;/p&gt;&lt;p&gt;取消目前的滑鼠動作、面或剖面選取、剖面調整大小，離開關節模式，關閉尋找與取代列，或清除選取。未選取任何項目時會移除剖面。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1631"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1667"/>
         <source>&lt;p&gt;&lt;b&gt;Explode&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show or hide the Explode panel, which spreads the parts on screen away from an anchor to show how they connect.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;分解&lt;/b&gt;&lt;/p&gt;&lt;p&gt;顯示或隱藏分解面板，該面板會將螢幕上的零件從錨點向外展開，以展示它們如何連接。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1640"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1676"/>
         <source>&lt;p&gt;&lt;b&gt;Joints&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show or hide the Joints panel, which lists the joints of every model and moves, rotates or deletes them.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;關節&lt;/b&gt;&lt;/p&gt;&lt;p&gt;顯示或隱藏關節面板，該面板列出每個模型的關節，並可移動、旋轉或刪除它們。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1649"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1685"/>
         <source>&lt;p&gt;&lt;b&gt;Poses&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show or hide the Poses panel, which saves and recalls named sets of joint angles.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;姿勢&lt;/b&gt;&lt;/p&gt;&lt;p&gt;顯示或隱藏姿勢面板，該面板儲存並還原具名的關節角度組。&lt;/p&gt;</translation>
     </message>
@@ -9915,72 +10004,72 @@ File format is not recognized.</source>
         <translation type="vanished">&lt;p&gt;&lt;b&gt;關鍵影格&lt;/b&gt;&lt;/p&gt;&lt;p&gt;顯示或隱藏關鍵影格面板，這是依步驟顯示物件動畫關鍵影格的時間軸。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1729"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1765"/>
         <source>&lt;p&gt;&lt;b&gt;Studio Lighting&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Light parts drawn with the Default Lights shading mode using a key light, a fill light from the camera and a rim light that brightens silhouette edges, for a softer, more photographic look.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;攝影棚照明&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在預設燈光著色模式下，使用主光、來自相機的補光和使輪廓邊緣變亮的輪廓光為零件打光，呈現更柔和、更接近攝影的外觀。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1738"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1774"/>
         <source>&lt;p&gt;&lt;b&gt;Matte Lighting&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Light parts drawn with the Default Lights shading mode without specular highlights, so colors stay flat and true while surfaces keep their shading.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;霧面照明&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在預設燈光著色模式下，不使用鏡面高光為零件打光，讓顏色保持平整真實，表面仍保有陰影。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1747"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1783"/>
         <source>&lt;p&gt;&lt;b&gt;Toon Lighting&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Light parts drawn with the Default Lights shading mode in a few flat brightness bands with a sharp highlight, for a cartoon look that pairs well with edge lines.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;卡通照明&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在預設燈光著色模式下，以少數幾個平整的亮度色階和銳利的高光為零件打光，呈現卡通外觀，與邊線搭配效果很好。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1792"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1828"/>
         <source>&lt;p&gt;&lt;b&gt;Base Grid&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show or hide the base grid. The height grids have their own toggles.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;基礎網格&lt;/b&gt;&lt;/p&gt;&lt;p&gt;顯示或隱藏基礎網格。高度網格有各自的切換選項。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1846"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1882"/>
         <source>&lt;p&gt;&lt;b&gt;Normal to Face&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Click a face of any part, including parts inside submodels, to point the camera straight at it. The model is not changed. Press Esc to cancel.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;正對面&lt;/b&gt;&lt;/p&gt;&lt;p&gt;按一下任何零件（包括子模型內部的零件）的任一面，即可讓相機正對該面。模型本身不會改變。按 Esc 取消。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1855"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1891"/>
         <source>&lt;p&gt;&lt;b&gt;Cube Cutaway&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Click a face of any part to hide everything inside a cube centered on it, so you can see inside the model. Clicking empty space centers the cube on the view target. The model is not changed. Press Esc to cancel.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;立方體剖面&lt;/b&gt;&lt;/p&gt;&lt;p&gt;按一下任何零件的任一面，即可隱藏以該面為中心的立方體內的所有項目，以便看見模型內部。按一下空白處會將立方體置於視圖目標的中心。模型本身不會改變。按 Esc 取消。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1864"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1900"/>
         <source>&lt;p&gt;&lt;b&gt;Sphere Cutaway&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Click a face of any part to hide everything inside a sphere centered on it, so you can see inside the model. Clicking empty space centers the sphere on the view target. The model is not changed. Press Esc to cancel.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;球體剖面&lt;/b&gt;&lt;/p&gt;&lt;p&gt;按一下任何零件的任一面，即可隱藏以該面為中心的球體內的所有項目，以便看見模型內部。按一下空白處會將球體置於視圖目標的中心。模型本身不會改變。按 Esc 取消。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1873"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1909"/>
         <source>&lt;p&gt;&lt;b&gt;Cylinder Cutaway&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Click a face of any part to hide everything inside a cylinder centered on it, its axis running straight through the face, so you can see inside the model. Clicking empty space centers the cylinder on the view target. The model is not changed. Press Esc to cancel.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;圓柱體剖面&lt;/b&gt;&lt;/p&gt;&lt;p&gt;按一下任何零件的任一面，即可隱藏以該面為中心、軸線垂直穿過該面的圓柱體內的所有項目，以便看見模型內部。按一下空白處會將圓柱體置於視圖目標的中心。模型本身不會改變。按 Esc 取消。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1936"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1972"/>
         <source>&lt;p&gt;&lt;b&gt;All Grids&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Turn the base grid and both height grids on together, or off when they are all on. The axis lines are not changed.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;所有網格&lt;/b&gt;&lt;/p&gt;&lt;p&gt;同時開啟基礎網格和兩個高度網格；若三者都已開啟則全部關閉。軸線不受影響。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1945"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1981"/>
         <source>&lt;p&gt;&lt;b&gt;XZ Height Grid&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show or hide the vertical XZ height grid sized around the model.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;XZ 高度網格&lt;/b&gt;&lt;/p&gt;&lt;p&gt;顯示或隱藏依模型大小設定的垂直 XZ 高度網格。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1954"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1990"/>
         <source>&lt;p&gt;&lt;b&gt;YZ Height Grid&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show or hide the vertical YZ height grid sized around the model.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;YZ 高度網格&lt;/b&gt;&lt;/p&gt;&lt;p&gt;顯示或隱藏依模型大小設定的垂直 YZ 高度網格。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1963"/>
+        <location filename="../../source/application/sw_commands.cpp" line="1999"/>
         <source>&lt;p&gt;&lt;b&gt;Height Grids Behind Model&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Draw the height grids behind the model instead of through the origin axes.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;模型後方高度網格&lt;/b&gt;&lt;/p&gt;&lt;p&gt;將高度網格繪製在模型後方，而非穿過原點軸線。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="1990"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2026"/>
         <source>&lt;p&gt;&lt;b&gt;Z Axis Line&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Show or hide the Z axis line through the grid origin or along the height grids, reaching below the base grid only when parts go below it.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Z 軸線&lt;/b&gt;&lt;/p&gt;&lt;p&gt;顯示或隱藏透過格線原點或沿高度網格的 Z 軸線；只有零件位於基礎網格下方時，才會延伸到基礎網格之下。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_commands.cpp" line="2017"/>
+        <location filename="../../source/application/sw_commands.cpp" line="2053"/>
         <source>&lt;p&gt;&lt;b&gt;Open Model Folder&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Open the folder of the current model in the file manager. The button is unavailable until the model is saved to a file.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;開啟模型資料夾&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在檔案管理員中開啟目前模型所在的資料夾。模型儲存為檔案之前，此按鈕無法使用。&lt;/p&gt;</translation>
     </message>
@@ -10357,21 +10446,21 @@ Pictures:
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="719"/>
+        <location filename="../../source/application/sw_application.cpp" line="721"/>
         <source>Could not create a temporary folder for the POV-Ray scene.
 </source>
         <translation>無法為 POV-Ray 場景建立暫存資料夾。
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="771"/>
+        <location filename="../../source/application/sw_application.cpp" line="773"/>
         <source>Could not render &apos;%1&apos; with POV-Ray:
 </source>
         <translation>無法以 POV-Ray 算圖「%1」：
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1296"/>
+        <location filename="../../source/application/sw_application.cpp" line="1297"/>
         <source>Could not find a default parts library. &apos;%1&apos; stays in use until StudWorx starts again and offers to download one.</source>
         <translation>找不到預設零件庫。在 StudWorx 再次啟動並提供下載之前，將繼續使用「%1」。</translation>
     </message>
@@ -10384,7 +10473,7 @@ Pictures:
     </message>
     <message>
         <location filename="../../source/application/sw_application.cpp" line="410"/>
-        <location filename="../../source/application/sw_application.cpp" line="1308"/>
+        <location filename="../../source/application/sw_application.cpp" line="1309"/>
         <source>Could not open the unofficial library archive &apos;%1&apos;.</source>
         <translation>無法開啟非官方零件庫壓縮檔「%1」。</translation>
     </message>
@@ -10395,12 +10484,12 @@ Pictures:
     </message>
     <message>
         <location filename="../../source/application/sw_application.cpp" line="429"/>
-        <location filename="../../source/application/sw_application.cpp" line="1315"/>
+        <location filename="../../source/application/sw_application.cpp" line="1316"/>
         <source>Could not find a shadow library in &apos;%1&apos;.</source>
         <translation>在「%1」中找不到陰影程式庫。</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="631"/>
+        <location filename="../../source/application/sw_application.cpp" line="633"/>
         <source>The file &apos;%1&apos; has no parts to render.</source>
         <translation>檔案「%1」中沒有可算圖的零件。</translation>
     </message>
@@ -10443,7 +10532,7 @@ Download the official library (about 140 MB) from library.ldraw.org into &apos;%
 要從 library.ldraw.org 將官方零件庫（約 140 MB）下載到「%1」嗎？</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1304"/>
+        <location filename="../../source/application/sw_application.cpp" line="1305"/>
         <location filename="../../source/application/sw_application_library.cpp" line="102"/>
         <location filename="../../source/application/sw_application_library.cpp" line="118"/>
         <source>Could not open the parts library &apos;%1&apos;.</source>
@@ -11015,86 +11104,86 @@ Rendering:
     </message>
     <message>
         <location filename="../../source/application/sw_application.cpp" line="352"/>
-        <location filename="../../source/application/sw_application.cpp" line="1100"/>
+        <location filename="../../source/application/sw_application.cpp" line="1102"/>
         <source>Initialize Renderer</source>
         <translation>初始化算圖器</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="585"/>
+        <location filename="../../source/application/sw_application.cpp" line="587"/>
         <source>--transparent is ignored for &apos;%1&apos; files: only PNG and GIF files keep transparency.
 </source>
         <translation>--transparent 對「%1」檔案無效：只有 PNG 和 GIF 檔案會保留透明度。
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="714"/>
+        <location filename="../../source/application/sw_application.cpp" line="716"/>
         <source>LGEO parts need the standard POV-Ray include files such as colors.inc, which POV-Ray %1 could not find.
 </source>
         <translation>LGEO 零件需要標準的 POV-Ray 引入檔，例如 colors.inc，但 POV-Ray %1 找不到。
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="985"/>
+        <location filename="../../source/application/sw_application.cpp" line="987"/>
         <source>Saved 1 lot to &apos;%1&apos;.
 </source>
         <translation>已將 1 批儲存到「%1」。
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="985"/>
+        <location filename="../../source/application/sw_application.cpp" line="987"/>
         <source>Saved %1 lots to &apos;%2&apos;.
 </source>
         <translation>已將 %1 批儲存到「%2」。
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1040"/>
-        <location filename="../../source/application/sw_application.cpp" line="1073"/>
+        <location filename="../../source/application/sw_application.cpp" line="1042"/>
+        <location filename="../../source/application/sw_application.cpp" line="1075"/>
         <source>Failed to save &apos;%1&apos;.
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1044"/>
+        <location filename="../../source/application/sw_application.cpp" line="1046"/>
         <source>--export-pdf needs printing support.
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1060"/>
+        <location filename="../../source/application/sw_application.cpp" line="1062"/>
         <source>Failed to create folder &apos;%1&apos;.
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1279"/>
+        <location filename="../../source/application/sw_application.cpp" line="1280"/>
         <source>Could not reload the parts library &apos;%1&apos;.</source>
         <translation>無法重新載入零件庫「%1」。</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1315"/>
+        <location filename="../../source/application/sw_application.cpp" line="1316"/>
         <source>Load Part Connections</source>
         <translation>載入零件連接</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1323"/>
         <location filename="../../source/application/sw_application.cpp" line="1325"/>
         <location filename="../../source/application/sw_application.cpp" line="1327"/>
+        <location filename="../../source/application/sw_application.cpp" line="1329"/>
         <source>Preferences</source>
         <translation>偏好設定</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1323"/>
+        <location filename="../../source/application/sw_application.cpp" line="1325"/>
         <source>The new language and antialiasing settings apply the next time you start StudWorx.</source>
         <translation>新的語言和抗鋸齒設定將在下次啟動 StudWorx 時生效。</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1325"/>
+        <location filename="../../source/application/sw_application.cpp" line="1327"/>
         <source>The new language applies the next time you start StudWorx.</source>
         <translation>新的語言將在下次啟動 StudWorx 時生效。</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1327"/>
+        <location filename="../../source/application/sw_application.cpp" line="1329"/>
         <source>The new antialiasing setting applies the next time you start StudWorx.</source>
         <translation>新的抗鋸齒設定將在下次啟動 StudWorx 時生效。</translation>
     </message>
@@ -11121,10 +11210,10 @@ Please visit https://github.com/nathaneltitane/studworx for information on how t
 請訪問 https://www.studworx.org 瞭解有關如何下載和安裝庫的信息。</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1279"/>
-        <location filename="../../source/application/sw_application.cpp" line="1296"/>
-        <location filename="../../source/application/sw_application.cpp" line="1304"/>
-        <location filename="../../source/application/sw_application.cpp" line="1308"/>
+        <location filename="../../source/application/sw_application.cpp" line="1280"/>
+        <location filename="../../source/application/sw_application.cpp" line="1297"/>
+        <location filename="../../source/application/sw_application.cpp" line="1305"/>
+        <location filename="../../source/application/sw_application.cpp" line="1309"/>
         <location filename="../../source/application/sw_application_library.cpp" line="97"/>
         <location filename="../../source/application/sw_application_library.cpp" line="102"/>
         <location filename="../../source/application/sw_application_library.cpp" line="118"/>
@@ -11424,20 +11513,20 @@ Download one from %1 and pass it with --library.</source>
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="532"/>
-        <location filename="../../source/application/sw_application.cpp" line="547"/>
-        <location filename="../../source/application/sw_application.cpp" line="564"/>
-        <location filename="../../source/application/sw_application.cpp" line="647"/>
-        <location filename="../../source/application/sw_application.cpp" line="681"/>
-        <location filename="../../source/application/sw_application.cpp" line="778"/>
-        <location filename="../../source/application/sw_application.cpp" line="807"/>
-        <location filename="../../source/application/sw_application.cpp" line="841"/>
-        <location filename="../../source/application/sw_application.cpp" line="875"/>
-        <location filename="../../source/application/sw_application.cpp" line="912"/>
-        <location filename="../../source/application/sw_application.cpp" line="946"/>
-        <location filename="../../source/application/sw_application.cpp" line="1006"/>
-        <location filename="../../source/application/sw_application.cpp" line="1036"/>
-        <location filename="../../source/application/sw_application.cpp" line="1069"/>
+        <location filename="../../source/application/sw_application.cpp" line="534"/>
+        <location filename="../../source/application/sw_application.cpp" line="549"/>
+        <location filename="../../source/application/sw_application.cpp" line="566"/>
+        <location filename="../../source/application/sw_application.cpp" line="649"/>
+        <location filename="../../source/application/sw_application.cpp" line="683"/>
+        <location filename="../../source/application/sw_application.cpp" line="780"/>
+        <location filename="../../source/application/sw_application.cpp" line="809"/>
+        <location filename="../../source/application/sw_application.cpp" line="843"/>
+        <location filename="../../source/application/sw_application.cpp" line="877"/>
+        <location filename="../../source/application/sw_application.cpp" line="914"/>
+        <location filename="../../source/application/sw_application.cpp" line="948"/>
+        <location filename="../../source/application/sw_application.cpp" line="1008"/>
+        <location filename="../../source/application/sw_application.cpp" line="1038"/>
+        <location filename="../../source/application/sw_application.cpp" line="1071"/>
         <source>Saved &apos;%1&apos;.
 </source>
         <translation>已儲存 &apos;%1&apos;。
@@ -20018,36 +20107,36 @@ Choose where to save it and download the latest %3 now?</source>
 <context>
     <name>swMainWindow</name>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="327"/>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="636"/>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="644"/>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1005"/>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1006"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="337"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="647"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="655"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1022"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1023"/>
         <source>Transform</source>
         <translation>變換</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="334"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="344"/>
         <source>C&amp;ameras</source>
         <translation>相機</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="414"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="425"/>
         <source>&amp;File</source>
         <translation>檔案</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="428"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="439"/>
         <source>&amp;Export</source>
         <translation>匯出</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="460"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="471"/>
         <source>&amp;Edit</source>
         <translation>編輯</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="486"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="497"/>
         <source>&amp;View</source>
         <translation>視圖</translation>
     </message>
@@ -20056,7 +20145,7 @@ Choose where to save it and download the latest %3 now?</source>
         <translation type="vanished">視點</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="373"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="383"/>
         <source>Projection</source>
         <translation>投影</translation>
     </message>
@@ -20065,42 +20154,42 @@ Choose where to save it and download the latest %3 now?</source>
         <translation type="vanished">步驟</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="487"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="498"/>
         <source>T&amp;oolbars</source>
         <translation>工具列</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="523"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="534"/>
         <source>&amp;Part</source>
         <translation>零件</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="595"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="606"/>
         <source>&amp;Help</source>
         <translation>說明</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="632"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="643"/>
         <source>&lt;p&gt;&lt;b&gt;Selection Mode&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Choose the rule applied when you pick a part in the model view. Single selects that part; the other modes include matching part types, matching colors, or both. For example, color selection lets you pick matching red parts without selecting each one separately.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;選擇模式&lt;/b&gt;&lt;/p&gt;&lt;p&gt;選擇在模型視圖中點選零件時套用的規則。「單選」只選取該零件；其他模式會一併選取相同類型的零件、相同顏色的零件，或兩者皆相同的零件。例如，選擇相同顏色，就能一次選取所有相同的紅色零件，而不必逐一選取。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="645"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="656"/>
         <source>Transform Options</source>
         <translation>變換選項</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="647"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="658"/>
         <source>&lt;p&gt;&lt;b&gt;Transform Options&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Choose the axes and pivot used for interactive transforms. Relative Transforms uses the focused object&apos;s orientation, so movement along X follows that object&apos;s local X axis. Absolute Transforms uses the model axes. Rotate Together rotates the selection around a shared pivot; Rotate Separately rotates each part around its own origin.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;變換選項&lt;/b&gt;&lt;/p&gt;&lt;p&gt;選擇用於互動式變換的軸和樞軸。相對變換使用聚焦物件的方向，因此沿 X 方向的移動遵循該物件的局部 X 軸。絕對變換使用模型軸。一起旋轉圍繞共用軸旋轉選擇；單獨旋轉將每個零件圍繞其自己的原點旋轉。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="651"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="662"/>
         <source>Snap XY</source>
         <translation>XY 平面吸附</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="655"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="666"/>
         <source>Snap Z</source>
         <translation>Z 軸吸附</translation>
     </message>
@@ -20109,18 +20198,18 @@ Choose where to save it and download the latest %3 now?</source>
         <translation type="vanished">吸附選單</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="659"/>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="668"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="670"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="684"/>
         <source>Movement Snap</source>
         <translation>移動吸附</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="669"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="685"/>
         <source>Snap translations to fixed intervals</source>
         <translation>將平移吸附到固定間隔</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="671"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="687"/>
         <source>&lt;p&gt;&lt;b&gt;Movement Snap&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Choose how far objects move in each snapped increment. XY controls movement across the base plane; Z controls vertical movement, so they can use different intervals. Turn snapping off for free placement, then enable it again when you need consistent spacing.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;移動吸附&lt;/b&gt;&lt;/p&gt;&lt;p&gt;選擇物件在每個吸附增量中移動的距離。XY 控制在基準平面上的移動；Z 控制垂直運動，因此它們可以使用不同的間隔。關閉吸附功能以實現自由放置，然後在需要一致間距時再次啟用它。&lt;/p&gt;</translation>
     </message>
@@ -20129,23 +20218,23 @@ Choose where to save it and download the latest %3 now?</source>
         <translation type="vanished">角度吸附選單</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="675"/>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="683"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="691"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="699"/>
         <source>Rotation Snap</source>
         <translation>旋轉吸附</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="684"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="700"/>
         <source>Snap rotations to fixed intervals</source>
         <translation>將旋轉吸附到固定間隔</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="686"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="702"/>
         <source>&lt;p&gt;&lt;b&gt;Rotation Snap&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Choose an angle increment for interactive rotation. For example, a 90-degree increment is useful for quarter turns, while smaller increments allow finer alignment. Turn snapping off for free rotation without fixed angle increments.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;旋轉吸附&lt;/b&gt;&lt;/p&gt;&lt;p&gt;選擇互動式旋轉的角度增量。例如，90 度增量適合四分之一圈的旋轉，較小的增量則可進行更精細的對齊。關閉吸附即可自由旋轉，不受固定角度限制。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="690"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="706"/>
         <source>Standard</source>
         <translation>標準</translation>
     </message>
@@ -20154,7 +20243,7 @@ Choose where to save it and download the latest %3 now?</source>
         <translation type="vanished">&lt;p&gt;&lt;b&gt;時間工具列&lt;/b&gt;&lt;/p&gt;&lt;p&gt;箭頭按鈕可在各建構步驟之間移動，以便檢查模型的組裝方式。它們不會變更零件所屬的步驟，要變更請使用「時間軸」。「播放」會依序播放各步驟以顯示關鍵影格的動作，再次按下時會暫停，「停止」則回到開始播放時的步驟。「設定關鍵影格」和「移除關鍵影格」會在目前步驟新增或移除所選物件的關鍵影格，就像「關鍵影格」面板的菱形一樣。「新增關鍵影格」決定編輯時是否在目前步驟建立動畫關鍵影格，讓位置等屬性能在各步驟之間變化。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="782"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="799"/>
         <source>&lt;p&gt;&lt;b&gt;Colors&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Choose the current LDraw color from the swatches. This color is used when inserting or painting parts. To recolor selected parts, use the color button above the swatches. Hover over a swatch for its name and color code.&lt;/p&gt;&lt;p&gt;Docked at the top or bottom, the swatches line up in one row; scroll the wheel or use the arrows at its ends to move along it, or double-click an arrow to jump to that end.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;顏色&lt;/b&gt;&lt;/p&gt;&lt;p&gt;從色票中選擇目前的 LDraw 顏色。插入或上色零件時會使用這個顏色。若要重新為選取的零件上色，請使用色票上方的顏色按鈕。將滑鼠移到色票上可看到其名稱和顏色代碼。&lt;/p&gt;&lt;p&gt;停駐在上方或下方時，色票會排成一列；捲動滾輪或使用兩端的箭頭即可沿著它移動，按兩下箭頭則跳到該端。&lt;/p&gt;</translation>
     </message>
@@ -20163,8 +20252,8 @@ Choose where to save it and download the latest %3 now?</source>
         <translation type="vanished">&lt;p&gt;&lt;b&gt;時間軸&lt;/b&gt;&lt;/p&gt;&lt;p&gt;選取步驟可將它設為目前步驟，選取零件列則會在模型中選取那些零件。可在步驟之間拖曳零件，或在步驟內重新排序。「關鍵影格」列會列出某個步驟中有動畫關鍵影格的物件，按兩下可在該處選取該物件並顯示「關鍵影格」面板。按一下滑鼠右鍵可使用插入、移除、移動步驟和可見性的指令。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="391"/>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="723"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="401"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="739"/>
         <source>Tools</source>
         <translation>工具</translation>
     </message>
@@ -20196,7 +20285,7 @@ Choose where to save it and download the latest %3 now?</source>
         <translation type="vanished">著色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="424"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="435"/>
         <source>&amp;Import</source>
         <translation>匯入</translation>
     </message>
@@ -20210,43 +20299,43 @@ Choose where to save it and download the latest %3 now?</source>
         <translation type="vanished">子模型</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="624"/>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="629"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="635"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="640"/>
         <source>Selection Mode</source>
         <translation>選擇模式</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="630"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="641"/>
         <source>Change selection mode</source>
         <translation>更改選擇模式</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="631"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="642"/>
         <source>Choose which related parts are included when selecting a part.</source>
         <translation>選擇零件時選擇包含哪些相關零件。</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="646"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="657"/>
         <source>Choose coordinate axes and whether selected parts rotate together.</source>
         <translation>選擇座標軸以及所選零件是否一起旋轉。</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="670"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="686"/>
         <source>Choose movement snapping intervals for XY and Z.</source>
         <translation>選擇 XY 和 Z 的移動吸附間隔。</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="685"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="701"/>
         <source>Choose the rotation snapping interval.</source>
         <translation>選擇旋轉吸附間隔。</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="692"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="708"/>
         <source>&lt;p&gt;&lt;b&gt;Standard Toolbar&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Use file controls to create, open, and save models, and Undo or Redo to navigate edit history. Before moving or rotating objects, choose the selection rule, coordinate reference, and snapping increments from the four drop-down controls. Help &gt; &quot;What&apos;s This?&quot; explains individual controls.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;標準工具列&lt;/b&gt;&lt;/p&gt;&lt;p&gt;使用檔案控制項建立、開啟和儲存模型，並以「復原」或「重做」瀏覽編輯記錄。移動或旋轉物件之前，可從四個下拉式控制項選擇選取規則、座標參考和吸附增量。「說明」&gt;「這是什麼？」會說明個別控制項。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="710"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="726"/>
         <source>Time</source>
         <translation>時間</translation>
     </message>
@@ -20261,22 +20350,22 @@ Choose where to save it and download the latest %3 now?</source>
         <translation type="obsolete">&lt;p&gt;&lt;b&gt;時間工具列&lt;/b&gt;&lt;/p&gt;&lt;p&gt;使用箭頭按鈕切換搭建步驟，檢視模型的組裝過程。這不會改變零件所屬的步驟；如需更改，請使用“時間軸”。“添加關鍵影格”控制編輯操作是否在目前步驟創建動畫關鍵格，使位置等屬性可隨步驟變化。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="725"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="741"/>
         <source>&lt;p&gt;&lt;b&gt;Tools Toolbar&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Choose a tool, then use it in the model view. Insertion tools create parts, lights, or cameras. Editing tools select, transform, remove, or recolor objects. Navigation tools change the viewpoint without changing model geometry. Mouse assignments can be customized in Preferences.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;工具列&lt;/b&gt;&lt;/p&gt;&lt;p&gt;選擇一個工具，然後在模型視圖中使用。插入工具可建立零件、燈光或相機。編輯工具可選取、變換、刪除物件或為其重新上色。導覽工具可變更視點，而不改變模型幾何形狀。滑鼠指派可在「偏好設定」中自訂。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="767"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="784"/>
         <source>Parts</source>
         <translation>零件</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="770"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="787"/>
         <source>&lt;p&gt;&lt;b&gt;Parts&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Choose a category or palette and filter its parts. Selecting a part prepares it for insertion; drag it into the model view to place it. Double-click a part to open its preview. Options controls filtering, thumbnails, and list display.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;零件&lt;/b&gt;&lt;/p&gt;&lt;p&gt;選擇一個類別或調色板並篩選其零件。選擇一個零件，準備插入；將其拖到模型視圖中進行放置。按兩下一個零件以開啟其預覽。選項控制篩選、縮圖和清單顯示。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="780"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="797"/>
         <source>Colors</source>
         <translation>顏色</translation>
     </message>
@@ -20286,57 +20375,57 @@ Choose where to save it and download the latest %3 now?</source>
         <translation type="obsolete">&lt;p&gt;&lt;b&gt;顏色&lt;/b&gt;&lt;/p&gt;&lt;p&gt;從樣本中選擇目前的 LDraw 顏色。這種顏色在插入或繪畫零件時使用。要對選定的零件重新著色，請使用樣本上方的顏色按鈕。將游標懸停在樣本上即可檢視其名稱和顏色代碼。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="798"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="815"/>
         <source>Apply the current color to selected parts.</source>
         <translation>將目前顏色套用到選取的零件。</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="799"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="816"/>
         <source>Change Selection Color</source>
         <translation>變更選擇顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="800"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="817"/>
         <source>&lt;p&gt;&lt;b&gt;Change Selection Color&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Apply the current color to selected parts. Choosing a swatch sets the current color; this button applies that color to the selection.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;變更選擇顏色&lt;/b&gt;&lt;/p&gt;&lt;p&gt;將目前顏色套用於選取的零件。選擇色票會設定目前顏色；此按鈕將該顏色套用於所選內容。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="822"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="839"/>
         <source>Scroll the swatches left. Double-click to jump to the first one.</source>
         <translation>向左捲動色票。按兩下可跳到第一個。</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="822"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="839"/>
         <source>Scroll the swatches right. Double-click to jump to the last one.</source>
         <translation>向右捲動色票。按兩下可跳到最後一個。</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="852"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="869"/>
         <source>LDraw Colors</source>
         <translation>LDraw 顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="981"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="998"/>
         <source>Properties</source>
         <translation>屬性</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="983"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1000"/>
         <source>&lt;p&gt;&lt;b&gt;Properties&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Edit properties of the focused object or selection. Available fields depend on whether you select parts, a camera, or a light. Expand a section to see its fields. Keyframe controls mark properties at the current building step.&lt;/p&gt;&lt;p&gt;The transform fields at the bottom apply an X/Y/Z translation or rotation using the chosen transform mode. Press Enter to apply the values.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;屬性&lt;/b&gt;&lt;/p&gt;&lt;p&gt;編輯聚焦物件或選擇的屬性。可用欄位取決於您選擇的是零件、相機還是燈光。展開某個部分以檢視其欄位。關鍵影格控制項標記目前搭建步驟的屬性。&lt;/p&gt;&lt;p&gt;底部的變換欄位使用所選變換模式套用 X/Y/Z 平移或旋轉。按 Enter 鍵套用這些值。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1036"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1053"/>
         <source>Choose absolute or relative translation or rotation.</source>
         <translation>選擇絕對或相對平移或旋轉。</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1037"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1054"/>
         <source>&lt;p&gt;&lt;b&gt;Apply Transform&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Choose the translation or rotation mode, enter X/Y/Z values, and press Enter to apply them. Translation values use LDraw units; rotation values use degrees.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;套用變換&lt;/b&gt;&lt;/p&gt;&lt;p&gt;選擇平移或旋轉模式，輸入 X/Y/Z 值，然後按 Enter 鍵套用它們。平移值使用 LDraw 單位；旋轉值使用度數。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1015"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1032"/>
         <source>Transform X</source>
         <translation>變換 X</translation>
     </message>
@@ -20356,22 +20445,22 @@ Choose where to save it and download the latest %3 now?</source>
         <translation>開啟模型資料夾</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="343"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="353"/>
         <source>View&amp;points</source>
         <translation>視點</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="356"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="366"/>
         <source>&amp;Cutaway</source>
         <translation>剖面圖</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="380"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="390"/>
         <source>&amp;Shading</source>
         <translation>著色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="447"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="458"/>
         <source>Ren&amp;der</source>
         <translation>算圖</translation>
     </message>
@@ -20380,114 +20469,120 @@ Choose where to save it and download the latest %3 now?</source>
         <translation type="obsolete">查找</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="533"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="544"/>
         <source>&amp;Joint</source>
         <translation>關節</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="548"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="559"/>
         <source>&amp;Group</source>
         <translation>群組</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="555"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="566"/>
         <source>&amp;Visibility</source>
         <translation>可見性</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="562"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="573"/>
         <source>&amp;Steps</source>
         <translation>步驟</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="579"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="590"/>
         <source>&amp;Models</source>
         <translation>模型</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="712"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="679"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="538"/>
+        <source>Connection Side</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="728"/>
         <source>&lt;p&gt;&lt;b&gt;Time Toolbar&lt;/b&gt;&lt;/p&gt;&lt;p&gt;The arrow buttons move through building steps so you can inspect how the model is assembled. They do not change the step assigned to a part; use the Steps panel for that. Play steps through the model to show the keyed motion and pauses when used again, and Stop goes back to the step playing started from. Set Keys and Remove Keys add or remove the keys of the selected objects at the current step, like the diamonds of the Keyframes panel. Add Keys controls whether edits create animation keys at the current step, allowing properties such as position to vary between steps.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;時間工具列&lt;/b&gt;&lt;/p&gt;&lt;p&gt;箭頭按鈕可在各建構步驟之間移動，以便檢查模型的組裝方式。它們不會變更零件所屬的步驟，要變更請使用「步驟」面板。「播放」會依序播放各步驟以顯示關鍵影格的動作，再次按下時會暫停，「停止」則回到開始播放時的步驟。「設定關鍵影格」和「移除關鍵影格」會在目前步驟新增或移除所選物件的關鍵影格，就像「關鍵影格」面板的菱形一樣。「新增關鍵影格」決定編輯時是否在目前步驟建立動畫關鍵影格，讓位置等屬性能在各步驟之間變化。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="810"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="827"/>
         <source>Choose how inserted parts are colored.</source>
         <translation>選擇插入零件的上色方式</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="810"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="827"/>
         <source>Color Options</source>
         <translation>顏色選項</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="823"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="840"/>
         <source>Scroll Colors Left</source>
         <translation>向左捲動顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="823"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="840"/>
         <source>Scroll Colors Right</source>
         <translation>向右捲動顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1004"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1021"/>
         <source>T</source>
         <translation>T</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1016"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1033"/>
         <source>Enter the X translation in LDraw units or rotation in degrees.</source>
         <translation>輸入以 LDraw 為單位的 X 平移或以度為單位的旋轉。</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1021"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1038"/>
         <source>Transform Y</source>
         <translation>變換 Y</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1022"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1039"/>
         <source>Enter the Y translation in LDraw units or rotation in degrees.</source>
         <translation>輸入 LDraw 單位的 Y 平移或以度為單位的旋轉。</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1027"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1044"/>
         <source>Transform Z</source>
         <translation>變換 Z</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1028"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1045"/>
         <source>Enter the Z translation in LDraw units or rotation in degrees.</source>
         <translation>輸入以 LDraw 單位表示的 Z 平移或以度數表示的旋轉。</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1095"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1112"/>
         <source>Steps</source>
         <translation>步驟</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1097"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1114"/>
         <source>&lt;p&gt;&lt;b&gt;Steps&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Select a step to make it current, or select part rows to select those parts in the model. Drag parts between steps or reorder them within a step. Keys rows name the objects with animation keys at a step, and a double-click selects that object there and shows the Keyframes panel. Right-click for step insertion, removal, movement, and visibility commands. Turn the model with the view cube and press Add Step View to save that view in the current step.&lt;/p&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1113"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1130"/>
         <location filename="../../source/interface/window/sw_window_main_view.cpp" line="260"/>
         <source>Relative</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1113"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1130"/>
         <location filename="../../source/interface/window/sw_window_main_view.cpp" line="260"/>
         <source>Default</source>
         <translation type="unfinished">預設</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1114"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1131"/>
         <source>How Add Step View saves the view: absolute angles from the world zero (the front view), relative angles from the home view, or default to go back to the home view for this and the next steps.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1117"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1134"/>
         <source>Add Step View</source>
         <translation type="unfinished"></translation>
     </message>
@@ -20505,12 +20600,12 @@ Choose where to save it and download the latest %3 now?</source>
         <translation type="obsolete">&lt;p&gt;&lt;b&gt;時間軸&lt;/b&gt;&lt;/p&gt;&lt;p&gt;選擇一個步驟以使其成為目前步驟，或選擇零件行以選擇模型中的這些零件。在步驟之間拖動零件或在步驟內對它們重新排序。右鍵單擊可執行步驟插入、刪除、移動和可見性命令。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1132"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1149"/>
         <source>Minifigure Builder</source>
         <translation>迷你人偶製作器</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1150"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1167"/>
         <source>Explode</source>
         <translation>分解</translation>
     </message>
@@ -20519,7 +20614,7 @@ Choose where to save it and download the latest %3 now?</source>
         <translation type="obsolete">&lt;p&gt;&lt;b&gt;分解&lt;/b&gt;&lt;/p&gt;&lt;p&gt;將其他每個可見零件，或僅所選零件，依其與錨點距離的 X、Y、Z 百分比向外展開。每個零件會沿著固定它的連接滑出。「收合」或復原會將零件放回，「儲存副本」會將分解後的模型存成另一個檔案。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1163"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1180"/>
         <source>Joints</source>
         <translation>關節</translation>
     </message>
@@ -20528,7 +20623,7 @@ Choose where to save it and download the latest %3 now?</source>
         <translation type="obsolete">&lt;p&gt;&lt;b&gt;關節&lt;/b&gt;&lt;/p&gt;&lt;p&gt;顯示所選子模型上已選取的關節及其軸，以及一個樹狀結構，列出每個含關節的模型、其含關節的子模型和關節。選取關節即可移動或旋轉，刪除關節則使其回到靜止狀態。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1172"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1189"/>
         <source>Poses</source>
         <translation>姿勢</translation>
     </message>
@@ -20537,7 +20632,7 @@ Choose where to save it and download the latest %3 now?</source>
         <translation type="obsolete">&lt;p&gt;&lt;b&gt;姿勢&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在關節面板中選取之模型的姿勢。將關節角度儲存為具名姿勢，然後可還原、重新命名或刪除。姿勢會隨模型一起儲存。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1181"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1198"/>
         <source>Keyframes</source>
         <translation>關鍵影格</translation>
     </message>
@@ -20567,7 +20662,7 @@ Choose where to save it and download the latest %3 now?</source>
         <translation type="obsolete">&lt;p&gt;&lt;b&gt;預覽&lt;/b&gt;&lt;/p&gt;&lt;p&gt;檢查零件而不將其放入模型中。雙擊零件停靠區中的零件進行預覽。當源選擇發生變化時，鎖定預覽保持目前預覽；解鎖它以認可更新。&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1233"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1250"/>
         <source>Asset loading failed</source>
         <translation>資源載入失敗</translation>
     </message>
@@ -20700,7 +20795,7 @@ Choose where to save it and download the latest %3 now?</source>
         <translation type="vanished">相對於預設視圖</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1113"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1130"/>
         <location filename="../../source/interface/window/sw_window_main_view.cpp" line="260"/>
         <source>Absolute</source>
         <translation>絕對</translation>
@@ -20816,7 +20911,7 @@ Choose where to save it and download the latest %3 now?</source>
         <translation>子模型懸停輪廓</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="535"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="536"/>
         <source>Connection Points</source>
         <translation>連接點</translation>
     </message>
@@ -20831,37 +20926,37 @@ Choose where to save it and download the latest %3 now?</source>
         <translation>所有網格</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="534"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="535"/>
         <source>Part Connections</source>
         <translation>零件連接</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="540"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="546"/>
         <source>View Cube</source>
         <translation>視圖立方體</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="541"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="547"/>
         <source>Axis Icon</source>
         <translation>座標軸圖示</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="546"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="552"/>
         <source>Mesh Detail Control</source>
         <translation>網格細節控制</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="848"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="854"/>
         <source>Close this model tab.</source>
         <translation>關閉此模型標籤頁</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="849"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="855"/>
         <source>Close Model Tab</source>
         <translation>關閉模型標籤頁</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="850"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="856"/>
         <source>&lt;p&gt;&lt;b&gt;Close Model Tab&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Close this tab. The model stays in the file; open it again from the Models menu.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;關閉模型標籤頁&lt;/b&gt;&lt;/p&gt;&lt;p&gt;關閉此標籤頁。模型仍保留在檔案中；可從「模型」選單再次開啟。&lt;/p&gt;</translation>
     </message>
@@ -20931,7 +21026,7 @@ Choose where to save it and download the latest %3 now?</source>
         <translation>°</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="536"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="534"/>
         <source>Insert First Part at Origin</source>
         <translation>在原點插入第一個零件</translation>
     </message>
@@ -20986,47 +21081,47 @@ Choose where to save it and download the latest %3 now?</source>
         <translation>預覽...</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1316"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1322"/>
         <source>Insert Color</source>
         <translation>插入顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1318"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1324"/>
         <source>Current Color</source>
         <translation>目前顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1319"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1325"/>
         <source>Selected Part Color</source>
         <translation>選取零件顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1320"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1326"/>
         <source>Last Inserted Part Color</source>
         <translation>上次插入的零件顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1322"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1328"/>
         <source>Lock Parts Color</source>
         <translation>鎖定零件顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1366"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1372"/>
         <source>Custom Rotation Snap</source>
         <translation>自訂旋轉吸附</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1374"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1380"/>
         <source>Snap Angle</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1381"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1387"/>
         <source>Snap angle in degrees</source>
         <translation>吸附角度（度）</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1399"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1405"/>
         <source>Custom (%1 Degrees)...</source>
         <translation>自訂 (%1 度)...</translation>
     </message>
@@ -21173,7 +21268,7 @@ Choose where to save it and download the latest %3 now?</source>
         <translation>無法貼上選取內容</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_command.cpp" line="1040"/>
+        <location filename="../../source/interface/window/sw_window_main_command.cpp" line="1048"/>
         <source>No joint here</source>
         <translation>此處沒有關節</translation>
     </message>
@@ -21193,7 +21288,7 @@ Choose where to save it and download the latest %3 now?</source>
         <translation type="obsolete">無法貼上模型</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_command.cpp" line="516"/>
+        <location filename="../../source/interface/window/sw_window_main_command.cpp" line="524"/>
         <source>Select Cutaway Shade Color</source>
         <translation>選擇剖面陰影顏色</translation>
     </message>
@@ -21498,27 +21593,27 @@ Choose where to save it and download the latest %3 now?</source>
         <translation>正交</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1257"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1274"/>
         <source>Selection</source>
         <translation>選取</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1258"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1275"/>
         <source>View Orientation</source>
         <translation>視圖方向</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1259"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1276"/>
         <source>Position</source>
         <translation>位置</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1260"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1277"/>
         <source>Snap and Transform</source>
         <translation>吸附與變換</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1261"/>
+        <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1278"/>
         <source>Step</source>
         <translation>步驟</translation>
     </message>
@@ -22235,8 +22330,8 @@ Choose where to save it and download the latest %3 now?</source>
     <message>
         <location filename="../../source/core/sw_model_edit.cpp" line="1260"/>
         <location filename="../../source/core/sw_model_edit.cpp" line="1839"/>
-        <location filename="../../source/core/sw_model_tool.cpp" line="190"/>
-        <location filename="../../source/core/sw_model_tool.cpp" line="732"/>
+        <location filename="../../source/core/sw_model_tool.cpp" line="191"/>
+        <location filename="../../source/core/sw_model_tool.cpp" line="754"/>
         <source>Move</source>
         <translation>移動</translation>
     </message>
@@ -22244,7 +22339,7 @@ Choose where to save it and download the latest %3 now?</source>
         <location filename="../../source/core/sw_model_edit.cpp" line="358"/>
         <location filename="../../source/core/sw_model_edit.cpp" line="1487"/>
         <location filename="../../source/core/sw_model_edit.cpp" line="1845"/>
-        <location filename="../../source/core/sw_model_tool.cpp" line="198"/>
+        <location filename="../../source/core/sw_model_tool.cpp" line="199"/>
         <source>Rotate</source>
         <translation>旋轉</translation>
     </message>
@@ -22301,12 +22396,12 @@ Choose where to save it and download the latest %3 now?</source>
         <translation>分解副本的名稱必須不同於已開啟的檔案。</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_model_file.cpp" line="828"/>
+        <location filename="../../source/core/sw_model_file.cpp" line="851"/>
         <source>Model &apos;%1&apos;: reference to &apos;%2&apos; was ignored because it would create a circular reference.</source>
         <translation>模型 &apos;%1&apos;：因為會形成循環參照，已忽略對 &apos;%2&apos; 的參照。</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_model_file.cpp" line="1117"/>
+        <location filename="../../source/core/sw_model_file.cpp" line="1140"/>
         <location filename="../../source/core/sw_model_group.cpp" line="65"/>
         <source>Group </source>
         <translation>群組 </translation>
@@ -22432,7 +22527,7 @@ Choose where to save it and download the latest %3 now?</source>
     </message>
     <message>
         <location filename="../../source/core/sw_model_edit.cpp" line="208"/>
-        <location filename="../../source/core/sw_model_tool.cpp" line="277"/>
+        <location filename="../../source/core/sw_model_tool.cpp" line="279"/>
         <source>Add Part</source>
         <translation>新增零件</translation>
     </message>
@@ -22488,7 +22583,7 @@ Choose where to save it and download the latest %3 now?</source>
         <translation>移除關鍵影格</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_model_tool.cpp" line="315"/>
+        <location filename="../../source/core/sw_model_tool.cpp" line="317"/>
         <source>Add Spotlight</source>
         <translation>新增聚光燈</translation>
     </message>
@@ -22596,7 +22691,7 @@ Choose where to save it and download the latest %3 now?</source>
     </message>
     <message>
         <location filename="../../source/core/sw_model_edit.cpp" line="1637"/>
-        <location filename="../../source/core/sw_model_tool.cpp" line="602"/>
+        <location filename="../../source/core/sw_model_tool.cpp" line="624"/>
         <source>Paint</source>
         <translation>上色</translation>
     </message>
@@ -22628,34 +22723,34 @@ Choose where to save it and download the latest %3 now?</source>
         <translation>顯示零件</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_model_tool.cpp" line="211"/>
-        <location filename="../../source/core/sw_model_tool.cpp" line="677"/>
-        <location filename="../../source/core/sw_model_tool.cpp" line="793"/>
+        <location filename="../../source/core/sw_model_tool.cpp" line="213"/>
+        <location filename="../../source/core/sw_model_tool.cpp" line="699"/>
+        <location filename="../../source/core/sw_model_tool.cpp" line="815"/>
         <source>Zoom</source>
         <translation>縮放</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_model_tool.cpp" line="219"/>
+        <location filename="../../source/core/sw_model_tool.cpp" line="221"/>
         <source>Pan</source>
         <translation>平移視圖</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_model_tool.cpp" line="227"/>
+        <location filename="../../source/core/sw_model_tool.cpp" line="229"/>
         <source>Orbit</source>
         <translation>軌道旋轉</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_model_tool.cpp" line="235"/>
+        <location filename="../../source/core/sw_model_tool.cpp" line="237"/>
         <source>Roll</source>
         <translation>側滾</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_model_tool.cpp" line="301"/>
+        <location filename="../../source/core/sw_model_tool.cpp" line="303"/>
         <source>Add Camera</source>
         <translation>新增相機</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_model_tool.cpp" line="311"/>
+        <location filename="../../source/core/sw_model_tool.cpp" line="313"/>
         <source>Add Point Light</source>
         <translation>新增點光源</translation>
     </message>
@@ -22665,22 +22760,27 @@ Choose where to save it and download the latest %3 now?</source>
         <translation type="obsolete">添加聚光燈</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_model_tool.cpp" line="319"/>
+        <location filename="../../source/core/sw_model_tool.cpp" line="321"/>
         <source>Add Directional Light</source>
         <translation>新增定向光</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_model_tool.cpp" line="323"/>
+        <location filename="../../source/core/sw_model_tool.cpp" line="325"/>
         <source>Add Area Light</source>
         <translation>新增區域光</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_model_tool.cpp" line="581"/>
+        <location filename="../../source/core/sw_model_tool.cpp" line="518"/>
+        <source>Vector Connection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/core/sw_model_tool.cpp" line="603"/>
         <source>Erase</source>
         <translation>橡皮擦</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_model_tool.cpp" line="771"/>
+        <location filename="../../source/core/sw_model_tool.cpp" line="793"/>
         <source>Zoom Extents</source>
         <translation>縮放至全部</translation>
     </message>
@@ -22800,7 +22900,7 @@ Choose where to save it and download the latest %3 now?</source>
         <translation type="vanished">正在替換零件</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_model_tool.cpp" line="712"/>
+        <location filename="../../source/core/sw_model_tool.cpp" line="734"/>
         <source>Look At</source>
         <translation>置中選取物件</translation>
     </message>
@@ -22839,8 +22939,8 @@ Choose where to save it and download the latest %3 now?</source>
         </translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_model_joints.cpp" line="603"/>
-        <location filename="../../source/core/sw_model_joints.cpp" line="753"/>
+        <location filename="../../source/core/sw_model_joints.cpp" line="621"/>
+        <location filename="../../source/core/sw_model_joints.cpp" line="771"/>
         <source>Set Joint</source>
         <translation>設定關節</translation>
     </message>
@@ -22850,33 +22950,33 @@ Choose where to save it and download the latest %3 now?</source>
         <translation>套用姿勢</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_model_joints.cpp" line="696"/>
+        <location filename="../../source/core/sw_model_joints.cpp" line="714"/>
         <source>Turn Joint</source>
         <translation>旋轉關節</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_model_joints.cpp" line="709"/>
-        <location filename="../../source/core/sw_model_joints.cpp" line="720"/>
+        <location filename="../../source/core/sw_model_joints.cpp" line="727"/>
+        <location filename="../../source/core/sw_model_joints.cpp" line="738"/>
         <source>Joint Axis</source>
         <translation>關節軸</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_model_joints.cpp" line="735"/>
+        <location filename="../../source/core/sw_model_joints.cpp" line="753"/>
         <source>Lock Joint</source>
         <translation>鎖定關節</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_model_joints.cpp" line="735"/>
+        <location filename="../../source/core/sw_model_joints.cpp" line="753"/>
         <source>Unlock Joint</source>
         <translation>解鎖關節</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_model_joints.cpp" line="767"/>
+        <location filename="../../source/core/sw_model_joints.cpp" line="785"/>
         <source>Delete Joint</source>
         <translation>刪除關節</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_model_joints.cpp" line="785"/>
+        <location filename="../../source/core/sw_model_joints.cpp" line="803"/>
         <source>Delete All Joints</source>
         <translation>刪除所有關節</translation>
     </message>
@@ -24178,7 +24278,7 @@ Weight: %1</source>
         <translation type="vanished">繪製凸點</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1723"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1741"/>
         <source>studs</source>
         <translation>凸點</translation>
     </message>
@@ -25600,17 +25700,17 @@ Unsupported video cards use face tint and colored edges.</source>
         <translation type="vanished">開啟 LGEO 資料夾</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1404"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1416"/>
         <source>Reset Colors</source>
         <translation>重設顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1404"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1416"/>
         <source>Would you like to also reset the interface colors to match the color theme?</source>
         <translation>是否同時重設介面顏色以符合顏色主題？</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1418"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1430"/>
         <source>Select Background Color</source>
         <translation>選擇背景顏色</translation>
     </message>
@@ -25627,7 +25727,7 @@ Unsupported video cards use face tint and colored edges.</source>
         <translation type="vanished">選擇座標軸顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="937"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="945"/>
         <source>&apos;%1&apos; did not run as Blender, so Blender rendering stays unavailable.
 
 %2</source>
@@ -25636,42 +25736,42 @@ Unsupported video cards use face tint and colored edges.</source>
 %2</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1102"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1111"/>
         <source>Select Parts Library</source>
         <translation>選擇零件庫</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1118"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1127"/>
         <source>Select Unofficial Library Archive</source>
         <translation>選擇非官方零件庫壓縮檔</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1126"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1135"/>
         <source>Select Part Connections Folder</source>
         <translation>選擇零件連接資料夾</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1288"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1300"/>
         <source>Choose Minifigure Builder Settings</source>
         <translation>選擇迷你人偶製作器設定</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1301"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1313"/>
         <source>Save Minifigure Builder Settings</source>
         <translation>儲存迷你人偶製作器設定</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1318"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1330"/>
         <source>Saved the latest minifigure builder settings to &apos;%1&apos;.</source>
         <translation>已將最新的迷你人偶製作器設定儲存到 &apos;%1&apos;。</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1323"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1335"/>
         <source>Select BrickLink Mapping File</source>
         <translation>選擇 BrickLink 對應檔案</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1102"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1111"/>
         <source>Parts Library Files (*.zip *.bin LDConfig.ldr ldconfig.ldr);;All Files (*)</source>
         <translation>零件庫檔案 (*.zip *.bin LDConfig.ldr ldconfig.ldr);;所有檔案 (*)</translation>
     </message>
@@ -25682,286 +25782,291 @@ Unsupported video cards use face tint and colored edges.</source>
         </translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="636"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="643"/>
         <source>plates</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="652"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="655"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="659"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="662"/>
         <source>s</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="745"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="752"/>
         <source>px</source>
         <translation type="unfinished">px</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1118"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1127"/>
         <source>Supported Archives (*.zip);;All Files (*)</source>
         <translation>支援的壓縮檔案 (*.zip);;所有檔案 (*)</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1138"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1147"/>
         <source>Downloading the LDCad shadow library...</source>
         <translation>正在下載 LDCad 陰影庫...</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1145"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1154"/>
         <source>Could not download the LDCad shadow library from %1.</source>
         <translation>無法從 %1 下載 LDCad 陰影庫。</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1288"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1301"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1300"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1313"/>
         <source>Settings Files (*.ini);;All Files (*)</source>
         <translation>設定檔案 (*.ini);;所有檔案 (*)</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1323"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1335"/>
         <source>Mapping Files (*.txt *.json);;All Files (*)</source>
         <translation>對應檔案 (*.txt *.json);;所有檔案 (*)</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1359"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1373"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1371"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1385"/>
         <source>Executable Files (*.exe);;All Files (*)</source>
         <translation>執行檔 (*.exe);;所有檔案 (*)</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1361"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1375"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1373"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1387"/>
         <source>All Files (*)</source>
         <translation>所有檔案 (*)</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1378"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1390"/>
         <source>Select Blender Executable</source>
         <translation>選擇 Blender 執行檔</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1386"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1398"/>
         <source>Select LGEO Folder</source>
         <translation>選擇 LGEO 資料夾</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1394"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1406"/>
         <source>Select Instructions Template</source>
         <translation>選擇說明書範本</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1394"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1406"/>
         <source>LDraw Files (*.ldr *.dat *.mpd);;All Files (*)</source>
         <translation>LDraw 檔案 (*.ldr *.dat *.mpd);;所有檔案 (*)</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1423"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1435"/>
         <source>Select Text Color</source>
         <translation>選擇文字顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1428"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1440"/>
         <source>Select Connection Points Color</source>
         <translation>選擇連接點顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1434"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1446"/>
+        <source>Select Vector Connection Color</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1452"/>
         <source>Select Text Halo Color</source>
         <translation>選擇文字光暈顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1440"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1458"/>
         <source>Select Marquee Border Color</source>
         <translation>選擇選框邊框顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1445"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1463"/>
         <source>Select Marquee Fill Color</source>
         <translation>選擇選框填滿顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1451"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1469"/>
         <source>Select Overlay Color</source>
         <translation>選擇疊加顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1456"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1474"/>
         <source>Select Explode Lines Color</source>
         <translation>選擇爆炸線顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1462"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1480"/>
         <source>Select Axis Icon Outline Color</source>
         <translation>選擇軸圖示輪廓顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1468"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1486"/>
         <source>Select Cutaway Shade Color</source>
         <translation>選擇剖面陰影顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1474"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1492"/>
         <source>Select Element Margin Color</source>
         <translation>選擇元素邊距顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1480"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1498"/>
         <source>Select Element Padding Color</source>
         <translation>選擇元素內邊距顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1486"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1504"/>
         <source>Select Element Anchor Color</source>
         <translation>選擇元素錨點顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1492"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1510"/>
         <source>Select Ruler Pointer Color</source>
         <translation>選擇尺規指標顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1498"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1516"/>
         <source>Select Boundary Edge Color</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1504"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1522"/>
         <source>Select Boundary Border Color</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1510"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1528"/>
         <source>Select Layout Area Color</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1516"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1534"/>
         <source>Select Active View Color</source>
         <translation>選擇使用中視圖顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1521"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1539"/>
         <source>Select Inactive View Color</source>
         <translation>選擇非使用中視圖顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1526"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1544"/>
         <source>Select Fade Color</source>
         <translation>選擇淡化顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1532"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1550"/>
         <source>Select Edit Fade Color</source>
         <translation>選擇編輯淡化顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1538"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1556"/>
         <source>Select Joint Fade Color</source>
         <translation>選擇關節淡化顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1544"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1562"/>
         <source>Select Hover Outline Color</source>
         <translation>選擇懸停輪廓顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1549"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1567"/>
         <source>Select Highlight Color</source>
         <translation>選擇醒目提示顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1555"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1573"/>
         <source>Select Grid Stud Color</source>
         <translation>選擇網格凸點顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1561"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1579"/>
         <source>Select Grid Line Color</source>
         <translation>選擇網格線顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1566"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1584"/>
         <source>Select View Cube Color</source>
         <translation>選擇視圖立方體顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1571"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1589"/>
         <source>Select View Cube Text Color</source>
         <translation>選擇視圖立方體文字顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1576"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1594"/>
         <source>Select View Cube Highlight Color</source>
         <translation>選擇視圖立方體醒目提示顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1581"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1599"/>
         <source>Select X Axis Color</source>
         <translation>選擇 X 軸顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1586"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1604"/>
         <source>Select Y Axis Color</source>
         <translation>選擇 Y 軸顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1591"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1609"/>
         <source>Select Z Axis Color</source>
         <translation>選擇 Z 軸顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1611"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1629"/>
         <source>Select Object Selected Color</source>
         <translation>選擇選取物件顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1616"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1634"/>
         <source>Select Object Focused Color</source>
         <translation>選擇焦點物件顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1621"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1639"/>
         <source>Select Object Deactivated Color</source>
         <translation>選擇停用物件顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1627"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1645"/>
         <source>Select Camera Color</source>
         <translation>選擇相機顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1632"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1650"/>
         <source>Select Light Color</source>
         <translation>選擇光源顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1637"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1655"/>
         <source>Select Control Point Color</source>
         <translation>選擇控制點顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1643"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1661"/>
         <source>Select Control Point Focused Color</source>
         <translation>選擇焦點控制點顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1649"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1667"/>
         <source>Select Control Point Seated Color</source>
         <translation>選擇控制點就位顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1655"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1673"/>
         <source>Select Flex Path Spread Handle Color</source>
         <translation>選擇柔性路徑展開控點顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1661"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1679"/>
         <source>Select Flex Path Color</source>
         <translation>選擇柔性路徑顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1667"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1685"/>
         <source>Select Flex Path Out of Reach Color</source>
         <translation>選擇超出範圍柔性路徑顏色</translation>
     </message>
@@ -26380,12 +26485,12 @@ Unsupported video cards use face tint and colored edges.</source>
         <translation>取代快速鍵</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="686"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="693"/>
         <source>Default Lights is unavailable. Flat shading is used instead.</source>
         <translation>預設光照無法使用，將改用平坦著色。</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="713"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="720"/>
         <source>View cube rendering is unavailable.</source>
         <translation>無法使用視圖立方體算圖。</translation>
     </message>
@@ -26395,7 +26500,7 @@ Unsupported video cards use face tint and colored edges.</source>
         <translation type="obsolete">輪廓算圖不可用。將使用面部色彩和彩色邊緣。</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1364"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1376"/>
         <source>Select POV-Ray Executable</source>
         <translation>選擇 POV-Ray 執行檔</translation>
     </message>
@@ -26616,7 +26721,7 @@ Unsupported video cards use face tint and colored edges.</source>
         <translation>醒目提示樣式</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="735"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="742"/>
         <source>Outline rendering is unavailable; the Tint and Edges style will be used.</source>
         <translation>無法使用輪廓算圖；將改用「著色與邊緣」樣式。</translation>
     </message>
@@ -27245,7 +27350,7 @@ Unsupported video cards use face tint and colored edges.</source>
         <translation>負 X 軸顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1596"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1614"/>
         <source>Select Negative X Axis Color</source>
         <translation>選擇負 X 軸顏色</translation>
     </message>
@@ -27260,7 +27365,7 @@ Unsupported video cards use face tint and colored edges.</source>
         <translation>負 Y 軸顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1601"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1619"/>
         <source>Select Negative Y Axis Color</source>
         <translation>選擇負 Y 軸顏色</translation>
     </message>
@@ -27275,7 +27380,7 @@ Unsupported video cards use face tint and colored edges.</source>
         <translation>負 Z 軸顏色</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1606"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1624"/>
         <source>Select Negative Z Axis Color</source>
         <translation>選擇負 Z 軸顏色</translation>
     </message>
@@ -27320,8 +27425,8 @@ Unsupported video cards use face tint and colored edges.</source>
         <translation>以負軸顏色繪製軸線的負半部分，Z 軸線延伸到基礎網格下方。</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="617"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1768"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="624"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1786"/>
         <source>%1 ldu</source>
         <translation>%1 ldu</translation>
     </message>
@@ -27722,7 +27827,7 @@ Unsupported video cards use face tint and colored edges.</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1167"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1176"/>
         <source>Update</source>
         <translation>更新</translation>
     </message>
@@ -27793,7 +27898,7 @@ Unsupported video cards use face tint and colored edges.</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1296"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1308"/>
         <source>Update Minifigure Builder Settings</source>
         <translation>更新迷你人偶製作器設定</translation>
     </message>
@@ -27874,7 +27979,7 @@ Unsupported video cards use face tint and colored edges.</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="937"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="945"/>
         <source>Blender Executable</source>
         <translation>Blender 執行檔</translation>
     </message>
@@ -28337,7 +28442,7 @@ Unsupported video cards use face tint and colored edges.</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1135"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1144"/>
         <source>Download Part Connections</source>
         <translation>下載零件連接</translation>
     </message>
@@ -28348,7 +28453,7 @@ Unsupported video cards use face tint and colored edges.</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1167"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1176"/>
         <source>Download</source>
         <translation>下載</translation>
     </message>
@@ -28574,6 +28679,46 @@ Unsupported video cards use face tint and colored edges.</source>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
         <source>Still</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Choose the color of the Vector Connection tool line and its picked connections.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Vector Connection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Vector Connection Color</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Choose how a dragged part goes into a connection: by the end you grab and the opening under the pointer, by the smallest turn, or always from the front of the shape.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Connection Side</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Grab and Pointer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Least Turn</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Front Only</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -32101,9 +32246,29 @@ Install POV-Ray 3.7 or newer from %1 and set it under Preferences › General �
 %2</translation>
     </message>
     <message>
-        <location filename="../../source/rendering/sw_view_input.cpp" line="850"/>
+        <location filename="../../source/rendering/sw_view_input.cpp" line="853"/>
         <source>Click a face to view it straight on, or press Esc to cancel.</source>
         <translation>按一下面即可正面檢視，或按 Esc 取消。</translation>
+    </message>
+    <message>
+        <location filename="../../source/rendering/sw_view_input.cpp" line="2295"/>
+        <source>Click a stud or socket on the part to move.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/rendering/sw_view_input.cpp" line="2296"/>
+        <source>Click the stud or socket it goes into. Right-click, Enter or a double click connects, Esc goes back.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/rendering/sw_view_input.cpp" line="2297"/>
+        <source>Right-click, Enter or a double click connects. Left and Right turn the part, Esc goes back.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/rendering/sw_view_input.cpp" line="2298"/>
+        <source>Vector Connection needs the shadow library, set in Preferences.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/rendering/sw_view_cutaway.cpp" line="18"/>

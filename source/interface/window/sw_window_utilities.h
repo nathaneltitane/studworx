@@ -173,6 +173,7 @@ enum class swPaintedIcon
 	ActionErase,
 	ActionPaint,
 	ActionJoints,
+	ActionVectorConnection,
 	ActionPickerColor,
 	ActionZoom,
 	ActionZoomRegion,

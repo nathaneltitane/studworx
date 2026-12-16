@@ -35,6 +35,7 @@ enum class swCursor
 	SelectAdd,
 	SelectRemove,
 	JointPick,
+	VectorConnection,
 	Move,
 	MoveAxisX,
 	MoveAxisY,
@@ -54,6 +55,13 @@ enum class swCursor
 	Roll,
 	RotateView,
 	Count
+};
+
+// A connection opening picked on a part, in the part's own space.
+struct swVectorConnectionPick
+{
+	swPart* Part = nullptr;
+	swConnectionEnd End;
 };
 
 enum class swTrackButton
@@ -95,6 +103,7 @@ enum class swTrackTool
 	Erase,
 	Paint,
 	Joints,
+	VectorConnection,
 	ColorPicker,
 	Zoom,
 	Pan,
@@ -330,6 +339,9 @@ public:
 	void RedrawWithMarkers();
 	bool FindConnectionSnap(const swPartData* PartData, const swMatrix44& Transform, const swObjectRayTest& ObjectRayTest, swConnectionSnap& Snap, const std::optional<swVector3>& Grab = std::nullopt) const;
 	void SetConnectionSnapJoint(swPart* Part);
+	void AddConnectionSnapJoint(swPart* Part, const swConnectionSnap& Snap);
+	bool HandleVectorConnectionKey(int Key, bool Test);
+	void ResetVectorConnection();
 	void OnMouseWheel(float Direction);
 	void BeginDrag(swDragState DragState);
 	void EndDrag(bool Accept);
@@ -429,6 +441,15 @@ protected:
 	void DrawCutaway() const;
 	void DrawExplodeLines() const;
 	void DrawConnectionMarkers() const;
+	void DrawVectorConnection() const;
+	void UpdateVectorConnectionHover();
+	void UpdateVectorConnectionStatus();
+	void UpdateVectorConnectionPreview();
+	bool ClickVectorConnection();
+	bool ConfirmVectorConnection();
+	bool IsVectorConnectionPartLive(const swPart* Part) const;
+	bool FindVectorConnectionSnap(const swVectorConnectionPick& Target, int Turns, swConnectionSnap& Snap) const;
+	std::vector<swPart*> GetVectorConnectionMovingParts() const;
 	void DrawJointRings() const;
 	void DrawCutawayGizmo() const;
 
@@ -560,6 +581,13 @@ protected:
 	std::vector<const swPart*> mHoverChain;
 	int mJointRingHover = -1;
 	std::vector<swConnectionMarker> mConnectionMarkers;
+
+	// vector connection picks, part local
+	std::optional<swVectorConnectionPick> mVectorSource;
+	std::optional<swVectorConnectionPick> mVectorTarget;
+	std::optional<swVectorConnectionPick> mVectorHover;
+	int mVectorTurns = 0;
+	int mVectorStatusStage = -1;
 
 	swCamera* mCamera = nullptr;
 

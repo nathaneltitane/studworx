@@ -440,7 +440,7 @@ const swCommand gCommands[] =
 		QT_TRANSLATE_NOOP("Action", "Edit.Snap.ConnectionToggle"),
 		QT_TRANSLATE_NOOP("Menu", "Snap to Connections"),
 		QT_TRANSLATE_NOOP("Status", "Toggle seating moved and inserted parts on nearby connections"),
-		QT_TRANSLATE_NOOP("WhatsThis", "<p><b>Snap to Connections</b></p><p>While a part is dragged or inserted over another part, seat it on the nearest matching stud, anti stud, hole, axle or bar under the pointer, turned in quarter turns to fit. Hold Alt for a free move. Works while Part Connections is on.</p>"),
+		QT_TRANSLATE_NOOP("WhatsThis", "<p><b>Snap to Connections</b></p><p>While a part is dragged or inserted over another part, seat it on the nearest matching stud, anti stud, hole, axle or bar under the pointer, turned in quarter turns to fit. Hold Alt for a free move. Connection Side in Preferences &gt; Editing chooses which way the part goes in. Works while Part Connections is on.</p>"),
 		""
 	},
 
@@ -450,6 +450,33 @@ const swCommand gCommands[] =
 		QT_TRANSLATE_NOOP("Menu", "Joint on Snap"),
 		QT_TRANSLATE_NOOP("Status", "Toggle setting a joint where a dragged submodel snaps on a round connection"),
 		QT_TRANSLATE_NOOP("WhatsThis", "<p><b>Joint on Snap</b></p><p>When a dragged submodel snaps onto another part through round connections on a single axis, like a pin in a hole or a bar in a clip, set a hinge joint on it there, ready to turn. Works while Snap to Connections is on.</p>"),
+		""
+	},
+
+	// SW_EDIT_SNAP_CONNECTION_SIDE_GRAB_AND_POINTER
+	{
+		QT_TRANSLATE_NOOP("Action", "Edit.Snap.ConnectionSide.GrabAndPointer"),
+		QT_TRANSLATE_NOOP("Menu", "Grab and Pointer"),
+		QT_TRANSLATE_NOOP("Status", "Seat the end you grab in the opening under the pointer"),
+		QT_TRANSLATE_NOOP("WhatsThis", "<p><b>Grab and Pointer</b></p><p>The end you grab is the end that goes in, and the opening nearest the pointer is where it goes in. The two face each other and the part turns to fit, so a through hole takes the part from whichever side you point at. Good for pins, axles and bars in Technic beams.</p>"),
+		""
+	},
+
+	// SW_EDIT_SNAP_CONNECTION_SIDE_LEAST_TURN
+	{
+		QT_TRANSLATE_NOOP("Action", "Edit.Snap.ConnectionSide.LeastTurn"),
+		QT_TRANSLATE_NOOP("Menu", "Least Turn"),
+		QT_TRANSLATE_NOOP("Status", "Seat a dragged part with the smallest turn"),
+		QT_TRANSLATE_NOOP("WhatsThis", "<p><b>Least Turn</b></p><p>The part stays as close as it can to how you hold it, and goes into whichever side of a through hole needs the smaller turn. Where you grab decides which shape seats, not which end. Good for placing many parts quickly without flipping them.</p>"),
+		""
+	},
+
+	// SW_EDIT_SNAP_CONNECTION_SIDE_FRONT_ONLY
+	{
+		QT_TRANSLATE_NOOP("Action", "Edit.Snap.ConnectionSide.FrontOnly"),
+		QT_TRANSLATE_NOOP("Menu", "Front Only"),
+		QT_TRANSLATE_NOOP("Status", "Seat a dragged part from the front of the connection"),
+		QT_TRANSLATE_NOOP("WhatsThis", "<p><b>Front Only</b></p><p>The part always lines up with the direction the target shape is written in, so a through hole only takes parts from its front. This is how dragging worked before Connection Side.</p>"),
 		""
 	},
 
@@ -982,6 +1009,15 @@ const swCommand gCommands[] =
 		QT_TRANSLATE_NOOP("Status", "Rotate selected parts"),
 		QT_TRANSLATE_NOOP("WhatsThis", "<p><b>Rotate Tool</b></p><p>Select objects, then drag a rotation handle in the model view. Rotation Snap sets the angle increments. Transform Options chooses relative or model axes and whether parts rotate together or separately.</p>"),
 		"Shift+R"
+	},
+
+	// SW_EDIT_ACTION_VECTOR_CONNECTION
+	{
+		QT_TRANSLATE_NOOP("Action", "Edit.Tool.VectorConnection"),
+		QT_TRANSLATE_NOOP("Menu", "Vector Connection"),
+		QT_TRANSLATE_NOOP("Status", "Connect a picked stud or socket to another"),
+		QT_TRANSLATE_NOOP("WhatsThis", "<p><b>Vector Connection Tool</b></p><p>Click a stud, socket, pin, hole, bar, clip, ball or hinge on the part to move, then click the connection it goes into on another part. A line shows the pick and the part shows where it will seat. Right-click, Enter or a double click on the target seats it, as one undo step, with the selected parts moving together when the picked part is selected. The Left and Right arrow keys turn the part a quarter turn about the connection before it seats, and Esc drops the target, then the first pick. Only the connections that fit the first pick light up, and a hole open at both ends takes a part from either side. Parts need the shadow library, set in Preferences.</p>"),
+		"Shift+C"
 	},
 
 	// SW_EDIT_ACTION_ERASE
@@ -3507,6 +3543,7 @@ const char* gToolNames[] =
 	QT_TRANSLATE_NOOP("Mouse", "Select"),              // swTool::Select
 	QT_TRANSLATE_NOOP("Mouse", "Move"),                // swTool::Move
 	QT_TRANSLATE_NOOP("Mouse", "Rotate"),              // swTool::Rotate
+	QT_TRANSLATE_NOOP("Mouse", "VectorConnection"),    // swTool::VectorConnection
 	QT_TRANSLATE_NOOP("Mouse", "Erase"),               // swTool::Erase
 	QT_TRANSLATE_NOOP("Mouse", "Paint"),               // swTool::Paint
 	QT_TRANSLATE_NOOP("Mouse", "Joints"),                // swTool::Joints
