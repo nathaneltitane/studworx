@@ -1,9 +1,17 @@
 ### NOTICE
 
   <details open>
+  <summary>2026-12-16</summary>
+
+  - Vector Connection: the two picks are marked with round dots instead of squares, the same size as before
+  - Site: every screenshot and animation is taken again from the current build
+
+  </details>
+
+  <details>
   <summary>2026-12-15</summary>
 
-  - Tools: a new Vector Connection tool (Shift+C) joins a picked stud, socket, pin, hole, clip, bar, ball or hinge to the one it goes into on another part: a line shows the two picks, only fitting connections light up, the part shows where it will seat, and right-click, Enter or a double click seats it, with the arrow keys turning it first and Esc stepping back
+  - Tools: a new Vector Connection tool (Shift+C) joins a picked stud, socket, pin, hole, clip, bar, ball or hinge to the one it goes into on another part: a line joins the two picks, each marked with a dot, only fitting connections light up, the part shows where it will seat, and right-click, Enter or a double click seats it, with the arrow keys turning it first and Esc stepping back
   - Part connections: a pin or bar can seat in a through hole from either side, with Vector Connection or by dragging, and parts put in that way count as connected
   - Preferences: a Vector Connection color under Steps and Highlighting sets the color of the line and its picks
   - Dragging: a new Connection Side setting chooses which way a dragged part goes in: Grab and Pointer, the new default, seats the end you grab in the opening under the pointer, so a pin goes into either side of a through hole; Least Turn keeps the part as you hold it; Front Only is the old behavior

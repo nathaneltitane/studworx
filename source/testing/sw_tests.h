@@ -52,6 +52,7 @@ private slots:
 	void LockedJointSavesAndLoads();
 	void JointModePreferencesDefault();
 	void AxisAlignedRotationTolerance();
+	void VectorConnectionDotIsRound();
 	void GridExtentGrowsWithMargins();
 	void ProfileBatchSavesOnce();
 	void ProfileWritesEveryKey();

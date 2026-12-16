@@ -235,3 +235,27 @@ void swTests::StepViewAnglesRoundTrip()
 	swGetStepViewCamera(swStepViewMode::Relative, swVector3(0.0f, 0.0f, 0.0f), Direction, Up);
 	QVERIFY(swLength(Direction - swNormalize(swVector3(375.0f, -375.0f, 187.5f))) < 0.001f);
 }
+
+// The vector connection dot must be round, spanning the 10 pixels of the square it replaced,
+// and close its rim.
+void swTests::VectorConnectionDotIsRound()
+{
+	const swVector3 Center(10.0f, 20.0f, 30.0f);
+	const swVector3 Right(1.0f, 0.0f, 0.0f);
+	const swVector3 Up(0.0f, 1.0f, 0.0f);
+	const float Radius = 5.0f;
+	const int Segments = 20;
+
+	for (int Segment = 0; Segment <= Segments; Segment++)
+	{
+		const swVector3 Rim = swDotRimPoint(Center, Right, Up, Radius, Segment, Segments);
+
+		QVERIFY(qAbs(swLength(Rim - Center) - Radius) < 0.0001f);
+		QVERIFY(qAbs(Rim.z - Center.z) < 0.0001f);
+	}
+
+	QVERIFY(swLength(swDotRimPoint(Center, Right, Up, Radius, 0, Segments) - (Center + Right * Radius)) < 0.0001f);
+	QVERIFY(swLength(swDotRimPoint(Center, Right, Up, Radius, Segments / 2, Segments) - (Center - Right * Radius)) < 0.0001f);
+	QVERIFY(swLength(swDotRimPoint(Center, Right, Up, Radius, Segments / 4, Segments) - (Center + Up * Radius)) < 0.0001f);
+	QVERIFY(swLength(swDotRimPoint(Center, Right, Up, Radius, Segments, Segments) - swDotRimPoint(Center, Right, Up, Radius, 0, Segments)) < 0.0001f);
+}

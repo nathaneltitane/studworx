@@ -881,8 +881,9 @@ void swView::DrawVectorConnection() const
 	const swVector3 Up = swNormalize(swMultiply30(swVector3(0.0f, 1.0f, 0.0f), CameraWorld));
 	const swVector4 Color = swVector4FromColor(Preferences.mVectorConnectionColor);
 
-	// square size in pixels, guide length in LDraw units
-	const float SquarePixels = 5.0f * GetUIScale();
+	// dot radius in pixels, dot outline segments, guide length in LDraw units
+	const float DotPixels = 5.0f * GetUIScale();
+	const int DotSegments = 20;
 	const float GuideLength = 40.0f;
 
 	const auto GetPosition = [&ModelWorld](const swVectorConnectionPick& Pick)
@@ -897,14 +898,15 @@ void swView::DrawVectorConnection() const
 
 	std::vector<swVector3> Triangles, Lines;
 
-	const auto AddSquare = [&](const swVector3& Position)
+	// a filled dot facing the camera
+	const auto AddDot = [&](const swVector3& Position)
 	{
 		swVector3 Screen = ProjectPoint(Position);
 		Screen.x += 1.0f;
-		const float Size = swLength(UnprojectPoint(Screen) - Position) * SquarePixels;
-		const swVector3 Corners[4] = { Position + (-Right - Up) * Size, Position + (Right - Up) * Size, Position + (Right + Up) * Size, Position + (-Right + Up) * Size };
+		const float Radius = swLength(UnprojectPoint(Screen) - Position) * DotPixels;
 
-		Triangles.insert(Triangles.end(), { Corners[0], Corners[1], Corners[2], Corners[0], Corners[2], Corners[3] });
+		for (int Segment = 0; Segment < DotSegments; Segment++)
+			Triangles.insert(Triangles.end(), { Position, swDotRimPoint(Position, Right, Up, Radius, Segment, DotSegments), swDotRimPoint(Position, Right, Up, Radius, Segment + 1, DotSegments) });
 	};
 
 	const std::optional<swVectorConnectionPick>& Target = mVectorTarget ? mVectorTarget : mVectorHover;
@@ -914,7 +916,7 @@ void swView::DrawVectorConnection() const
 		const swVector3 Source = GetPosition(*mVectorSource);
 		swVector3 End;
 
-		AddSquare(Source);
+		AddDot(Source);
 
 		// the guide runs out of the picked opening
 		Lines.insert(Lines.end(), { Source, Source + GetDirection(*mVectorSource) * GuideLength });
@@ -922,7 +924,7 @@ void swView::DrawVectorConnection() const
 		if (Target)
 		{
 			End = GetPosition(*Target);
-			AddSquare(End);
+			AddDot(End);
 		}
 		else
 		{
@@ -934,7 +936,7 @@ void swView::DrawVectorConnection() const
 		Lines.insert(Lines.end(), { Source, End });
 	}
 	else
-		AddSquare(GetPosition(*mVectorHover));
+		AddDot(GetPosition(*mVectorHover));
 
 	mContext->SetLineWidth(Preferences.mLineWidth);
 	mContext->SetMaterial(swMaterialType::UnlitColor);

@@ -11,6 +11,8 @@ For the Vector Connection tool, a picked anti stud under a far away brick must s
 on a picked plate stud, a quarter turn more must still seat, two studs must never
 seat, a shape turned end over end must keep its place, and a pin picked at its open
 end must go into whichever side of a through hole was picked and count as connected.
+The dot that marks a Vector Connection pick must be round, 10 pixels across like the
+square it replaced, and close its rim.
 For Connection Side, a pin dragged by its open end must go into the opening pointed at
 with Grab and Pointer however it is held, keep how it is held with Least Turn, and line
 up the same way from both sides with Front Only, and a brick dragged onto a plate must

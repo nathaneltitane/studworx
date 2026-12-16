@@ -701,7 +701,7 @@
 
 			<ul class="points">
 				<li class="point"><b class="point-strong">Part connections.</b> With the LDCad shadow library, which StudWorx downloads for you, parts know their studs, holes, axles, clips and hinges. Snap to Connections seats a dragged part on the nearest matching connection, turning it to fit side studs and meshing hinge fingers; hold Alt to move it freely. Connection Side chooses which way it goes in, see below. Joint on Snap turns a submodel snapped on a pin into a hinge right away.</li>
-				<li class="point"><b class="point-strong">Vector Connection.</b> Click a stud or socket on the part to move, then the one it goes into: a line joins the two picks, only connections that fit light up, and the part shows <a class="section-link" href="#where">where</a> it will seat. Right-click, Enter or a double click connects it, the arrow keys turn it a quarter turn first, and Esc <a class="section-link" href="#steps">steps</a> back. A pin goes into either side of a through hole. The line has its own color in <a class="section-link" href="#preferences">Preferences</a>.</li>
+				<li class="point"><b class="point-strong">Vector Connection.</b> Click a stud or socket on the part to move, then the one it goes into: a line joins the two picks, each marked with a dot, only connections that fit light up, and the part shows <a class="section-link" href="#where">where</a> it will seat. Right-click, Enter or a double click connects it, the arrow keys turn it a quarter turn first, and Esc <a class="section-link" href="#steps">steps</a> back. A pin goes into either side of a through hole. The line has its own color in <a class="section-link" href="#preferences">Preferences</a>.</li>
 				<li class="point"><b class="point-strong">Explode.</b> The Explode panel pulls parts apart to show how they fit: each one slides out along the stud or pin that holds it, by as much as you set, with optional lines showing where it came from. Submodels spread too, Collapse or Undo puts everything back, and Save Copy keeps the exploded model as its own file.</li>
 				<li class="point"><b class="point-strong">Rotation snap.</b> Parts turn in steps you choose, from 1 to 180 degrees or a custom angle, so they line up neatly, and the view can turn in the same steps. Turns always land exactly on square angles, so later moves keep whole coordinates.</li>
 				<li class="point"><b class="point-strong">Flex Path.</b> Hoses, cables and other flexible parts bend along points you drag, and never stretch past their real length. Drag an end onto a connection and it clicks into place, and other parts can snap onto the ends.</li>
@@ -1097,9 +1097,9 @@
 					<figcaption class="gallery-caption">Part tooltip</figcaption>
 				</figure>
 
-				<figure class="gallery-figure" style="--width-image: 960; --height-image: 570">
+				<figure class="gallery-figure" style="--width-image: 960; --height-image: 561">
 					<button class="shot" data-full="resources/images/panels-window-part-palettes.png" aria-label="Enlarge Part palettes">
-						<img class="shot-image" src="resources/images/panels-window-part-palettes.png" alt="Part palettes" width="960" height="570" loading="lazy">
+						<img class="shot-image" src="resources/images/panels-window-part-palettes.png" alt="Part palettes" width="960" height="561" loading="lazy">
 					</button>
 
 					<figcaption class="gallery-caption">Part palettes</figcaption>
@@ -1250,9 +1250,9 @@
 					<figcaption class="gallery-caption">Page Setup</figcaption>
 				</figure>
 
-				<figure class="gallery-figure" style="--width-image: 467; --height-image: 680">
+				<figure class="gallery-figure" style="--width-image: 516; --height-image: 715">
 					<button class="shot" data-full="resources/images/instructions-widget-properties.png" aria-label="Enlarge Properties">
-						<img class="shot-image" src="resources/images/instructions-widget-properties.png" alt="Properties" width="467" height="680" loading="lazy">
+						<img class="shot-image" src="resources/images/instructions-widget-properties.png" alt="Properties" width="516" height="715" loading="lazy">
 					</button>
 
 					<figcaption class="gallery-caption">Properties</figcaption>
@@ -1337,17 +1337,17 @@
 			</ul>
 
 			<div class="gallery scroll">
-				<figure class="gallery-figure" style="--width-image: 960; --height-image: 869">
+				<figure class="gallery-figure" style="--width-image: 960; --height-image: 893">
 					<button class="shot" data-full="resources/images/models-window-properties.png" aria-label="Enlarge Model properties">
-						<img class="shot-image" src="resources/images/models-window-properties.png" alt="Model properties" width="960" height="869" loading="lazy">
+						<img class="shot-image" src="resources/images/models-window-properties.png" alt="Model properties" width="960" height="893" loading="lazy">
 					</button>
 
 					<figcaption class="gallery-caption">Model properties</figcaption>
 				</figure>
 
-				<figure class="gallery-figure" style="--width-image: 960; --height-image: 561">
+				<figure class="gallery-figure" style="--width-image: 960; --height-image: 772">
 					<button class="shot" data-full="resources/images/models-window-parts.png" aria-label="Enlarge Parts">
-						<img class="shot-image" src="resources/images/models-window-parts.png" alt="Parts" width="960" height="561" loading="lazy">
+						<img class="shot-image" src="resources/images/models-window-parts.png" alt="Parts" width="960" height="772" loading="lazy">
 					</button>
 
 					<figcaption class="gallery-caption">Parts</figcaption>
@@ -1455,9 +1455,9 @@
 					<figcaption class="gallery-caption">Categories</figcaption>
 				</figure>
 
-				<figure class="gallery-figure" style="--width-image: 448; --height-image: 153">
+				<figure class="gallery-figure" style="--width-image: 472; --height-image: 147">
 					<button class="shot" data-full="resources/images/preferences-window-edit-category.png" aria-label="Enlarge Edit Category">
-						<img class="shot-image" src="resources/images/preferences-window-edit-category.png" alt="Edit Category" width="448" height="153" loading="lazy">
+						<img class="shot-image" src="resources/images/preferences-window-edit-category.png" alt="Edit Category" width="472" height="147" loading="lazy">
 					</button>
 
 					<figcaption class="gallery-caption">Edit Category</figcaption>
@@ -2409,10 +2409,19 @@ studworx/tools/studworx-install [prefix] [build directory]</code></pre>
 			<p class="lead">The latest release notices from the StudWorx repository.</p>
 
 			<details class="notice" open>
+				<summary class="notice-date">2026-12-16</summary>
+
+				<ul class="notice-list">
+					<li class="notice-item">Vector Connection: the two picks are marked with round dots instead of squares, the same size as before</li>
+					<li class="notice-item">Site: every screenshot and animation is taken again from the current build</li>
+				</ul>
+			</details>
+
+			<details class="notice">
 				<summary class="notice-date">2026-12-15</summary>
 
 				<ul class="notice-list">
-					<li class="notice-item"><a class="section-link" href="#tools">Tools</a>: a new Vector Connection tool (Shift+C) joins a picked stud, socket, pin, hole, clip, bar, ball or hinge to the one it goes into on another part: a line shows the two picks, only fitting connections light up, the part shows <a class="section-link" href="#where">where</a> it will seat, and right-click, Enter or a double click seats it, with the arrow keys turning it first and Esc stepping back</li>
+					<li class="notice-item"><a class="section-link" href="#tools">Tools</a>: a new Vector Connection tool (Shift+C) joins a picked stud, socket, pin, hole, clip, bar, ball or hinge to the one it goes into on another part: a line joins the two picks, each marked with a dot, only fitting connections light up, the part shows <a class="section-link" href="#where">where</a> it will seat, and right-click, Enter or a double click seats it, with the arrow keys turning it first and Esc stepping back</li>
 					<li class="notice-item">Part connections: a pin or bar can seat in a through hole from either side, with Vector Connection or by dragging, and parts put in that way count as connected</li>
 					<li class="notice-item"><a class="section-link" href="#preferences">Preferences</a>: a Vector Connection color under <a class="section-link" href="#steps">Steps</a> and Highlighting sets the color of the line and its picks</li>
 					<li class="notice-item">Dragging: a new Connection Side setting chooses which way a dragged part goes in: Grab and Pointer, the new default, seats the end you grab in the opening under the pointer, so a pin goes into either side of a through hole; Least Turn keeps the part as you hold it; Front Only is the old behavior</li>
@@ -2477,24 +2486,6 @@ studworx/tools/studworx-install [prefix] [build directory]</code></pre>
 					<li class="notice-item">Instructions: pages redraw at once after moving or editing texts, step pictures and parts lists are kept in memory until the model changes, closing Instructions frees all of its memory</li>
 					<li class="notice-item"><a class="section-link" href="#panels">Panels</a> open at the full height of their rows, saved layouts no longer cut them</li>
 					<li class="notice-item">Instructions: each cover text starts on its own cell, the title above the author, so turning texts on never stacks them</li>
-				</ul>
-			</details>
-
-			<details class="notice">
-				<summary class="notice-date">2026-11-24</summary>
-
-				<ul class="notice-list">
-					<li class="notice-item">Command line: --export-pages saves each instruction page as a PNG picture at the page setup size</li>
-					<li class="notice-item">Command line: the pictures are named after the model and page number, and saved beside the model or in a folder you name</li>
-					<li class="notice-item">Properties: the Summary tab has a Publication group with title, author, product ID, version, publication date, URL, contact, copyright and notice, saved in the model file</li>
-					<li class="notice-item">Instructions: the front and back cover each have their own Title, Author, Product ID, Version, Publication Date, URL, Contact, Copyright, Notice, Comments, Measurements, Weight and Pieces, the Publication group picks the cover to edit, and Pieces is the part count of the whole model</li>
-					<li class="notice-item">Preferences: the Author group is gone, the author of a model lives in Model Properties &gt; Summary</li>
-					<li class="notice-item">Instructions: placed cover texts stay put when others are shown or hidden</li>
-					<li class="notice-item">Instructions: the placement tool places every element, pointer tips too</li>
-					<li class="notice-item">Instructions: texts are selected with one click anywhere on them, and pages no longer stall while clicking</li>
-					<li class="notice-item">Instructions: the Author shows only the Summary author, and the file properties of every instructions setting start with their scope, like COVER FRONT TITLE_FONT or STEP NUMBER_FONT, the old names are no longer read</li>
-					<li class="notice-item">Instructions: templates keep the notices of the covers, bands and watermark, and a model applying one shows them</li>
-					<li class="notice-item">Instructions: texts fill in %title, %author, %id, %version, %date, %url, %contact, %copyright, %notice, %size, %weight and %comments from the model, and the Publication URL shows the model URL by default</li>
 				</ul>
 			</details>
 

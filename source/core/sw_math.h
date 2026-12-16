@@ -2417,6 +2417,14 @@ inline float swRayPointDistance(const swVector3& Point, const swVector3& Start, 
 	return swLength(Closest - Point);
 }
 
+// use to find a point on the rim of a dot drawn in the plane of Right and Up
+inline swVector3 swDotRimPoint(const swVector3& Center, const swVector3& Right, const swVector3& Up, float Radius, int Segment, int Segments)
+{
+	const float Angle = 2.0f * SW_PI * static_cast<float>(Segment % Segments) / static_cast<float>(Segments);
+
+	return Center + (Right * cosf(Angle) + Up * sinf(Angle)) * Radius;
+}
+
 // Tests a box against planes.
 inline bool swBoundingBoxIntersectsVolume(const swVector3& Min, const swVector3& Max, const swVector4 (&Planes)[6])
 {
