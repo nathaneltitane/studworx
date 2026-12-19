@@ -10331,43 +10331,44 @@ Vykreslení POV-Ray může používat knihovnu dílů LGEO od Lutze Uhlmanna.</t
 <context>
     <name>swApplication</name>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="71"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="96"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="119"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="142"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="152"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="175"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="200"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="73"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="98"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="121"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="144"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="154"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="177"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="202"/>
         <source>Not enough parameters for the &apos;%1&apos; option.
 </source>
         <translation>Nedostatek parametrů pro volbu &apos;%1&apos;.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="93"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="116"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="139"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="172"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="197"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="254"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="315"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="394"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="415"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="426"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="488"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="519"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="535"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="95"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="118"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="141"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="174"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="199"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="256"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="317"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="396"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="417"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="428"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="490"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="521"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="537"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="698"/>
         <source>Invalid parameter value specified for the &apos;%1&apos; option: &apos;%2&apos;.
 </source>
         <translation>Neplatná hodnota parametru zadaná pro možnost &apos;%1&apos;: &apos;%2&apos;.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="211"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="213"/>
         <source>The file &apos;%1&apos; is not readable.
 </source>
         <translation>Soubor &apos;%1&apos; není čitelný.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="596"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="598"/>
         <source>
 Library:
 </source>
@@ -10376,14 +10377,14 @@ Knihovna:
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="597"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="599"/>
         <source>  -l, --library &lt;path&gt;: Set the Parts Library location to path.
 </source>
         <translation>  -l, --library &lt;path&gt;: Nastaví umístění knihovny dílů na path.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="600"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="602"/>
         <source>
 Pictures:
 </source>
@@ -10392,14 +10393,14 @@ Obrázky:
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="601"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="603"/>
         <source>  -i, --image [outfile.ext]: Save a picture in the format specified by ext and exit.
 </source>
         <translation>  -i, --image [outfile.ext]: Uloží obrázek ve formátu určeném příponou ext a skončí.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="608"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="610"/>
         <source>
 Camera:
 </source>
@@ -10408,34 +10409,34 @@ Kamera:
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="612"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="614"/>
         <source>  --camera-orbit &lt;latitude&gt; &lt;longitude&gt;: Set the camera angles in degrees around the model center, at a distance that fits the model from every angle.
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="615"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="617"/>
         <source>  --projection &lt;perspective|orthographic&gt;: Render images with a perspective or an orthographic projection.
 </source>
         <translation>  --projection &lt;perspective|orthographic&gt;: Vykreslí obrázky s perspektivní nebo pravoúhlou projekcí.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="616"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="618"/>
         <source>  --field-of-view &lt;degrees&gt;: Set the vertical field of view used to render images (&lt; 180).
 </source>
         <translation>  --field-of-view &lt;degrees&gt;: Nastaví svislé zorné pole použité k vykreslení obrázků (&lt; 180).
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="617"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="619"/>
         <source>  --clip-planes &lt;near&gt; &lt;far&gt;: Set the near and far clipping planes used to render images (1 &lt;= &lt;near&gt; &lt; &lt;far&gt;).
 </source>
         <translation>  --clip-planes &lt;near&gt; &lt;far&gt;: Nastaví blízkou a vzdálenou ořezovou rovinu použitou k vykreslení obrázků (1 &lt;= &lt;near&gt; &lt; &lt;far&gt;).
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="618"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="620"/>
         <source>
 Rendering:
 </source>
@@ -10444,35 +10445,35 @@ Vykreslování:
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="619"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="621"/>
         <source>  --shading &lt;mode&gt;: Select shading mode for rendering (default, flat, wireframe, full).
 </source>
         <translation>  --shading &lt;mode&gt;: Vyberte režim stínování pro vykreslování (default, flat, wireframe, full).
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="620"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="622"/>
         <source>  --lighting &lt;style&gt;: Select the lighting style of the default shading (studio, standard, matte, toon).
 </source>
         <translation>  --lighting &lt;style&gt;: Zvolí styl osvětlení výchozího stínování (studio, standard, matte, toon).
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="622"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="624"/>
         <source>  --antialiasing-samples &lt;samples&gt;: Anti-aliasing sample size (1, 2, 4, or 8).
 </source>
         <translation>  --antialiasing-samples &lt;samples&gt;: Velikost vzorku vyhlazování (1, 2, 4 nebo 8).
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="625"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="627"/>
         <source>  --fade-color &lt;#AARRGGBB&gt;: Rendering color for prior step parts.
 </source>
         <translation>  --fade-color &lt;#AARRGGBB&gt;: Barva vykreslení dílů předchozích kroků.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="629"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="631"/>
         <source>
 Studs and Edges:
 </source>
@@ -10481,84 +10482,84 @@ Výstupky a hrany:
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="631"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="633"/>
         <source>  --stud-cylinder-color &lt;#AARRGGBB&gt;: High contrast stud cylinder color.
 </source>
         <translation>  --stud-cylinder-color &lt;#AARRGGBB&gt;: Barva válce výstupku s vysokým kontrastem.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="632"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="634"/>
         <source>  --no-stud-cylinder-color: Disable high contrast stud cylinder color.
 </source>
         <translation>  --no-stud-cylinder-color: Vypne barvu válce výstupku s vysokým kontrastem.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="633"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="635"/>
         <source>  --edge-color &lt;#AARRGGBB&gt;: High contrast edge color.
 </source>
         <translation>  --edge-color &lt;#AARRGGBB&gt;: Barva hran s vysokým kontrastem.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="634"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="636"/>
         <source>  --no-edge-color: Disable high contrast edge color.
 </source>
         <translation>  --no-edge-color: Vypne barvu hran s vysokým kontrastem.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="635"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="637"/>
         <source>  --edge-color-black &lt;#AARRGGBB&gt;: High contrast edge color for black parts.
 </source>
         <translation>  --edge-color-black &lt;#AARRGGBB&gt;: Barva hran s vysokým kontrastem pro černé díly.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="636"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="638"/>
         <source>  --no-edge-color-black: Disable high contrast edge color for black parts.
 </source>
         <translation>  --no-edge-color-black: Vypne barvu hran s vysokým kontrastem pro černé díly.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="637"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="639"/>
         <source>  --edge-color-dark &lt;#AARRGGBB&gt;: High contrast edge color for dark color parts.
 </source>
         <translation>  --edge-color-dark &lt;#AARRGGBB&gt;: Barva hran s vysokým kontrastem pro díly tmavých barev.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="638"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="640"/>
         <source>  --no-edge-color-dark: Disable high contrast edge color for dark color parts.
 </source>
         <translation>  --no-edge-color-dark: Vypne barvu hran s vysokým kontrastem pro díly tmavých barev.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="639"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="641"/>
         <source>  --edge-color-automatic: Enable automatically adjusted edge colors.
 </source>
         <translation>  --edge-color-automatic: Zapne automaticky upravované barvy hran.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="640"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="642"/>
         <source>  --edge-contrast &lt;contrast&gt;: Edge color contrast of automatic edge colors, between 0.0 and 1.0.
 </source>
         <translation>  --edge-contrast &lt;contrast&gt;: Kontrast barev hran u automatických barev hran, mezi 0.0 a 1.0.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="641"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="643"/>
         <source>  --edge-light-dark &lt;value&gt;: Light/Dark color value of automatic edge colors, between 0.0 and 1.0.
 </source>
         <translation>  --edge-light-dark &lt;value&gt;: Hodnota světlé/tmavé u automatických barev hran, mezi 0.0 a 1.0.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="642"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="644"/>
         <source>
 Export:
 </source>
@@ -10567,67 +10568,74 @@ Export:
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="643"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="645"/>
         <source>  --flatten &lt;outfile.ldr&gt;: Replace every submodel at all depths with its parts and save the model, before any other export.
 </source>
         <translation>  --flatten &lt;outfile.ldr&gt;: Nahradí každý podmodel v jakékoli hloubce jeho díly a uloží model, před jakýmkoli dalším exportem.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="644"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="646"/>
         <source>  --undo &lt;outfile.ldr&gt;: Undo every command line edit and save the model, to check that undo restores it.
 </source>
         <translation>  --undo &lt;outfile.ldr&gt;: Vrátí zpět každou úpravu z příkazového řádku a uloží model, aby se ověřilo, že zpět jej obnoví.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="645"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="647"/>
         <source>  --resave &lt;outfile.ldr&gt;: Load the instruction settings and save the model, to check how older files load.
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="653"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="655"/>
         <source>  --bricklink-condition &lt;any|new|used&gt;: Condition wanted in BrickLink exports.
 </source>
         <translation>  --bricklink-condition &lt;any|new|used&gt;: Požadovaný stav v exportech BrickLink.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="654"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="656"/>
         <source>  --bricklink-wanted-list &lt;id|url&gt;: BrickLink wanted list the exported parts are added to, by number or by the address of its page.
 </source>
         <translation>  --bricklink-wanted-list &lt;id|url&gt;: Seznam přání BrickLink, do kterého se přidají exportované díly, podle čísla nebo adresy jeho stránky.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="655"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="657"/>
         <source>  --bricklink-notify: Ask BrickLink to notify new listings of the exported parts.
 </source>
         <translation>  --bricklink-notify: Požádá BrickLink o upozornění na nové nabídky exportovaných dílů.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="656"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="658"/>
         <source>  --bricklink-exceptions &lt;file&gt;: Comma or tab separated file of parts and the BrickLink numbers that replace their mapping in BrickLink exports.
 </source>
         <translation>  --bricklink-exceptions &lt;file&gt;: Soubor oddělený čárkami nebo tabulátory s díly a čísly BrickLink, které nahradí jejich mapování v exportech BrickLink.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="658"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="660"/>
         <source>  --export-pdf [outfile.pdf]: Print the instruction pages to a PDF file on the page setup paper.
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="659"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="661"/>
         <source>  --export-pages [folder]: Save each instruction page as a PNG image at the page setup size, named after the model with its page number, beside the model or in the folder.
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="662"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="664"/>
+        <source>
+Turntable:
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="666"/>
         <source>
 Settings:
 </source>
@@ -10636,7 +10644,7 @@ Nastavení:
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="671"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="675"/>
         <source>
 Information:
 </source>
@@ -10645,166 +10653,190 @@ Informace:
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="686"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="718"/>
+        <source>The &apos;%1&apos; option needs the &apos;%2&apos; option.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="725"/>
+        <source>The &apos;%1&apos; option cannot be combined with saving or exporting.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="730"/>
+        <source>The &apos;%1&apos; option needs a model or folder, or a turntable folder set in the preferences.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="735"/>
+        <source>The model or folder &apos;%1&apos; given to the &apos;%2&apos; option does not exist.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="741"/>
         <source>High contrast stud and edge color settings are ignored when --edge-color-automatic is set.
 </source>
         <translation>Nastavení barev výstupků a hran s vysokým kontrastem se ignorují, když je nastaveno --edge-color-automatic.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="737"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="792"/>
         <source>--projection is ignored when --camera is set.
 </source>
         <translation>--projection se ignoruje, když je nastaveno --camera.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="740"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="795"/>
         <source>%1 is ignored when --camera is set.
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="750"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="805"/>
         <source>%1 is ignored when --viewpoint is set.
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="760"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="815"/>
         <source>--camera-position is ignored when %1 is set.
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="218"/>
+        <location filename="../../source/application/sw_application.cpp" line="219"/>
         <source>Could not load settings file &apos;%1&apos;.
 </source>
         <translation>Nelze načíst soubor nastavení &apos;%1&apos;.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="234"/>
+        <location filename="../../source/application/sw_application.cpp" line="235"/>
         <source>Could not load keyboard shortcuts file &apos;%1&apos;.
 </source>
         <translation>Nelze načíst soubor klávesových zkratek &apos;%1&apos;.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="242"/>
+        <location filename="../../source/application/sw_application.cpp" line="243"/>
         <source>Could not load mouse shortcuts file &apos;%1&apos;.
 </source>
         <translation>Nelze načíst soubor zkratek myši &apos;%1&apos;.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="252"/>
+        <location filename="../../source/application/sw_application.cpp" line="253"/>
         <source>Could not load categories file &apos;%1&apos;.
 </source>
         <translation>Nelze načíst soubor kategorií &apos;%1&apos;.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="274"/>
+        <location filename="../../source/application/sw_application.cpp" line="275"/>
         <source>Could not save settings file &apos;%1&apos;.
 </source>
         <translation>Nelze uložit soubor nastavení &apos;%1&apos;.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="282"/>
+        <location filename="../../source/application/sw_application.cpp" line="283"/>
         <source>Could not save keyboard shortcuts file &apos;%1&apos;.
 </source>
         <translation>Nelze uložit soubor klávesových zkratek &apos;%1&apos;.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="290"/>
+        <location filename="../../source/application/sw_application.cpp" line="291"/>
         <source>Could not save mouse shortcuts file &apos;%1&apos;.
 </source>
         <translation>Nelze uložit soubor zkratek myši &apos;%1&apos;.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="298"/>
+        <location filename="../../source/application/sw_application.cpp" line="299"/>
         <source>Could not save categories file &apos;%1&apos;.
 </source>
         <translation>Nelze uložit soubor kategorií &apos;%1&apos;.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="410"/>
-        <location filename="../../source/application/sw_application.cpp" line="1309"/>
+        <location filename="../../source/application/sw_application.cpp" line="411"/>
+        <location filename="../../source/application/sw_application.cpp" line="1347"/>
         <source>Could not open the unofficial library archive &apos;%1&apos;.</source>
         <translation>Nelze otevřít archiv neoficiální knihovny &apos;%1&apos;.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="429"/>
-        <location filename="../../source/application/sw_application.cpp" line="1316"/>
+        <location filename="../../source/application/sw_application.cpp" line="430"/>
+        <location filename="../../source/application/sw_application.cpp" line="1354"/>
         <source>Could not find a shadow library in &apos;%1&apos;.</source>
         <translation>V &apos;%1&apos; nelze najít knihovnu stínů.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="633"/>
+        <location filename="../../source/application/sw_application.cpp" line="664"/>
         <source>The file &apos;%1&apos; has no parts to render.</source>
         <translation>Soubor &apos;%1&apos; neobsahuje žádné díly k vykreslení.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="265"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="267"/>
         <source>Invalid parameter values specified for the &apos;%1&apos; option: limits are +/- 360.
 </source>
         <translation>Neplatné hodnoty parametrů zadané pro možnost &apos;%1&apos;: limity jsou +/- 360.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="328"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="330"/>
         <source>Invalid parameter values specified for the &apos;%1&apos; option: requirements are: 1 &lt;= &lt;near&gt; &lt; &lt;far&gt;.
 </source>
         <translation>Neplatné hodnoty parametrů zadané pro možnost &apos;%1&apos;: požadavky jsou: 1 &lt;= &lt;near&gt; &lt; &lt;far&gt;.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="651"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="653"/>
         <source>  --export-csv [outfile.csv]: Export the list of parts used in CSV format.
 </source>
         <translation>  --export-csv [outfile.csv]: Exportuje seznam použitých dílů ve formátu CSV.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="652"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="654"/>
         <source>  --export-bricklink [outfile.xml]: Export the list of parts used as a BrickLink XML wanted list, translated through the BrickLink mapping file set in the preferences.
 </source>
         <translation>  --export-bricklink [outfile.xml]: Exportuje seznam použitých dílů jako seznam přání BrickLink ve formátu XML, přeložený podle souboru mapování BrickLink nastaveného v předvolbách.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="657"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="659"/>
         <source>  --export-html [folder]: Create HTML instructions in a folder named after the model inside the folder.
 </source>
         <translation>  --export-html [folder]: Vytvoří pokyny HTML ve složce pojmenované podle modelu uvnitř složky.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="660"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="662"/>
         <source>  --export-povray [outfile.pov]: Export the model to POV-Ray format.
 </source>
         <translation>  --export-povray [outfile.pov]: Exportuje model do formátu POV-Ray.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="661"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="663"/>
         <source>  --render-povray [outfile.png]: Render the model with POV-Ray using the POV-Ray window settings, the picture width and height, and the transparent background.
 </source>
         <translation>  --render-povray [outfile.png]: Vykreslí model pomocí POV-Ray s nastavením okna POV-Ray, šířkou a výškou obrázku a průhledným pozadím.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="702"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="757"/>
         <source>High contrast stud style is required for the &apos;%1&apos; option but is not enabled.
 </source>
         <translation>Pro možnost &apos;%1&apos; je vyžadován styl čepů s vysokým kontrastem, ale není povolen.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="691"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="746"/>
         <source>Automate edge color is required for the &apos;%1&apos; option but is not enabled.
 </source>
         <translation>Automatizace barvy okrajů je vyžadována pro možnost &apos;%1&apos;, ale není povolena.</translation>
@@ -10841,7 +10873,7 @@ Download the official library (about 140 MB) from library.ldraw.org into &apos;%
 Stáhnout oficiální knihovnu (asi 140 MB) z library.ldraw.org do &apos;%1&apos;?</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1305"/>
+        <location filename="../../source/application/sw_application.cpp" line="1343"/>
         <location filename="../../source/application/sw_application_library.cpp" line="102"/>
         <location filename="../../source/application/sw_application_library.cpp" line="118"/>
         <source>Could not open the parts library &apos;%1&apos;.</source>
@@ -10862,20 +10894,20 @@ Download one from %1 and set it under Preferences › Parts Library the next tim
 Stáhněte ji z %1 a při příštím spuštění StudWorx ji nastavte v Předvolby › Knihovna dílů.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="284"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="286"/>
         <source>The camera position is too close to the camera target of the &apos;%1&apos; option.
 </source>
         <translation>Poloha kamery je příliš blízko cíle kamery volby &apos;%1&apos;.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="289"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="291"/>
         <source>Invalid up vector length specified for the &apos;%1&apos; option.
 </source>
         <translation>Pro volbu &apos;%1&apos; byla zadána neplatná délka vektoru nahoru.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="294"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="296"/>
         <source>The up vector is parallel to the front vector specified for the &apos;%1&apos; option.
 </source>
         <translation>Vektor nahoru je rovnoběžný s předním vektorem určeným pro volbu &apos;%1&apos;.</translation>
@@ -10887,20 +10919,20 @@ Stáhněte ji z %1 a při příštím spuštění StudWorx ji nastavte v Předvo
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="589"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="591"/>
         <source>StudWorx Version %1
 </source>
         <translation>StudWorx verze %1
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="590"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="592"/>
         <source>Compiled %1
 </source>
         <translation>Zkompilováno %1</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="595"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="597"/>
         <source>Usage: studworx [options] [file]
 </source>
         <translation>Použití: studworx [možnosti] [soubor]</translation>
@@ -10918,14 +10950,14 @@ Stáhněte ji z %1 a při příštím spuštění StudWorx ji nastavte v Předvo
         <translation type="obsolete">  -l, --libpath &lt;path&gt;: Nastavte umístění knihovny dílků na cestu.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="598"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="600"/>
         <source>  --unofficial-library &lt;path&gt;: Set the Unofficial Parts Library archive to path.
 </source>
         <translation>  --unofficial-library &lt;path&gt;: Nastaví archiv neoficiální knihovny dílů na path.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="599"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="601"/>
         <source>  --shadow-library &lt;path&gt;: Set the LDCad Shadow Library location to path.
 </source>
         <translation>  --shadow-library &lt;path&gt;: Nastaví umístění knihovny stínů LDCad na path.
@@ -10938,7 +10970,7 @@ Stáhněte ji z %1 a při příštím spuštění StudWorx ji nastavte v Předvo
         <translation type="obsolete">  -i, --image &lt;outfile.ext&gt;: Uložte obrázek ve formátu určeném ext a ukončete.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="602"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="604"/>
         <source>  -w, --width &lt;width&gt;: Set the picture width.
 </source>
         <translation>  -w, --width &lt;width&gt;: Nastavte šířku obrázku.</translation>
@@ -10950,38 +10982,38 @@ Stáhněte ji z %1 a při příštím spuštění StudWorx ji nastavte v Předvo
         <translation type="obsolete">  -h, --height &lt;height&gt;: Nastavte výšku obrázku.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="604"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="606"/>
         <source>  -f, --from &lt;step&gt;: Set the first step to save pictures.
 </source>
         <translation>  -f, --from &lt;step&gt;: Nastavte první krok pro uložení obrázků.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="605"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="607"/>
         <source>  -t, --to &lt;step&gt;: Set the last step to save pictures.
 </source>
         <translation>  -t, --to &lt;step&gt;: Nastavte poslední krok pro uložení obrázků.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="606"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="608"/>
         <source>  -s, --submodel &lt;submodel&gt;: Set the active submodel.
 </source>
         <translation>  -s, --submodel &lt;submodel&gt;: Nastavte aktivní podmodel.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="611"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="613"/>
         <source>  --camera-angles &lt;latitude&gt; &lt;longitude&gt;: Set the camera angles in degrees around the model.
 </source>
         <translation>  --camera-angles &lt;latitude&gt; &lt;longitude&gt;: Nastavte úhly kamery ve stupních kolem modelu.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="613"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="615"/>
         <source>  --camera-position &lt;x&gt; &lt;y&gt; &lt;z&gt; &lt;tx&gt; &lt;ty&gt; &lt;tz&gt; &lt;ux&gt; &lt;uy&gt; &lt;uz&gt;: Set the camera position, target and up vector.
 </source>
         <translation>  --camera-position &lt;x&gt; &lt;y&gt; &lt;z&gt; &lt;tx&gt; &lt;ty&gt; &lt;tz&gt; &lt;ux&gt; &lt;uy&gt; &lt;uz&gt;: Nastavte polohu kamery, cíl a vektor nahoru.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="614"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="616"/>
         <source>  --camera-position-ldraw &lt;x&gt; &lt;y&gt; &lt;z&gt; &lt;tx&gt; &lt;ty&gt; &lt;tz&gt; &lt;ux&gt; &lt;uy&gt; &lt;uz&gt;: Set the camera position, target and up vector using LDraw coordinates.
 </source>
         <translation>  --camera-position-ldraw &lt;x&gt; &lt;y&gt; &lt;z&gt; &lt;tx&gt; &lt;ty&gt; &lt;tz&gt; &lt;ux&gt; &lt;uy&gt; &lt;uz&gt;: Nastavte polohu kamery, cíl a vektor pomocí LDraw souřadnic.</translation>
@@ -11012,28 +11044,28 @@ Stáhněte ji z %1 a při příštím spuštění StudWorx ji nastavte v Předvo
         <translation type="obsolete">  --zplanes &lt;near&gt; &lt;far&gt;: Nastavte blízké a vzdálené ořezové roviny používané k vykreslování obrázků (1 &lt;= &lt;near&gt; &lt; &lt;far&gt;).</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="623"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="625"/>
         <source>  --fade-steps: Render parts from prior steps faded.
 </source>
         <translation>  --fade-steps: Vykreslit díly z předchozích kroků zeslabené.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="624"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="626"/>
         <source>  --no-fade-steps: Do not render parts from prior steps faded.
 </source>
         <translation>  --no-fade-steps: Nevykreslovat díly z předchozích kroků zeslabené.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="626"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="628"/>
         <source>  --highlight: Highlight parts in the steps they appear.
 </source>
         <translation>  --highlight: Zvýraznit díly v krocích, ve kterých se objevují.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="627"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="629"/>
         <source>  --no-highlight: Do not highlight parts in the steps they appear.
 </source>
         <translation>  --no-highlight: Nezvýrazňovat díly v krocích, ve kterých se objevují.
@@ -11046,7 +11078,7 @@ Stáhněte ji z %1 a při příštím spuštění StudWorx ji nastavte v Předvo
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="621"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="623"/>
         <source>  --line-width &lt;width&gt;: Set the width of the edge lines.
 </source>
         <translation>  --line-width &lt;width&gt;: Nastavte šířku okrajových čar.</translation>
@@ -11138,63 +11170,63 @@ Stáhněte ji z %1 a při příštím spuštění StudWorx ji nastavte v Předvo
         <translation type="obsolete">  -html, --export-html &lt;folder&gt;: Vytvořte HTML stránku pro model.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="663"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="667"/>
         <source>  --import-settings &lt;infile.ini&gt;: Import the application settings and exit.
 </source>
         <translation>  --import-settings &lt;infile.ini&gt;: Importuje nastavení programu a skončí.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="664"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="668"/>
         <source>  --export-settings &lt;outfile.ini&gt;: Export the application settings and exit.
 </source>
         <translation>  --export-settings &lt;outfile.ini&gt;: Exportuje nastavení programu a skončí.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="665"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="669"/>
         <source>  --import-keyboard-shortcuts &lt;infile.txt&gt;: Import the keyboard shortcuts and exit.
 </source>
         <translation>  --import-keyboard-shortcuts &lt;infile.txt&gt;: Importuje klávesové zkratky a skončí.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="666"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="670"/>
         <source>  --export-keyboard-shortcuts &lt;outfile.txt&gt;: Export the keyboard shortcuts and exit.
 </source>
         <translation>  --export-keyboard-shortcuts &lt;outfile.txt&gt;: Exportuje klávesové zkratky a skončí.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="667"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="671"/>
         <source>  --import-mouse-shortcuts &lt;infile.txt&gt;: Import the mouse shortcuts and exit.
 </source>
         <translation>  --import-mouse-shortcuts &lt;infile.txt&gt;: Importuje zkratky myši a skončí.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="668"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="672"/>
         <source>  --export-mouse-shortcuts &lt;outfile.txt&gt;: Export the mouse shortcuts and exit.
 </source>
         <translation>  --export-mouse-shortcuts &lt;outfile.txt&gt;: Exportuje zkratky myši a skončí.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="669"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="673"/>
         <source>  --import-categories &lt;infile.txt&gt;: Import the part categories and exit.
 </source>
         <translation>  --import-categories &lt;infile.txt&gt;: Importuje kategorie dílů a skončí.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="670"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="674"/>
         <source>  --export-categories &lt;outfile.txt&gt;: Export the part categories and exit.
 </source>
         <translation>  --export-categories &lt;outfile.txt&gt;: Exportuje kategorie dílů a skončí.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="672"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="676"/>
         <source>  -v, --version: Output version information and exit.
 </source>
         <translation>  -v, --version: Vypsat informace o verzi a skončit.
@@ -11207,7 +11239,7 @@ Stáhněte ji z %1 a při příštím spuštění StudWorx ji nastavte v Předvo
         <translation type="obsolete">  -?, --help: Zobrazte tuto zprávu nápovědy a ukončete ji.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="679"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="705"/>
         <source>Unknown option: &apos;%1&apos;.
 </source>
         <translation>Neznámá možnost: &apos;%1&apos;.</translation>
@@ -11219,7 +11251,7 @@ Stáhněte ji z %1 a při příštím spuštění StudWorx ji nastavte v Předvo
         <translation type="obsolete">Nastavení barvy kolíků a okrajů s vysokým kontrastem jsou ignorována, když je nastaveno -aec nebo --automate-edge-color.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="734"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="789"/>
         <source>--viewpoint is ignored when --camera is set.
 </source>
         <translation>--viewpoint je ignorováno, když je nastaveno --camera.</translation>
@@ -11236,7 +11268,7 @@ Stáhněte ji z %1 a při příštím spuštění StudWorx ji nastavte v Předvo
         <translation type="vanished">--camera-angles je ignorováno, když je nastaveno --camera.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="745"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="800"/>
         <source>--camera-position is ignored when --camera is set.
 </source>
         <translation>--camera-position je ignorováno, když je nastaveno --camera.</translation>
@@ -11247,7 +11279,7 @@ Stáhněte ji z %1 a při příštím spuštění StudWorx ji nastavte v Předvo
         <translation type="vanished">--camera-angles je ignorováno, když je nastaveno --viewpoint.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="755"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="810"/>
         <source>--camera-position is ignored when --viewpoint is set.
 </source>
         <translation>--camera-position je ignorováno, když je nastaveno --viewpoint.</translation>
@@ -11258,19 +11290,19 @@ Stáhněte ji z %1 a při příštím spuštění StudWorx ji nastavte v Předvo
         <translation type="vanished">--camera-position je ignorováno, když je nastaveno --camera-angles.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="767"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="822"/>
         <source>No file name specified.
 </source>
         <translation>Nebyl zadán žádný název souboru.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="352"/>
-        <location filename="../../source/application/sw_application.cpp" line="1102"/>
+        <location filename="../../source/application/sw_application.cpp" line="353"/>
+        <location filename="../../source/application/sw_application.cpp" line="1133"/>
         <source>Initialize Renderer</source>
         <translation>Inicializovat vykreslovač</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="400"/>
+        <location filename="../../source/application/sw_application.cpp" line="401"/>
         <source>StudWorx could not find an LDraw parts library.
 
 Download one from %1 and pass it with --library.</source>
@@ -11279,71 +11311,83 @@ Download one from %1 and pass it with --library.</source>
 Stáhněte ji z %1 a předejte ji pomocí --library.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="587"/>
+        <location filename="../../source/application/sw_application.cpp" line="447"/>
+        <source>Showing &apos;%1&apos;.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_application.cpp" line="457"/>
+        <source>No model in &apos;%1&apos; could be shown.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_application.cpp" line="618"/>
         <source>--transparent is ignored for &apos;%1&apos; files: only PNG and GIF files keep transparency.
 </source>
         <translation>--transparent se u souborů &apos;%1&apos; ignoruje: průhlednost zachovávají jen soubory PNG a GIF.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="721"/>
+        <location filename="../../source/application/sw_application.cpp" line="752"/>
         <source>Could not create a temporary folder for the POV-Ray scene.
 </source>
         <translation>Nelze vytvořit dočasnou složku pro scénu POV-Ray.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="773"/>
+        <location filename="../../source/application/sw_application.cpp" line="804"/>
         <source>Could not render &apos;%1&apos; with POV-Ray:
 </source>
         <translation>Nelze vykreslit &apos;%1&apos; pomocí POV-Ray:
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="987"/>
+        <location filename="../../source/application/sw_application.cpp" line="1018"/>
         <source>Saved 1 lot to &apos;%1&apos;.
 </source>
         <translation>Uložena 1 položka do &apos;%1&apos;.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="987"/>
+        <location filename="../../source/application/sw_application.cpp" line="1018"/>
         <source>Saved %1 lots to &apos;%2&apos;.
 </source>
         <translation>Uloženo %1 položek do &apos;%2&apos;.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1042"/>
-        <location filename="../../source/application/sw_application.cpp" line="1075"/>
+        <location filename="../../source/application/sw_application.cpp" line="1073"/>
+        <location filename="../../source/application/sw_application.cpp" line="1106"/>
         <source>Failed to save &apos;%1&apos;.
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1046"/>
+        <location filename="../../source/application/sw_application.cpp" line="1077"/>
         <source>--export-pdf needs printing support.
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1062"/>
+        <location filename="../../source/application/sw_application.cpp" line="1093"/>
         <source>Failed to create folder &apos;%1&apos;.
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1325"/>
+        <location filename="../../source/application/sw_application.cpp" line="1363"/>
         <source>The new language and antialiasing settings apply the next time you start StudWorx.</source>
         <translation>Nastavení nového jazyka a vyhlazování se projeví při příštím spuštění StudWorx.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1327"/>
+        <location filename="../../source/application/sw_application.cpp" line="1365"/>
         <source>The new language applies the next time you start StudWorx.</source>
         <translation>Nový jazyk se projeví při příštím spuštění StudWorx.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1329"/>
+        <location filename="../../source/application/sw_application.cpp" line="1367"/>
         <source>The new antialiasing setting applies the next time you start StudWorx.</source>
         <translation>Nové nastavení vyhlazování se projeví při příštím spuštění StudWorx.</translation>
     </message>
@@ -11364,9 +11408,9 @@ Please visit https://github.com/nathaneltitane/studworx for information on how t
 Informace o tom, jak stáhnout a nainstalovat knihovnu, naleznete na adrese https://github.com/nathaneltitane/studworx.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1325"/>
-        <location filename="../../source/application/sw_application.cpp" line="1327"/>
-        <location filename="../../source/application/sw_application.cpp" line="1329"/>
+        <location filename="../../source/application/sw_application.cpp" line="1363"/>
+        <location filename="../../source/application/sw_application.cpp" line="1365"/>
+        <location filename="../../source/application/sw_application.cpp" line="1367"/>
         <source>Preferences</source>
         <translation>Předvolby</translation>
     </message>
@@ -11375,13 +11419,13 @@ Informace o tom, jak stáhnout a nainstalovat knihovnu, naleznete na adrese http
         <translation type="vanished">StudWorx</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="609"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="611"/>
         <source>  -c, --camera &lt;camera name&gt;: Set the active camera.
 </source>
         <translation>  -c, --camera &lt;camera name&gt;: Nastavte aktivní kameru.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="610"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="612"/>
         <source>  --viewpoint &lt;viewpoint&gt;: Set the view to one of the preset viewpoints (front, back, left, right, top, bottom, home).
 </source>
         <translation>  --viewpoint &lt;viewpoint&gt;: Nastavte pohled na jeden z přednastavených úhlů pohledu (front, back, left, right, top, bottom, home).
@@ -11394,7 +11438,7 @@ Informace o tom, jak stáhnout a nainstalovat knihovnu, naleznete na adrese http
         <translation type="obsolete">  --fade-steps-color &lt;#AARRGGBB&gt;: Barva vykreslování pro dílky z předchozího kroku.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="628"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="630"/>
         <source>  --highlight-color &lt;#AARRGGBB&gt;: Rendering color for highlighted parts.
 </source>
         <translation>  --highlight-color &lt;#AARRGGBB&gt;: Barva vykreslení pro zvýrazněné díly.
@@ -11432,16 +11476,16 @@ Informace o tom, jak stáhnout a nainstalovat knihovnu, naleznete na adrese http
         <translation type="obsolete">  -ldv, --light-dark-value &lt;value&gt;: Hodnota barvy světlé/tmavé mezi 0,0 a 1,0.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="338"/>
+        <location filename="../../source/application/sw_application.cpp" line="339"/>
         <source>Command line image export is not supported on iOS.
 </source>
         <translation>Export obrázků z příkazového řádku není v systému iOS podporován.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1280"/>
-        <location filename="../../source/application/sw_application.cpp" line="1297"/>
-        <location filename="../../source/application/sw_application.cpp" line="1305"/>
-        <location filename="../../source/application/sw_application.cpp" line="1309"/>
+        <location filename="../../source/application/sw_application.cpp" line="1318"/>
+        <location filename="../../source/application/sw_application.cpp" line="1335"/>
+        <location filename="../../source/application/sw_application.cpp" line="1343"/>
+        <location filename="../../source/application/sw_application.cpp" line="1347"/>
         <location filename="../../source/application/sw_application_library.cpp" line="97"/>
         <location filename="../../source/application/sw_application_library.cpp" line="102"/>
         <location filename="../../source/application/sw_application_library.cpp" line="118"/>
@@ -11455,123 +11499,180 @@ Informace o tom, jak stáhnout a nainstalovat knihovnu, naleznete na adrese http
         <translation>Archivy knihovny dílů (*.zip);;Všechny soubory (*)</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="603"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="605"/>
         <source>  --height &lt;height&gt;: Set the picture height.
 </source>
         <translation>  --height &lt;height&gt;: Nastaví výšku obrázku.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="607"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="609"/>
         <source>  --transparent: Render images with a transparent background (PNG and GIF only).
 </source>
         <translation>  --transparent: Vykreslí obrázky s průhledným pozadím (jen PNG a GIF).
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="630"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="632"/>
         <source>  --stud-style &lt;id&gt;: Set the stud style (0=Plain, 1=Thin-Line Logo, 2=Outline Logo, 3=Sharp Top Logo, 4=Rounded Top Logo, 5=Flattened Logo, 6=High Contrast, 7=High Contrast Logo).
 </source>
         <translation>  --stud-style &lt;id&gt;: Nastaví styl výstupků (0=Prosté, 1=Logo tenkou čarou, 2=Logo obrysem, 3=Logo s ostrým vrškem, 4=Logo se zaobleným vrškem, 5=Zploštělé logo, 6=Vysoký kontrast, 7=Logo s vysokým kontrastem).
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="646"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="648"/>
         <source>  --export-wavefront [outfile.obj]: Export the model to Wavefront OBJ format.
 </source>
         <translation>  --export-wavefront [outfile.obj]: Exportuje model do formátu Wavefront OBJ.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="647"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="649"/>
         <source>  --export-3ds [outfile.3ds]: Export the model to 3D Studio 3DS format.
 </source>
         <translation>  --export-3ds [outfile.3ds]: Exportuje model do formátu 3D Studio 3DS.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="648"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="650"/>
         <source>  --export-collada [outfile.dae]: Export the model to COLLADA DAE format.
 </source>
         <translation>  --export-collada [outfile.dae]: Exportuje model do formátu COLLADA DAE.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="649"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="651"/>
         <source>  --export-kmz [outfile.kmz]: Export the model to KMZ format.
 </source>
         <translation>  --export-kmz [outfile.kmz]: Exportuje model do formátu KMZ.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="650"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="652"/>
         <source>  --kmz-geometry &lt;all|visible&gt;: Keep every part, or flatten to the visible surfaces with one mesh per color, in KMZ exports.
 </source>
         <translation>  --kmz-geometry &lt;all|visible&gt;: V exportech KMZ zachová každý díl, nebo zploští na viditelné povrchy s jednou sítí na barvu.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="673"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="677"/>
         <source>  -h, --help: Display this help message and exit.
 </source>
         <translation>  -h, --help: Zobrazí tuto nápovědu a skončí.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="421"/>
+        <location filename="../../source/application/sw_application.cpp" line="422"/>
         <source>The %1 file &apos;%2&apos; was not found, using the bundled copy.</source>
         <translation>Soubor %1 &apos;%2&apos; nebyl nalezen, použije se přibalená kopie.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="481"/>
+        <location filename="../../source/application/sw_application.cpp" line="512"/>
         <source>Error: model &apos;%1&apos; does not exist.
 </source>
         <translation>Chyba: model &apos;%1&apos; neexistuje.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="534"/>
-        <location filename="../../source/application/sw_application.cpp" line="549"/>
-        <location filename="../../source/application/sw_application.cpp" line="566"/>
-        <location filename="../../source/application/sw_application.cpp" line="649"/>
-        <location filename="../../source/application/sw_application.cpp" line="683"/>
-        <location filename="../../source/application/sw_application.cpp" line="780"/>
-        <location filename="../../source/application/sw_application.cpp" line="809"/>
-        <location filename="../../source/application/sw_application.cpp" line="843"/>
-        <location filename="../../source/application/sw_application.cpp" line="877"/>
-        <location filename="../../source/application/sw_application.cpp" line="914"/>
-        <location filename="../../source/application/sw_application.cpp" line="948"/>
-        <location filename="../../source/application/sw_application.cpp" line="1008"/>
-        <location filename="../../source/application/sw_application.cpp" line="1038"/>
-        <location filename="../../source/application/sw_application.cpp" line="1071"/>
+        <location filename="../../source/application/sw_application.cpp" line="565"/>
+        <location filename="../../source/application/sw_application.cpp" line="580"/>
+        <location filename="../../source/application/sw_application.cpp" line="597"/>
+        <location filename="../../source/application/sw_application.cpp" line="680"/>
+        <location filename="../../source/application/sw_application.cpp" line="714"/>
+        <location filename="../../source/application/sw_application.cpp" line="811"/>
+        <location filename="../../source/application/sw_application.cpp" line="840"/>
+        <location filename="../../source/application/sw_application.cpp" line="874"/>
+        <location filename="../../source/application/sw_application.cpp" line="908"/>
+        <location filename="../../source/application/sw_application.cpp" line="945"/>
+        <location filename="../../source/application/sw_application.cpp" line="979"/>
+        <location filename="../../source/application/sw_application.cpp" line="1039"/>
+        <location filename="../../source/application/sw_application.cpp" line="1069"/>
+        <location filename="../../source/application/sw_application.cpp" line="1102"/>
         <source>Saved &apos;%1&apos;.
 </source>
         <translation>Uloženo &apos;%1&apos;.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="716"/>
+        <location filename="../../source/application/sw_application.cpp" line="747"/>
         <source>LGEO parts need the standard POV-Ray include files such as colors.inc, which POV-Ray %1 could not find.
 </source>
         <translation>Díly LGEO potřebují standardní soubory include POV-Ray, například colors.inc, které POV-Ray %1 nenašel.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1280"/>
+        <location filename="../../source/application/sw_application.cpp" line="1318"/>
         <source>Could not reload the parts library &apos;%1&apos;.</source>
         <translation>Nelze znovu načíst knihovnu dílů &apos;%1&apos;.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1297"/>
+        <location filename="../../source/application/sw_application.cpp" line="1335"/>
         <source>Could not find a default parts library. &apos;%1&apos; stays in use until StudWorx starts again and offers to download one.</source>
         <translation>Nelze najít výchozí knihovnu dílů. &apos;%1&apos; zůstane používána, dokud se StudWorx znovu nespustí a nenabídne její stažení.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1316"/>
+        <location filename="../../source/application/sw_application.cpp" line="1354"/>
         <source>Load Part Connections</source>
         <translation>Načíst spojení dílů</translation>
     </message>
     <message>
         <source>Some changes will only take effect the next time you start StudWorx.</source>
         <translation type="vanished">Některé změny se projeví až při příštím spuštění StudWorxu.</translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="13"/>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="32"/>
+        <source>&lt;seconds&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="14"/>
+        <source>Set how long the model takes for one full turn.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="19"/>
+        <source>Set the axis the model turns around, z turns it upright.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="24"/>
+        <source>Read models from the folder only, or from its subfolders too.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="29"/>
+        <source>Show the models of a folder at random, every model once before any repeats, or by name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="33"/>
+        <source>Set how long each model shows before the next one, 0 keeps the first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="38"/>
+        <source>Fill the primary screen only, or every screen.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="43"/>
+        <source>Show the same model on every screen, or a different one on each.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="46"/>
+        <source>&lt;frames&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="47"/>
+        <source>Set how many frames a second the model turns at, fewer use less graphics power.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="203"/>
+        <source>  %1 [path]: Show a model, or the models of a folder, turning full screen until any input, the turntable folder of the preferences without a path. The options below default to the turntable preferences.
+</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -20166,7 +20267,7 @@ Vybrat, kam jej uložit, a stáhnout nejnovější %3 nyní?</translation>
     </message>
     <message>
         <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="679"/>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="538"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="481"/>
         <source>Connection Side</source>
         <translation type="unfinished"></translation>
     </message>
@@ -20227,13 +20328,13 @@ Vybrat, kam jej uložit, a stáhnout nejnovější %3 nyní?</translation>
     </message>
     <message>
         <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1130"/>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="260"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="203"/>
         <source>Relative</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1130"/>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="260"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="203"/>
         <source>Default</source>
         <translation type="unfinished">Výchozí</translation>
     </message>
@@ -20440,18 +20541,18 @@ Vybrat, kam jej uložit, a stáhnout nejnovější %3 nyní?</translation>
         <translation>Tvůrce minifigurek</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="120"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="119"/>
         <source>Terminal</source>
         <translation>Terminál</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="122"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="121"/>
         <source>&lt;p&gt;&lt;b&gt;Terminal&lt;/b&gt;&lt;/p&gt;&lt;p&gt;An embedded Konsole terminal that starts in the folder of the current model.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Terminál&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Vestavěný terminál Konsole, který se spustí ve složce aktuálního modelu.&lt;/p&gt;</translation>
     </message>
     <message>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="196"/>
         <location filename="../../source/interface/window/sw_window_main.cpp" line="197"/>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="198"/>
         <source>Preview</source>
         <translation>Náhled</translation>
     </message>
@@ -20466,28 +20567,28 @@ Vybrat, kam jej uložit, a stáhnout nejnovější %3 nyní?</translation>
         <translation>Načtení zdroje se nezdařilo</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="576"/>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="672"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="575"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="671"/>
         <source>Could not load part.</source>
         <translation>Díl se nepodařilo načíst.</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="598"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="597"/>
         <source>Could not generate geometry.</source>
         <translation>Nelze vygenerovat geometrii.</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="612"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="611"/>
         <source>Regenerating synthesized part geometry.</source>
         <translation>Obnovení geometrie syntetizovaného dílu.</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="614"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="613"/>
         <source>Loading model parts (%1 / %2).</source>
         <translation>Načítání dílů modelu (%1 / %2).</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="621"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="620"/>
         <source>The model could not be fully loaded. Some parts may be missing.
 
 %1</source>
@@ -20499,7 +20600,7 @@ Vybrat, kam jej uložit, a stáhnout nejnovější %3 nyní?</translation>
 %1</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="856"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="855"/>
         <source>Close Other Tabs</source>
         <translation>Zavřít ostatní záložky</translation>
     </message>
@@ -20520,17 +20621,17 @@ Vybrat, kam jej uložit, a stáhnout nejnovější %3 nyní?</translation>
         <translation>Model má neuložené změny. Chcete je zahodit a znovu načíst &apos;%1&apos;?</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1167"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1166"/>
         <source>Save Image</source>
         <translation>Uložit obrázek</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1179"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1178"/>
         <source>Select Objects</source>
         <translation>Vybrat objekty</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="250"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="193"/>
         <source>Step %1 View</source>
         <translation>Pohled kroku %1</translation>
     </message>
@@ -20544,7 +20645,7 @@ Vybrat, kam jej uložit, a stáhnout nejnovější %3 nyní?</translation>
     </message>
     <message>
         <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1130"/>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="260"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="203"/>
         <source>Absolute</source>
         <translation>Absolutně</translation>
     </message>
@@ -20569,307 +20670,307 @@ Vybrat, kam jej uložit, a stáhnout nejnovější %3 nyní?</translation>
         <translation type="vanished">Vyplnit absolutní otočení odpovídající aktuálnímu pohledu.</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="479"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="422"/>
         <source>Use Model View Settings</source>
         <translation>Použít nastavení pohledu na model</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="481"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="424"/>
         <source>Shading</source>
         <translation>Stínování</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="485"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="428"/>
         <source>Wireframe</source>
         <translation>Drátový model</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="484"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="427"/>
         <source>Flat Shading</source>
         <translation>Ploché stínování</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="261"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="204"/>
         <source>How this step turns the view, saved as an MLCAD ROTSTEP line ending the step: absolute angles from the world zero (the front view) or relative angles from the home view, filled in from the model view, or default to go back to the home view for this and the next steps.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="483"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="426"/>
         <source>Default Lights</source>
         <translation>Výchozí osvětlení</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="489"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="432"/>
         <source>Standard Lighting</source>
         <translation>Standardní osvětlení</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="489"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="432"/>
         <source>Studio Lighting</source>
         <translation>Studiové osvětlení</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="489"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="432"/>
         <source>Matte Lighting</source>
         <translation>Matné osvětlení</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="489"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="432"/>
         <source>Toon Lighting</source>
         <translation>Kreslené osvětlení</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="498"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="441"/>
         <source>Edge Lines</source>
         <translation>Čáry hran</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="499"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="442"/>
         <source>Conditional Lines</source>
         <translation>Podmíněné čáry</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="509"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="452"/>
         <source>Steps and Highlighting</source>
         <translation>Kroky a zvýraznění</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="510"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="453"/>
         <source>Highlight New Parts</source>
         <translation>Zvýraznit nové díly</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="512"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="455"/>
         <source>Fade on Edit</source>
         <translation>Zeslabit při úpravě</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="513"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="456"/>
         <source>Fade on Joint Set</source>
         <translation>Zeslabit při nastavení kloubu</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="516"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="459"/>
         <source>Fade on Joint Move and Rotate</source>
         <translation>Zeslabit při pohybu a otáčení kloubu</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="517"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="460"/>
         <source>Submodel Hover Outline</source>
         <translation>Obrys podmodelu při najetí</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="536"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="479"/>
         <source>Connection Points</source>
         <translation>Spojovací body</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="519"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="462"/>
         <source>Grid</source>
         <translation>Mřížka</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="520"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="463"/>
         <source>All Grids</source>
         <translation>Všechny mřížky</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="535"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="478"/>
         <source>Part Connections</source>
         <translation>Spojení dílů</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="546"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="489"/>
         <source>View Cube</source>
         <translation>Krychle pohledu</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="547"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="490"/>
         <source>Axis Icon</source>
         <translation>Ikona osy</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="552"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="495"/>
         <source>Mesh Detail Control</source>
         <translation>Řízení detailu sítě</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="854"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="797"/>
         <source>Close this model tab.</source>
         <translation>Zavřít záložku tohoto modelu.</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="855"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="798"/>
         <source>Close Model Tab</source>
         <translation>Zavřít záložku modelu</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="856"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="799"/>
         <source>&lt;p&gt;&lt;b&gt;Close Model Tab&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Close this tab. The model stays in the file; open it again from the Models menu.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Zavřít záložku modelu&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Zavře tuto záložku. Model zůstane v souboru; otevřete jej znovu z nabídky Modely.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="522"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="465"/>
         <source>Base Grid</source>
         <translation>Základní mřížka</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="523"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="466"/>
         <source>XZ Height Grid</source>
         <translation>Výšková mřížka XZ</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="524"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="467"/>
         <source>YZ Height Grid</source>
         <translation>Výšková mřížka YZ</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="525"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="468"/>
         <source>Height Grids Behind Model</source>
         <translation>Výškové mřížky za modelem</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="527"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="470"/>
         <source>X Axis Line</source>
         <translation>Čára osy X</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="528"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="471"/>
         <source>Y Axis Line</source>
         <translation>Čára osy Y</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="529"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="472"/>
         <source>Z Axis Line</source>
         <translation>Čára osy Z</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="511"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="454"/>
         <source>Fade Previous Steps</source>
         <translation>Zeslabit předchozí kroky</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="262"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="205"/>
         <source>Rotation</source>
         <translation>Rotace</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="265"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="208"/>
         <source>X</source>
         <translation>X</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="265"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="208"/>
         <source>Y</source>
         <translation>Y</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="265"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="208"/>
         <source>Z</source>
         <translation>Z</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="274"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="217"/>
         <source>°</source>
         <translation>°</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="534"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="477"/>
         <source>Insert First Part at Origin</source>
         <translation>Vložit první díl do počátku</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="200"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="199"/>
         <source>&lt;p&gt;&lt;b&gt;Preview&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Inspect a part or model without placing it in the model. Double-click a part in the Parts dock to preview it. Lock Preview keeps the current preview when the source selection changes; unlock it to allow updates.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Náhled&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Prohlédněte si díl nebo model, aniž byste jej vložili do modelu. Dvojitým kliknutím na díl v panelu Díly zobrazíte náhled. Zamknutí náhledu ponechá aktuální náhled, když se změní zdrojový výběr; odemkněte jej, aby se mohl aktualizovat.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="669"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="668"/>
         <source>Found through BrickLink number %1</source>
         <translation>Nalezeno podle čísla BrickLink %1</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="677"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="676"/>
         <source>Marked as an alias in the parts library.</source>
         <translation>Označeno jako alias v knihovně dílů.</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="678"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="677"/>
         <source>The part the alias stands for</source>
         <translation>Díl, který alias zastupuje</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="683"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="682"/>
         <source>Marked as moved in the parts library.</source>
         <translation>Označeno jako přesunuté v knihovně dílů.</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="684"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="683"/>
         <source>The part it moved to</source>
         <translation>Díl, na který byl přesunut</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="968"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="967"/>
         <source>Export POV-Ray</source>
         <translation>Exportovat POV-Ray</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1053"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1052"/>
         <source>Print</source>
         <translation>Tisk</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1053"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1052"/>
         <source>Could not start the print job.</source>
         <translation>Tiskovou úlohu se nepodařilo spustit.</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1086"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1085"/>
         <source>Preview...</source>
         <translation>Náhled...</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1322"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1321"/>
         <source>Insert Color</source>
         <translation>Barva vkládání</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1324"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1323"/>
         <source>Current Color</source>
         <translation>Aktuální barva</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1325"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1324"/>
         <source>Selected Part Color</source>
         <translation>Barva vybraného dílu</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1326"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1325"/>
         <source>Last Inserted Part Color</source>
         <translation>Barva naposledy vloženého dílu</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1328"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1327"/>
         <source>Lock Parts Color</source>
         <translation>Zamknout barvu dílů</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1372"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1371"/>
         <source>Custom Rotation Snap</source>
         <translation>Vlastní přichycení otáčení</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1380"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1379"/>
         <source>Snap Angle</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1387"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1386"/>
         <source>Snap angle in degrees</source>
         <translation>Úhel přichycení ve stupních</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1405"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1404"/>
         <source>Custom (%1 Degrees)...</source>
         <translation>Vlastní (%1 stupňů)...</translation>
     </message>
@@ -21031,7 +21132,7 @@ Vybrat, kam jej uložit, a stáhnout nejnovější %3 nyní?</translation>
         <translation>Soubor byl změněn</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="960"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="959"/>
         <source>Export HTML</source>
         <translation>Export HTML</translation>
     </message>
@@ -21041,7 +21142,7 @@ Vybrat, kam jej uložit, a stáhnout nejnovější %3 nyní?</translation>
         <translation type="obsolete">POV-Ray Export</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1179"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1178"/>
         <source>Nothing to select.</source>
         <translation>Nic na výběr.</translation>
     </message>
@@ -21265,84 +21366,84 @@ Vybrat, kam jej uložit, a stáhnout nejnovější %3 nyní?</translation>
         <translation>Chcete uložit změny v &apos;%1&apos;?</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="146"/>
-        <location filename="../../source/interface/window/sw_window_main.h" line="152"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="147"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="153"/>
         <source>0</source>
         <translation>0</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="146"/>
-        <location filename="../../source/interface/window/sw_window_main.h" line="152"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="147"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="153"/>
         <source>1/20S</source>
         <translation>1/20V</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="146"/>
-        <location filename="../../source/interface/window/sw_window_main.h" line="152"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="147"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="153"/>
         <source>1/4S</source>
         <translation>1/4V</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="146"/>
-        <location filename="../../source/interface/window/sw_window_main.h" line="152"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="147"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="153"/>
         <source>1F</source>
         <translation>1D</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="146"/>
-        <location filename="../../source/interface/window/sw_window_main.h" line="152"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="147"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="153"/>
         <source>1/2S</source>
         <translation>1/2V</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="146"/>
-        <location filename="../../source/interface/window/sw_window_main.h" line="152"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="147"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="153"/>
         <source>1S</source>
         <translation>1V</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="146"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="147"/>
         <source>2S</source>
         <translation>2V</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="146"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="147"/>
         <source>3S</source>
         <translation>3V</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="146"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="147"/>
         <source>4S</source>
         <translation>4V</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="146"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="147"/>
         <source>8S</source>
         <translation>8V</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="147"/>
-        <location filename="../../source/interface/window/sw_window_main.h" line="153"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="148"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="154"/>
         <source>None</source>
         <translation>Žádné</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="152"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="153"/>
         <source>1B</source>
         <translation>1K</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="152"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="153"/>
         <source>2B</source>
         <translation>2K</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="152"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="153"/>
         <source>4B</source>
         <translation>4K</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="152"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="153"/>
         <source>8B</source>
         <translation>8K</translation>
     </message>
@@ -24224,7 +24325,7 @@ Hmotnost: %1</translation>
         <translation type="vanished">Nakreslete cvočky</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1741"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1790"/>
         <source>studs</source>
         <translatorcomment>TODO</translatorcomment>
         <translation>cvočky</translation>
@@ -25214,6 +25315,7 @@ Nepodporované grafické karty používají odstín obličeje a barevné okraje.
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="28"/>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences_context.cpp" line="298"/>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences_context.cpp" line="311"/>
         <source>Name</source>
@@ -25574,7 +25676,7 @@ Nepodporované grafické karty používají odstín obličeje a barevné okraje.
         <translation type="vanished">Všechny soubory (*.*)</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1376"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1400"/>
         <source>Select POV-Ray Executable</source>
         <translation>Vyberte spustitelný soubor POV-Ray</translation>
     </message>
@@ -25583,17 +25685,17 @@ Nepodporované grafické karty používají odstín obličeje a barevné okraje.
         <translation type="vanished">Otevřete složku LGEO</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1416"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1465"/>
         <source>Reset Colors</source>
         <translation>Obnovit barvy</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1416"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1465"/>
         <source>Would you like to also reset the interface colors to match the color theme?</source>
         <translation>Chcete také resetovat barvy rozhraní tak, aby odpovídaly barevnému motivu?</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1430"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1479"/>
         <source>Select Background Color</source>
         <translation>Vybrat barvu pozadí</translation>
     </message>
@@ -25612,7 +25714,7 @@ Nepodporované grafické karty používají odstín obličeje a barevné okraje.
         <translation type="vanished">Vybrat barvu os</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="945"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="963"/>
         <source>&apos;%1&apos; did not run as Blender, so Blender rendering stays unavailable.
 
 %2</source>
@@ -25621,42 +25723,42 @@ Nepodporované grafické karty používají odstín obličeje a barevné okraje.
 %2</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1111"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1135"/>
         <source>Select Parts Library</source>
         <translation>Vybrat knihovnu dílů</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1127"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1151"/>
         <source>Select Unofficial Library Archive</source>
         <translation>Vybrat archiv neoficiální knihovny</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1135"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1159"/>
         <source>Select Part Connections Folder</source>
         <translation>Vybrat složku připojení dílů</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1300"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1324"/>
         <source>Choose Minifigure Builder Settings</source>
         <translation>Vybrat nastavení tvůrce minifigurek</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1313"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1337"/>
         <source>Save Minifigure Builder Settings</source>
         <translation>Uložit nastavení tvůrce minifigurek</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1330"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1354"/>
         <source>Saved the latest minifigure builder settings to &apos;%1&apos;.</source>
         <translation>Poslední nastavení tvůrce minifigurek bylo uloženo do &apos;%1&apos;.</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1335"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1359"/>
         <source>Select BrickLink Mapping File</source>
         <translation>Vybrat mapovací soubor BrickLink</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1111"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1135"/>
         <source>Parts Library Files (*.zip *.bin LDConfig.ldr ldconfig.ldr);;All Files (*)</source>
         <translation>Soubory knihovny dílů (*.zip *.bin LDConfig.ldr ldconfig.ldr);;Všechny soubory (*)</translation>
     </message>
@@ -25669,296 +25771,302 @@ Nepodporované grafické karty používají odstín obličeje a barevné okraje.
         </translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="643"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="645"/>
         <source>plates</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="659"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="662"/>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="10"/>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="13"/>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="32"/>
         <source>s</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="752"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="770"/>
         <source>px</source>
         <translation type="unfinished">px</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1127"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1151"/>
         <source>Supported Archives (*.zip);;All Files (*)</source>
         <translation>Podporované archivy (*.zip);;Všechny soubory (*)</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1147"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1171"/>
         <source>Downloading the LDCad shadow library...</source>
         <translation>Stahování stínové knihovny LDCad...</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1154"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1178"/>
         <source>Could not download the LDCad shadow library from %1.</source>
         <translation>Stínovou knihovnu LDCad se nepodařilo stáhnout z %1.</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1300"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1313"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1324"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1337"/>
         <source>Settings Files (*.ini);;All Files (*)</source>
         <translation>Soubory nastavení (*.ini);;Všechny soubory (*)</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1335"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1359"/>
         <source>Mapping Files (*.txt *.json);;All Files (*)</source>
         <translation>Mapovací soubory (*.txt *.json);;Všechny soubory (*)</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1371"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1385"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1395"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1409"/>
         <source>Executable Files (*.exe);;All Files (*)</source>
         <translation>Spustitelné soubory (*.exe);;Všechny soubory (*)</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1373"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1387"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1397"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1411"/>
         <source>All Files (*)</source>
         <translation>Všechny soubory (*)</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1390"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1414"/>
         <source>Select Blender Executable</source>
         <translation>Vybrat spustitelný soubor Blender</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1398"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1422"/>
         <source>Select LGEO Folder</source>
         <translation>Vybrat složku LGEO</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1406"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1447"/>
+        <source>Select Turntable Folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1455"/>
         <source>Select Instructions Template</source>
         <translation>Vybrat šablonu návodu</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1406"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1455"/>
         <source>LDraw Files (*.ldr *.dat *.mpd);;All Files (*)</source>
         <translation>Soubory LDraw (*.ldr *.dat *.mpd);;Všechny soubory (*)</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1435"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1484"/>
         <source>Select Text Color</source>
         <translation>Vyberte barvu textu</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1440"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1489"/>
         <source>Select Connection Points Color</source>
         <translation>Vybrat barvu bodů spojení</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1446"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1495"/>
         <source>Select Vector Connection Color</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1452"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1501"/>
         <source>Select Text Halo Color</source>
         <translation>Vyberte barvu svatozáře textu</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1458"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1507"/>
         <source>Select Marquee Border Color</source>
         <translation>Vyberte barvu ohraničení výběrového obdélníku</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1463"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1512"/>
         <source>Select Marquee Fill Color</source>
         <translation>Vyberte barvu výplně výběrového obdélníku</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1469"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1518"/>
         <source>Select Overlay Color</source>
         <translation>Vybrat barvu překryvu</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1474"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1523"/>
         <source>Select Explode Lines Color</source>
         <translation>Vybrat barvu čar rozložení</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1480"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1529"/>
         <source>Select Axis Icon Outline Color</source>
         <translation>Vybrat barvu obrysu ikony os</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1486"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1535"/>
         <source>Select Cutaway Shade Color</source>
         <translation>Vybrat barvu stínu řezu</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1492"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1541"/>
         <source>Select Element Margin Color</source>
         <translation>Vybrat barvu okraje prvku</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1498"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1547"/>
         <source>Select Element Padding Color</source>
         <translation>Vybrat barvu odsazení prvku</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1504"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1553"/>
         <source>Select Element Anchor Color</source>
         <translation>Vybrat barvu kotvy prvku</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1510"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1559"/>
         <source>Select Ruler Pointer Color</source>
         <translation>Vybrat barvu ukazatele pravítka</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1516"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1565"/>
         <source>Select Boundary Edge Color</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1522"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1571"/>
         <source>Select Boundary Border Color</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1528"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1577"/>
         <source>Select Layout Area Color</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1534"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1583"/>
         <source>Select Active View Color</source>
         <translation>Vybrat barvu aktivního pohledu</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1539"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1588"/>
         <source>Select Inactive View Color</source>
         <translation>Vyberte barvu neaktivního pohledu</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1544"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1593"/>
         <source>Select Fade Color</source>
         <translation>Vybrat barvu zeslabení</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1550"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1599"/>
         <source>Select Edit Fade Color</source>
         <translation>Vybrat barvu zeslabení úprav</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1556"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1605"/>
         <source>Select Joint Fade Color</source>
         <translation>Vybrat barvu zeslabení kloubů</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1562"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1611"/>
         <source>Select Hover Outline Color</source>
         <translation>Vybrat barvu obrysu při najetí</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1567"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1616"/>
         <source>Select Highlight Color</source>
         <translation>Vybrat barvu zvýraznění</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1573"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1622"/>
         <source>Select Grid Stud Color</source>
         <translatorcomment>TODO</translatorcomment>
         <translation>Vybrat barvu výstupků mřížky</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1579"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1628"/>
         <source>Select Grid Line Color</source>
         <translatorcomment>TODO</translatorcomment>
         <translation>Vybrat barvu čar mřížky</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1584"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1633"/>
         <source>Select View Cube Color</source>
         <translatorcomment>TODO</translatorcomment>
         <translation>Vybrat barvu krychle pohledu</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1589"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1638"/>
         <source>Select View Cube Text Color</source>
         <translatorcomment>TODO</translatorcomment>
         <translation>Vybrat barvu textu krychle pohledu</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1594"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1643"/>
         <source>Select View Cube Highlight Color</source>
         <translatorcomment>TODO</translatorcomment>
         <translation>Vybrat barvu zvýraznění krychle pohledu</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1599"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1648"/>
         <source>Select X Axis Color</source>
         <translation>Vybrat barvu osy X</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1604"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1653"/>
         <source>Select Y Axis Color</source>
         <translation>Vybrat barvu osy Y</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1609"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1658"/>
         <source>Select Z Axis Color</source>
         <translation>Vybrat barvu osy Z</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1629"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1678"/>
         <source>Select Object Selected Color</source>
         <translation>Vyberte barvu vybraného objektu</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1634"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1683"/>
         <source>Select Object Focused Color</source>
         <translation>Vyberte barvu zaostřeného objektu</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1639"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1688"/>
         <source>Select Object Deactivated Color</source>
         <translation>Vybrat barvu deaktivovaného objektu</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1645"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1694"/>
         <source>Select Camera Color</source>
         <translation>Vyberte barvu kamery</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1650"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1699"/>
         <source>Select Light Color</source>
         <translation>Vyberte barvu světla</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1655"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1704"/>
         <source>Select Control Point Color</source>
         <translation>Vyberte barvu kontrolního bodu</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1661"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1710"/>
         <source>Select Control Point Focused Color</source>
         <translation>Vyberte barvu zaostřeného kontrolního bodu</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1667"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1716"/>
         <source>Select Control Point Seated Color</source>
         <translation>Vybrat barvu usazeného kontrolního bodu</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1673"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1722"/>
         <source>Select Flex Path Spread Handle Color</source>
         <translation>Vybrat barvu úchytu rozevření ohebné dráhy</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1679"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1728"/>
         <source>Select Flex Path Color</source>
         <translation>Vybrat barvu ohebné dráhy</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1685"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1734"/>
         <source>Select Flex Path Out of Reach Color</source>
         <translation>Vybrat barvu ohebné dráhy mimo dosah</translation>
     </message>
@@ -26379,12 +26487,12 @@ Nepodporované grafické karty používají odstín obličeje a barevné okraje.
         <translation>Přepsat zkratky</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="693"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="711"/>
         <source>Default Lights is unavailable. Flat shading is used instead.</source>
         <translation>Výchozí osvětlení není k dispozici. Místo toho se používá ploché stínování.</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="720"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="738"/>
         <source>View cube rendering is unavailable.</source>
         <translation>Vykreslení krychle pohledu není k dispozici.</translation>
     </message>
@@ -26610,7 +26718,7 @@ Nepodporované grafické karty používají odstín obličeje a barevné okraje.
         <translation>Styl zvýraznění</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="742"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="760"/>
         <source>Outline rendering is unavailable; the Tint and Edges style will be used.</source>
         <translation>Vykreslování obrysů není dostupné, použije se styl Odstín a hrany.</translation>
     </message>
@@ -27239,7 +27347,7 @@ Nepodporované grafické karty používají odstín obličeje a barevné okraje.
         <translation>Barva záporné osy X</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1614"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1663"/>
         <source>Select Negative X Axis Color</source>
         <translation>Vybrat barvu záporné osy X</translation>
     </message>
@@ -27254,7 +27362,7 @@ Nepodporované grafické karty používají odstín obličeje a barevné okraje.
         <translation>Barva záporné osy Y</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1619"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1668"/>
         <source>Select Negative Y Axis Color</source>
         <translation>Vybrat barvu záporné osy Y</translation>
     </message>
@@ -27269,7 +27377,7 @@ Nepodporované grafické karty používají odstín obličeje a barevné okraje.
         <translation>Barva záporné osy Z</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1624"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1673"/>
         <source>Select Negative Z Axis Color</source>
         <translation>Vybrat barvu záporné osy Z</translation>
     </message>
@@ -27314,8 +27422,8 @@ Nepodporované grafické karty používají odstín obličeje a barevné okraje.
         <translation>Kreslí záporné poloviny čar os barvami záporných os, přičemž čára Z sahá pod základní mřížku.</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="624"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1786"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="626"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1835"/>
         <source>%1 ldu</source>
         <translation>%1 ldu</translation>
     </message>
@@ -27460,19 +27568,59 @@ Nepodporované grafické karty používají odstín obličeje a barevné okraje.
         <translation>Osa otáčení otáčivého stolu</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="18"/>
         <source>X Axis</source>
         <translation>Osa X</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="18"/>
         <source>Y Axis</source>
         <translation>Osa Y</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="18"/>
         <source>Z Axis</source>
         <translation>Osa Z</translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="23"/>
+        <source>Top Folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="23"/>
+        <source>All Folders</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="28"/>
+        <source>Random</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="37"/>
+        <source>Primary Screen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="37"/>
+        <source>All Screens</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="42"/>
+        <source>Same Model</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="42"/>
+        <source>Different Models</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="46"/>
+        <source>fps</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
@@ -27716,7 +27864,7 @@ Nepodporované grafické karty používají odstín obličeje a barevné okraje.
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1176"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1200"/>
         <source>Update</source>
         <translation>Aktualizovat</translation>
     </message>
@@ -27787,7 +27935,7 @@ Nepodporované grafické karty používají odstín obličeje a barevné okraje.
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1308"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1332"/>
         <source>Update Minifigure Builder Settings</source>
         <translation>Aktualizovat nastavení tvůrce minifigurek</translation>
     </message>
@@ -27868,7 +28016,7 @@ Nepodporované grafické karty používají odstín obličeje a barevné okraje.
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="945"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="963"/>
         <source>Blender Executable</source>
         <translation>Spustitelný soubor Blender</translation>
     </message>
@@ -28331,7 +28479,7 @@ Nepodporované grafické karty používají odstín obličeje a barevné okraje.
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1144"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1168"/>
         <source>Download Part Connections</source>
         <translation>Stáhnout spojení dílů</translation>
     </message>
@@ -28342,7 +28490,7 @@ Nepodporované grafické karty používají odstín obličeje a barevné okraje.
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1176"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1200"/>
         <source>Download</source>
         <translation>Stáhnout</translation>
     </message>
@@ -28608,6 +28756,126 @@ Nepodporované grafické karty používají odstín obličeje a barevné okraje.
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
         <source>Front Only</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>&lt;p&gt;&lt;b&gt;Turntable&lt;/b&gt;&lt;/p&gt;&lt;p&gt;After the idle duration without input the model turns full screen until any input. With a folder set, the turntable shows the models of that folder instead of the open model, at random or by name, changing to the next one after the change time, on the primary screen or on every screen with the same or a different model each.&lt;/p&gt;&lt;p&gt;The same settings apply to the studworx --turntable command line option, which shows the turntable on its own, for example as a screen saver.&lt;/p&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Choose a folder of models the turntable shows instead of the open model, or leave it empty for the open model.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Folder</source>
+        <translation type="unfinished">Složka</translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Turntable Folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Open Model</source>
+        <translation type="unfinished">Otevřít model</translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Choose the folder of models the turntable shows.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Choose whether the turntable reads the models of the folder only, or of its subfolders too.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Folders</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Turntable Folders</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Choose whether the turntable shows the models at random, every model once before any repeats, or by name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Order</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Turntable Order</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Choose how long each model shows before the next one, or keep the first model.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Change</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Turntable Change</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Choose whether the turntable fills the primary screen only, or every screen.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Screens</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Turntable Screens</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Choose whether every screen shows the same model, or a different one each.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Models</source>
+        <translation type="unfinished">Modely</translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Turntable Models</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Choose how many frames a second the model turns at, fewer use less graphics power.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Frame Rate</source>
+        <translation type="unfinished">Snímková frekvence</translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Turntable Frame Rate</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

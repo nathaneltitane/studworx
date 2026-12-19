@@ -1,5 +1,6 @@
 #include "sw_global.h"
 #include "sw_application.h"
+#include "sw_turntable_properties.h"
 #include "sw_connectivity.h"
 #include "sw_dialog_preferences.h"
 
@@ -17,9 +18,7 @@ void swPreferences::LoadDefaults()
 	mEndStepViews = swGetProfileInteger(SW_PROFILE_END_STEP_VIEWS);
 	mProjectionScope = static_cast<swProjectionScope>(qBound(0, swGetProfileInteger(SW_PROFILE_PROJECTION_SCOPE), static_cast<int>(swProjectionScope::AllViews)));
 	mCutawaySize = swGetProfileInteger(SW_PROFILE_CUTAWAY_SIZE);
-	mTurntableIdleDuration = swGetProfileInteger(SW_PROFILE_TURNTABLE_IDLE_DURATION);
-	mTurntableTurnTime = swGetProfileInteger(SW_PROFILE_TURNTABLE_TURN_TIME);
-	mTurntableAxis = static_cast<swTurntableAxis>(qBound(0, swGetProfileInteger(SW_PROFILE_TURNTABLE_AXIS), static_cast<int>(swTurntableAxis::Z)));
+	swLoadTurntablePreferences(*this);
 	mAxisIconLocation = swGetProfileAxisIconLocation();
 	mAxisIconSize = swSnapSize(swGetProfileInteger(SW_PROFILE_AXIS_ICON_SIZE), SW_AXIS_ICON_SIZES);
 	mAxisIconLabels = swGetProfileInteger(SW_PROFILE_AXIS_ICON_LABELS);
@@ -156,9 +155,7 @@ void swPreferences::SaveDefaults()
 	swSetProfileInteger(SW_PROFILE_END_STEP_VIEWS, mEndStepViews);
 	swSetProfileInteger(SW_PROFILE_PROJECTION_SCOPE, static_cast<int>(mProjectionScope));
 	swSetProfileInteger(SW_PROFILE_CUTAWAY_SIZE, mCutawaySize);
-	swSetProfileInteger(SW_PROFILE_TURNTABLE_IDLE_DURATION, mTurntableIdleDuration);
-	swSetProfileInteger(SW_PROFILE_TURNTABLE_TURN_TIME, mTurntableTurnTime);
-	swSetProfileInteger(SW_PROFILE_TURNTABLE_AXIS, static_cast<int>(mTurntableAxis));
+	swSaveTurntablePreferences(*this);
 	swSetProfileAxisIconLocation(mAxisIconLocation);
 	swSetProfileInteger(SW_PROFILE_AXIS_ICON_SIZE, mAxisIconSize);
 	swSetProfileInteger(SW_PROFILE_AXIS_ICON_LABELS, mAxisIconLabels);

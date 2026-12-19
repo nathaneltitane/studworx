@@ -5,6 +5,7 @@
 #include "sw_project.h"
 #include "sw_object_part.h"
 #include "sw_window_main.h"
+#include "sw_window_turntable.h"
 #include "sw_dialog_preferences.h"
 #include "sw_widget_selection_part.h"
 #include "sw_object_camera.h"
@@ -359,7 +360,7 @@ swStartupMode swApplication::Initialize(const QList<QPair<QString, bool>>& Libra
 
 	bool OutputFailed = false;
 
-	if (!SaveAndExit)
+	if (!SaveAndExit && !Options.Turntable.mEnabled)
 	{
 		UpdateStyle();
 
@@ -428,6 +429,36 @@ swStartupMode swApplication::Initialize(const QList<QPair<QString, bool>>& Libra
 	{
 		StdErr << tr("Could not find a shadow library in '%1'.").arg(ShadowLibraryPath) << "\n";
 		StdErr.flush();
+	}
+
+	// a turntable run shows its models full screen until any input, without the main window
+
+	if (Options.Turntable.mEnabled)
+	{
+		swPreferences TurntablePreferences = mPreferences;
+		swApplyTurntableOptions(TurntablePreferences, Options.Turntable);
+
+		mTurntable = new swTurntable();
+
+		connect(mTurntable, &swTurntable::Finished, this, &QCoreApplication::quit, Qt::QueuedConnection);
+		connect(mTurntable, &swTurntable::ModelShown, this, [](const QString& FileName)
+		{
+			QTextStream TurntableOut(stdout, QIODevice::WriteOnly);
+			TurntableOut << tr("Showing '%1'.\n").arg(FileName);
+			TurntableOut.flush();
+
+			// a pipe buffers until exit, and the turntable only ends when stopped
+
+			fflush(stdout);
+		});
+
+		if (!mTurntable->Start(TurntablePreferences, nullptr, nullptr, true))
+		{
+			StdErr << tr("No model in '%1' could be shown.\n").arg(TurntablePreferences.mTurntableFolder);
+			return swStartupMode::Error;
+		}
+
+		return swStartupMode::ShowWindow;
 	}
 
 	if (!SaveAndExit)
@@ -1139,6 +1170,13 @@ swStartupMode swApplication::Initialize(const QList<QPair<QString, bool>>& Libra
 
 void swApplication::Shutdown()
 {
+	// turntable windows and the ones waiting to close go before the library they draw
+
+	delete mTurntable;
+	mTurntable = nullptr;
+
+	QCoreApplication::sendPostedEvents(nullptr, QEvent::DeferredDelete);
+
 	delete gMainWindow;
 	gMainWindow = nullptr;
 

@@ -29,6 +29,17 @@ that translucent pixels keep their color and opaque images keep the background
 (rendered offscreen, or on the running display with `SW_TEST_NATIVE_DISPLAY=1`).
 A long bar saved with `--camera-orbit` from the side and from the end must stay
 centered and keep its height, where `--camera-angles` zooms in on the end.
+The turntable folder source must list every model type the open dialog lists in
+natural name order, read subfolders only with all folders, wrap around in name
+order, show every model once before any repeats in random order without starting
+a round with the model just shown, and never pick a skipped file again. With
+`SW_TEST_BINARY` set, the turntable options must refuse unknown and out of range
+values, settings without `--turntable`, a missing path and exports in the same run,
+the help must list every turntable option, and `--turntable` on a folder must show
+its models in name order every second, skipping an empty file, and fail on a folder
+with no model to show.
+Keyboard shortcuts imported for the Poses and Joints panels must export again on
+the same panels.
 It also exports a box hiding a smaller box to KMZ, to check the archive entries,
 the model named after the archive with spaces as underscores, fixed dates, and
 that `--kmz-geometry visible` drops the hidden box while `--kmz-geometry all` keeps it.

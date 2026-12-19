@@ -32,6 +32,7 @@
 #include "sw_widget_preview.h"
 #include "sw_model_history.h"
 #include "sw_widget_spinner.h"
+#include "sw_window_turntable.h"
 
 #if SW_ENABLE_GAMEPAD
 #include <QtGamepad/QGamepad>
@@ -44,102 +45,44 @@ void swMainWindow::RestartIdleTimer()
 {
 	const int IdleTime = swGetPreferences().mTurntableIdleDuration;
 
-	if (IdleTime > 0 && !mTurntableWidget && QApplication::applicationState() == Qt::ApplicationActive)
+	if (IdleTime > 0 && mTurntable && !mTurntable->IsActive() && QApplication::applicationState() == Qt::ApplicationActive)
 		mIdleTimer.start(IdleTime * 1000);
 	else
 		mIdleTimer.stop();
 }
 
-// use to show the turntable
+// use to show the turntable, the models of the turntable folder or the open model from the active view side
 void swMainWindow::StartTurntable()
 {
 	swModel* Model = GetCurrentTabModel();
 	swView* ActiveView = GetActiveView();
 	swVector3 Min, Max;
+	const bool FolderSet = !swGetPreferences().mTurntableFolder.isEmpty();
 
-	if (mTurntableWidget || !Model || !ActiveView || QApplication::activeModalWidget() || QApplication::activePopupWidget() || QApplication::mouseButtons() != Qt::NoButton || !Model->GetVisiblePartsBoundingBox(Min, Max))
+	if (mTurntable->IsActive() || (!FolderSet && (!Model || !ActiveView || !Model->GetVisiblePartsBoundingBox(Min, Max))) || QApplication::activeModalWidget() || QApplication::activePopupWidget() || QApplication::mouseButtons() != Qt::NoButton)
 	{
 		RestartIdleTimer();
 		return;
 	}
 
-	mTurntableCenter = (Min + Max) * 0.5f;
-	mTurntableRadius = qMax(swLength(Max - Min) * 0.5f, 10.0f);
-
-	// axes in x y z order
-	const swVector3 Axes[3] = { swVector3(1.0f, 0.0f, 0.0f), swVector3(0.0f, 1.0f, 0.0f), swVector3(0.0f, 0.0f, 1.0f) };
-	const int AxisIndex = static_cast<int>(swGetPreferences().mTurntableAxis);
-	mTurntableAxis = Axes[AxisIndex];
-	mTurntableSide = Axes[(AxisIndex + 1) % 3];
-	mTurntableFront = Axes[(AxisIndex + 2) % 3];
-
-	// start from the active view side
-	const swVector3 Direction = ActiveView->GetCamera()->GetSectionPosition(SW_CAMERA_SECTION_POSITION) - mTurntableCenter;
-	mTurntableStartAngle = atan2f(swDot(Direction, mTurntableFront), swDot(Direction, mTurntableSide));
-
-	swView* View = new swView(swViewType::Turntable, Model);
-	View->SetCamera(View->GetCamera(), true);
-	View->GetCamera()->SetProjection(swCameraProjection::Perspective);
-
-	mTurntableWidget = new swViewWidget(nullptr, View);
-	mTurntableWidget->setWindowFlags(Qt::Window | Qt::FramelessWindowHint | Qt::WindowStaysOnTopHint);
-	mTurntableWidget->setCursor(Qt::BlankCursor);
-	mTurntableWidget->setGeometry(screen()->geometry());
-
 	mIdleCursorPosition = QCursor::pos();
-	mTurntableClock.start();
-	UpdateTurntable();
 
-	mTurntableWidget->showFullScreen();
-	mTurntableTimer.start(16);
+	if (!mTurntable->Start(swGetPreferences(), Model, ActiveView ? ActiveView->GetCamera() : nullptr, false))
+		RestartIdleTimer();
 }
 
 // use to close the turntable
 bool swMainWindow::StopTurntable()
 {
-	if (!mTurntableWidget)
+	if (!mTurntable->IsActive())
 		return false;
 
-	mTurntableTimer.stop();
-
-	// input may still reach the turntable
-	mTurntableWidget->hide();
-	mTurntableWidget->deleteLater();
-	mTurntableWidget = nullptr;
+	mTurntable->Stop();
 
 	activateWindow();
 	RestartIdleTimer();
 
 	return true;
-}
-
-// use to turn the turntable camera
-void swMainWindow::UpdateTurntable()
-{
-	if (!mTurntableWidget)
-		return;
-
-	swView* View = mTurntableWidget->GetView();
-	swCamera* Camera = View->GetCamera();
-
-	// fit bounds in the narrower field
-	const float Aspect = static_cast<float>(qMax(mTurntableWidget->width(), 1)) / qMax(mTurntableWidget->height(), 1);
-	const float HalfHeight = Camera->m_fovy * 0.5f * SW_DEGREES_TO_RADIANS;
-	const float HalfField = qMin(HalfHeight, atanf(tanf(HalfHeight) * Aspect));
-	const float Distance = mTurntableRadius / sinf(HalfField);
-
-	const float Turn = mTurntableClock.elapsed() / 1000.0f / qMax(swGetPreferences().mTurntableTurnTime, 1);
-	const float Angle = mTurntableStartAngle + Turn * 2.0f * SW_PI;
-	const float Latitude = 25.0f * SW_DEGREES_TO_RADIANS;
-	const swVector3 Radial = mTurntableSide * cosf(Angle) + mTurntableFront * sinf(Angle);
-	const swVector3 Position = mTurntableCenter + (Radial * cosf(Latitude) + mTurntableAxis * sinf(Latitude)) * Distance;
-
-	// z stays upright
-	const swVector3 Up = mTurntableAxis.z > 0.0f ? mTurntableAxis : swCross(mTurntableAxis, Radial);
-
-	Camera->m_zFar = qMax(Camera->m_zFar, Distance + mTurntableRadius * 2.0f);
-	Camera->SetViewpoint(Position, mTurntableCenter, Up);
-	View->Redraw();
 }
 
 void swMainWindow::SetShadingMode(swShadingMode ShadingMode)

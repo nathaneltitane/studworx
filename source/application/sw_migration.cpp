@@ -76,9 +76,10 @@ static void swMigrateEarlierSettings()
 // short minifig names not yet spelled out
 static const QRegularExpression swMinifigureShortName(QStringLiteral("Minifig(?!ure)"));
 
+// view.toolbars.poses is the poses panel again, not an older joints panel name
 QString swRenameStoredName(QString Name)
 {
-	return Name.replace(QLatin1String("Edit.Tool.Pose"), QLatin1String("Edit.Tool.Joints")).replace(QLatin1String("View.Toolbars.Poses"), QLatin1String("View.Toolbars.Joints")).replace(QLatin1String("View.Toolbars.Timeline"), QLatin1String("View.Toolbars.Steps")).replace(QLatin1String("Pieces"), QLatin1String("Parts")).replace(QLatin1String("Piece"), QLatin1String("Part")).replace(QLatin1String("ViewSphere"), QLatin1String("ViewCube")).replace(swMinifigureShortName, QLatin1String("Minifigure"));
+	return Name.replace(QLatin1String("Edit.Tool.Pose"), QLatin1String("Edit.Tool.Joints")).replace(QLatin1String("View.Toolbars.Timeline"), QLatin1String("View.Toolbars.Steps")).replace(QLatin1String("Pieces"), QLatin1String("Parts")).replace(QLatin1String("Piece"), QLatin1String("Part")).replace(QLatin1String("ViewSphere"), QLatin1String("ViewCube")).replace(swMinifigureShortName, QLatin1String("Minifigure"));
 }
 
 static void swMigrateRenamedKeys()

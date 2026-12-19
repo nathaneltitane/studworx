@@ -10312,80 +10312,81 @@ Please visit https://github.com/nathaneltitane/studworx for information on how t
 Veja https://github.com/nathaneltitane/studworx para saber como descarragar e instalar uma biblioteca.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="71"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="96"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="119"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="142"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="152"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="175"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="200"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="73"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="98"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="121"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="144"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="154"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="177"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="202"/>
         <source>Not enough parameters for the &apos;%1&apos; option.
 </source>
         <translation>Parâmetros insuficientes para a opção &apos;%1&apos;.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="93"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="116"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="139"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="172"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="197"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="254"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="315"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="394"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="415"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="426"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="488"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="519"/>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="535"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="95"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="118"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="141"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="174"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="199"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="256"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="317"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="396"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="417"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="428"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="490"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="521"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="537"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="698"/>
         <source>Invalid parameter value specified for the &apos;%1&apos; option: &apos;%2&apos;.
 </source>
         <translation>Valor de parâmetro inválido especificado para a opção &apos;%1&apos;: &apos;%2&apos;.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="211"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="213"/>
         <source>The file &apos;%1&apos; is not readable.
 </source>
         <translation>O ficheiro &apos;%1&apos; não é legível.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="601"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="603"/>
         <source>  -i, --image [outfile.ext]: Save a picture in the format specified by ext and exit.
 </source>
         <translation>  -i, --image [outfile.ext]: Grava uma imagem no formato especificado por ext e sai.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="612"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="614"/>
         <source>  --camera-orbit &lt;latitude&gt; &lt;longitude&gt;: Set the camera angles in degrees around the model center, at a distance that fits the model from every angle.
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="615"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="617"/>
         <source>  --projection &lt;perspective|orthographic&gt;: Render images with a perspective or an orthographic projection.
 </source>
         <translation>  --projection &lt;perspective|orthographic&gt;: Renderiza as imagens com uma projeção em perspetiva ou ortográfica.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="616"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="618"/>
         <source>  --field-of-view &lt;degrees&gt;: Set the vertical field of view used to render images (&lt; 180).
 </source>
         <translation>  --field-of-view &lt;degrees&gt;: Define o campo de visão vertical usado para renderizar imagens (&lt; 180).
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="617"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="619"/>
         <source>  --clip-planes &lt;near&gt; &lt;far&gt;: Set the near and far clipping planes used to render images (1 &lt;= &lt;near&gt; &lt; &lt;far&gt;).
 </source>
         <translation>  --clip-planes &lt;near&gt; &lt;far&gt;: Define os planos de corte próximo e distante usados para renderizar imagens (1 &lt;= &lt;near&gt; &lt; &lt;far&gt;).
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="618"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="620"/>
         <source>
 Rendering:
 </source>
@@ -10394,35 +10395,35 @@ Renderização:
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="619"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="621"/>
         <source>  --shading &lt;mode&gt;: Select shading mode for rendering (default, flat, wireframe, full).
 </source>
         <translation>  --shading &lt;mode&gt;: Selecione o modo de sombreado para renderização (padrão, plano, wireframe, completo).
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="620"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="622"/>
         <source>  --lighting &lt;style&gt;: Select the lighting style of the default shading (studio, standard, matte, toon).
 </source>
         <translation>  --lighting &lt;style&gt;: Seleciona o estilo de iluminação do sombreado por omissão (studio, standard, matte, toon).
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="622"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="624"/>
         <source>  --antialiasing-samples &lt;samples&gt;: Anti-aliasing sample size (1, 2, 4, or 8).
 </source>
         <translation>  --antialiasing-samples &lt;samples&gt;: Tamanho da amostra de suavização (1, 2, 4 ou 8).
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="625"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="627"/>
         <source>  --fade-color &lt;#AARRGGBB&gt;: Rendering color for prior step parts.
 </source>
         <translation>  --fade-color &lt;#AARRGGBB&gt;: Cor de renderização das peças dos passos anteriores.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="629"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="631"/>
         <source>
 Studs and Edges:
 </source>
@@ -10431,84 +10432,84 @@ Pregos e Arestas:
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="631"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="633"/>
         <source>  --stud-cylinder-color &lt;#AARRGGBB&gt;: High contrast stud cylinder color.
 </source>
         <translation>  --stud-cylinder-color &lt;#AARRGGBB&gt;: Cor do cilindro dos pregos de alto contraste.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="632"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="634"/>
         <source>  --no-stud-cylinder-color: Disable high contrast stud cylinder color.
 </source>
         <translation>  --no-stud-cylinder-color: Desativa a cor do cilindro dos pregos de alto contraste.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="633"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="635"/>
         <source>  --edge-color &lt;#AARRGGBB&gt;: High contrast edge color.
 </source>
         <translation>  --edge-color &lt;#AARRGGBB&gt;: Cor das arestas de alto contraste.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="634"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="636"/>
         <source>  --no-edge-color: Disable high contrast edge color.
 </source>
         <translation>  --no-edge-color: Desativa a cor das arestas de alto contraste.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="635"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="637"/>
         <source>  --edge-color-black &lt;#AARRGGBB&gt;: High contrast edge color for black parts.
 </source>
         <translation>  --edge-color-black &lt;#AARRGGBB&gt;: Cor das arestas de alto contraste para peças pretas.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="636"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="638"/>
         <source>  --no-edge-color-black: Disable high contrast edge color for black parts.
 </source>
         <translation>  --no-edge-color-black: Desativa a cor das arestas de alto contraste para peças pretas.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="637"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="639"/>
         <source>  --edge-color-dark &lt;#AARRGGBB&gt;: High contrast edge color for dark color parts.
 </source>
         <translation>  --edge-color-dark &lt;#AARRGGBB&gt;: Cor das arestas de alto contraste para peças de cor escura.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="638"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="640"/>
         <source>  --no-edge-color-dark: Disable high contrast edge color for dark color parts.
 </source>
         <translation>  --no-edge-color-dark: Desativa a cor das arestas de alto contraste para peças de cor escura.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="639"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="641"/>
         <source>  --edge-color-automatic: Enable automatically adjusted edge colors.
 </source>
         <translation>  --edge-color-automatic: Ativa as cores de aresta ajustadas automaticamente.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="640"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="642"/>
         <source>  --edge-contrast &lt;contrast&gt;: Edge color contrast of automatic edge colors, between 0.0 and 1.0.
 </source>
         <translation>  --edge-contrast &lt;contrast&gt;: Contraste das cores de aresta automáticas, entre 0.0 e 1.0.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="641"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="643"/>
         <source>  --edge-light-dark &lt;value&gt;: Light/Dark color value of automatic edge colors, between 0.0 and 1.0.
 </source>
         <translation>  --edge-light-dark &lt;value&gt;: Valor claro/escuro das cores de aresta automáticas, entre 0.0 e 1.0.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="642"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="644"/>
         <source>
 Export:
 </source>
@@ -10517,120 +10518,151 @@ Exportação:
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="643"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="645"/>
         <source>  --flatten &lt;outfile.ldr&gt;: Replace every submodel at all depths with its parts and save the model, before any other export.
 </source>
         <translation>  --flatten &lt;outfile.ldr&gt;: Substitui todos os submodelos, a qualquer profundidade, pelas suas peças e grava o modelo, antes de qualquer outra exportação.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="644"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="646"/>
         <source>  --undo &lt;outfile.ldr&gt;: Undo every command line edit and save the model, to check that undo restores it.
 </source>
         <translation>  --undo &lt;outfile.ldr&gt;: Anula todas as edições da linha de comandos e grava o modelo, para verificar que anular o restaura.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="645"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="647"/>
         <source>  --resave &lt;outfile.ldr&gt;: Load the instruction settings and save the model, to check how older files load.
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="651"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="653"/>
         <source>  --export-csv [outfile.csv]: Export the list of parts used in CSV format.
 </source>
         <translation>  --export-csv [outfile.csv]: Exporta a lista de peças usadas em formato CSV.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="652"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="654"/>
         <source>  --export-bricklink [outfile.xml]: Export the list of parts used as a BrickLink XML wanted list, translated through the BrickLink mapping file set in the preferences.
 </source>
         <translation>  --export-bricklink [outfile.xml]: Exporta a lista de peças usadas como lista de desejos BrickLink em XML, traduzida através do ficheiro de mapeamento BrickLink definido nas preferências.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="657"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="659"/>
         <source>  --export-html [folder]: Create HTML instructions in a folder named after the model inside the folder.
 </source>
         <translation>  --export-html [folder]: Cria instruções HTML numa pasta com o nome do modelo dentro da pasta.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="658"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="660"/>
         <source>  --export-pdf [outfile.pdf]: Print the instruction pages to a PDF file on the page setup paper.
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="659"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="661"/>
         <source>  --export-pages [folder]: Save each instruction page as a PNG image at the page setup size, named after the model with its page number, beside the model or in the folder.
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="660"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="662"/>
         <source>  --export-povray [outfile.pov]: Export the model to POV-Ray format.
 </source>
         <translation>  --export-povray [outfile.pov]: Exporta o modelo para o formato POV-Ray.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="661"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="663"/>
         <source>  --render-povray [outfile.png]: Render the model with POV-Ray using the POV-Ray window settings, the picture width and height, and the transparent background.
 </source>
         <translation>  --render-povray [outfile.png]: Renderiza o modelo com o POV-Ray usando as definições da janela POV-Ray, a largura e altura da imagem e o fundo transparente.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="740"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="664"/>
+        <source>
+Turntable:
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="718"/>
+        <source>The &apos;%1&apos; option needs the &apos;%2&apos; option.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="725"/>
+        <source>The &apos;%1&apos; option cannot be combined with saving or exporting.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="730"/>
+        <source>The &apos;%1&apos; option needs a model or folder, or a turntable folder set in the preferences.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="735"/>
+        <source>The model or folder &apos;%1&apos; given to the &apos;%2&apos; option does not exist.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="795"/>
         <source>%1 is ignored when --camera is set.
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="750"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="805"/>
         <source>%1 is ignored when --viewpoint is set.
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="760"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="815"/>
         <source>--camera-position is ignored when %1 is set.
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="653"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="655"/>
         <source>  --bricklink-condition &lt;any|new|used&gt;: Condition wanted in BrickLink exports.
 </source>
         <translation>  --bricklink-condition &lt;any|new|used&gt;: Condição pretendida nas exportações BrickLink.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="654"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="656"/>
         <source>  --bricklink-wanted-list &lt;id|url&gt;: BrickLink wanted list the exported parts are added to, by number or by the address of its page.
 </source>
         <translation>  --bricklink-wanted-list &lt;id|url&gt;: Lista de desejos BrickLink à qual as peças exportadas são adicionadas, pelo número ou pelo endereço da sua página.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="655"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="657"/>
         <source>  --bricklink-notify: Ask BrickLink to notify new listings of the exported parts.
 </source>
         <translation>  --bricklink-notify: Pede ao BrickLink que notifique novas ofertas das peças exportadas.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="656"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="658"/>
         <source>  --bricklink-exceptions &lt;file&gt;: Comma or tab separated file of parts and the BrickLink numbers that replace their mapping in BrickLink exports.
 </source>
         <translation>  --bricklink-exceptions &lt;file&gt;: Ficheiro separado por vírgulas ou tabulações com peças e os números BrickLink que substituem o seu mapeamento nas exportações BrickLink.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="662"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="666"/>
         <source>
 Settings:
 </source>
@@ -10639,7 +10671,7 @@ Definições:
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="671"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="675"/>
         <source>
 Information:
 </source>
@@ -10648,21 +10680,21 @@ Informação:
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="686"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="741"/>
         <source>High contrast stud and edge color settings are ignored when --edge-color-automatic is set.
 </source>
         <translation>As definições de cor de pregos e arestas de alto contraste são ignoradas quando --edge-color-automatic está definido.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="737"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="792"/>
         <source>--projection is ignored when --camera is set.
 </source>
         <translation>--projection é ignorado quando --camera está definido.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="400"/>
+        <location filename="../../source/application/sw_application.cpp" line="401"/>
         <source>StudWorx could not find an LDraw parts library.
 
 Download one from %1 and pass it with --library.</source>
@@ -10671,12 +10703,12 @@ Download one from %1 and pass it with --library.</source>
 Transfira uma de %1 e indique-a com --library.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="633"/>
+        <location filename="../../source/application/sw_application.cpp" line="664"/>
         <source>The file &apos;%1&apos; has no parts to render.</source>
         <translation>O ficheiro &apos;%1&apos; não tem peças para renderizar.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="265"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="267"/>
         <source>Invalid parameter values specified for the &apos;%1&apos; option: limits are +/- 360.
 </source>
         <translation>Valores de parâmetro inválidos especificados para a opção &apos;%1&apos;: os limites são +/- 360.
@@ -10714,7 +10746,7 @@ Download the official library (about 140 MB) from library.ldraw.org into &apos;%
 Transferir a biblioteca oficial (cerca de 140 MB) de library.ldraw.org para &apos;%1&apos;?</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1305"/>
+        <location filename="../../source/application/sw_application.cpp" line="1343"/>
         <location filename="../../source/application/sw_application_library.cpp" line="102"/>
         <location filename="../../source/application/sw_application_library.cpp" line="118"/>
         <source>Could not open the parts library &apos;%1&apos;.</source>
@@ -10735,14 +10767,14 @@ Download one from %1 and set it under Preferences › Parts Library the next tim
 Transfira uma de %1 e defina-a em Preferências › Biblioteca de Peças da próxima vez que o StudWorx arrancar.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="328"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="330"/>
         <source>Invalid parameter values specified for the &apos;%1&apos; option: requirements are: 1 &lt;= &lt;near&gt; &lt; &lt;far&gt;.
 </source>
         <translation>Valores de parâmetro inválidos especificados para a opção &apos;%1&apos;: os requisitos são: 1 &lt;= &lt;near&gt; &lt; &lt;far&gt;.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="596"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="598"/>
         <source>
 Library:
 </source>
@@ -10751,14 +10783,14 @@ Biblioteca:
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="597"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="599"/>
         <source>  -l, --library &lt;path&gt;: Set the Parts Library location to path.
 </source>
         <translation>  -l, --library &lt;path&gt;: Define a localização da Biblioteca de Peças como path.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="600"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="602"/>
         <source>
 Pictures:
 </source>
@@ -10767,14 +10799,14 @@ Imagens:
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="603"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="605"/>
         <source>  --height &lt;height&gt;: Set the picture height.
 </source>
         <translation>  --height &lt;height&gt;: Define a altura da imagem.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="608"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="610"/>
         <source>
 Camera:
 </source>
@@ -10783,21 +10815,21 @@ Câmara:
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="609"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="611"/>
         <source>  -c, --camera &lt;camera name&gt;: Set the active camera.
 </source>
         <translation>  -c, --camera &lt;camera name&gt;: Defina a câmara ativa.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="610"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="612"/>
         <source>  --viewpoint &lt;viewpoint&gt;: Set the view to one of the preset viewpoints (front, back, left, right, top, bottom, home).
 </source>
         <translation>  --viewpoint &lt;viewpoint&gt;: Defina a visualização para um dos pontos de vista predefinidos (frente, trás, esquerda, direita, superior, inferior, inicial).
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="607"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="609"/>
         <source>  --transparent: Render images with a transparent background (PNG and GIF only).
 </source>
         <translation>  --transparent: Renderiza as imagens com fundo transparente (apenas PNG e GIF).
@@ -10810,7 +10842,7 @@ Câmara:
         <translation type="obsolete">  --fade-steps-color &lt;#AARRGGBB&gt;: Cor de renderização para as peças do passo anterior.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="628"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="630"/>
         <source>  --highlight-color &lt;#AARRGGBB&gt;: Rendering color for highlighted parts.
 </source>
         <translation>  --highlight-color &lt;#AARRGGBB&gt;: Cor de renderização para peças destacadas.
@@ -10847,14 +10879,14 @@ Câmara:
         <translation type="obsolete">  -ldv, --light-dark-value &lt;value&gt;: valor de cor clara/escura entre 0,0 e 1,0.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="702"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="757"/>
         <source>High contrast stud style is required for the &apos;%1&apos; option but is not enabled.
 </source>
         <translation>O estilo de prego de alto contraste é necessário para a opção &apos;%1&apos;, mas não está ativado.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="691"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="746"/>
         <source>Automate edge color is required for the &apos;%1&apos; option but is not enabled.
 </source>
         <translation>A automação da cor da aresta é necessária para a opção &apos;%1&apos;, mas não está ativada.
@@ -10866,21 +10898,21 @@ Câmara:
         <translation>Arquivos da Biblioteca de Peças (*.zip);;Todos os Ficheiros (*)</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="284"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="286"/>
         <source>The camera position is too close to the camera target of the &apos;%1&apos; option.
 </source>
         <translation>A posição da câmara está demasiado próxima do alvo da câmara da opção &apos;%1&apos;.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="289"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="291"/>
         <source>Invalid up vector length specified for the &apos;%1&apos; option.
 </source>
         <translation>Comprimento de vetor ascendente inválido especificado para a opção &apos;%1&apos;.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="294"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="296"/>
         <source>The up vector is parallel to the front vector specified for the &apos;%1&apos; option.
 </source>
         <translation>O vetor ascendente é paralelo ao vetor frontal especificado para a opção &apos;%1&apos;.
@@ -10893,21 +10925,21 @@ Câmara:
         <translation type="obsolete">StudWorx Compilação Contínua %1</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="589"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="591"/>
         <source>StudWorx Version %1
 </source>
         <translation>StudWorx Versão %1
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="590"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="592"/>
         <source>Compiled %1
 </source>
         <translation>Compilado a %1
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="595"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="597"/>
         <source>Usage: studworx [options] [file]
 </source>
         <translation>Utilização: studworx [opções] [ficheiro]
@@ -10926,14 +10958,14 @@ Câmara:
         <translation type="obsolete">  -l, --libpath &lt;path&gt;: Defina a localização da Biblioteca de Peças como path.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="598"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="600"/>
         <source>  --unofficial-library &lt;path&gt;: Set the Unofficial Parts Library archive to path.
 </source>
         <translation>  --unofficial-library &lt;path&gt;: Define o arquivo da Biblioteca de Peças Não Oficial como path.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="599"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="601"/>
         <source>  --shadow-library &lt;path&gt;: Set the LDCad Shadow Library location to path.
 </source>
         <translation>  --shadow-library &lt;path&gt;: Define a localização da Biblioteca de Sombras LDCad como path.
@@ -10946,7 +10978,7 @@ Câmara:
         <translation type="obsolete">  -i, --image &lt;outfile.ext&gt;: Guarda uma imagem no formato especificado por ext e exit.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="602"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="604"/>
         <source>  -w, --width &lt;width&gt;: Set the picture width.
 </source>
         <translation>  -w, --width &lt;width&gt;: Defina a largura da imagem.
@@ -10959,42 +10991,42 @@ Câmara:
         <translation type="obsolete">  -h, --height &lt;height&gt;: Defina a altura da imagem.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="604"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="606"/>
         <source>  -f, --from &lt;step&gt;: Set the first step to save pictures.
 </source>
         <translation>  -f, --from &lt;step&gt;: Defina o primeiro passo para gravar as imagens.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="605"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="607"/>
         <source>  -t, --to &lt;step&gt;: Set the last step to save pictures.
 </source>
         <translation>  -t, --to &lt;step&gt;: Defina o último passo para gravar as imagens.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="606"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="608"/>
         <source>  -s, --submodel &lt;submodel&gt;: Set the active submodel.
 </source>
         <translation>  -s, --submodel &lt;submodel&gt;: Defina o submodelo ativo.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="611"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="613"/>
         <source>  --camera-angles &lt;latitude&gt; &lt;longitude&gt;: Set the camera angles in degrees around the model.
 </source>
         <translation>  --camera-angles &lt;latitude&gt; &lt;longitude&gt;: Defina os ângulos da câmara em graus em torno do modelo.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="613"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="615"/>
         <source>  --camera-position &lt;x&gt; &lt;y&gt; &lt;z&gt; &lt;tx&gt; &lt;ty&gt; &lt;tz&gt; &lt;ux&gt; &lt;uy&gt; &lt;uz&gt;: Set the camera position, target and up vector.
 </source>
         <translation>  --camera-position &lt;x&gt; &lt;y&gt; &lt;z&gt; &lt;tx&gt; &lt;ty&gt; &lt;tz&gt; &lt;ux&gt; &lt;uy&gt; &lt;uz&gt;: Defina a posição da câmara, o alvo e o vetor ascendente.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="614"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="616"/>
         <source>  --camera-position-ldraw &lt;x&gt; &lt;y&gt; &lt;z&gt; &lt;tx&gt; &lt;ty&gt; &lt;tz&gt; &lt;ux&gt; &lt;uy&gt; &lt;uz&gt;: Set the camera position, target and up vector using LDraw coordinates.
 </source>
         <translation>  --camera-position-ldraw &lt;x&gt; &lt;y&gt; &lt;z&gt; &lt;tx&gt; &lt;ty&gt; &lt;tz&gt; &lt;ux&gt; &lt;uy&gt; &lt;uz&gt;: Defina a posição da câmara, o alvo e o vetor ascendente utilizando coordenadas LDraw.
@@ -11026,28 +11058,28 @@ Câmara:
         <translation type="obsolete">  --zplanes &lt;near&gt; &lt;far&gt;: Defina os planos de recorte próximo e distante utilizados para renderizar imagens (1 &lt;= &lt;near&gt; &lt; &lt;far&gt;).</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="623"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="625"/>
         <source>  --fade-steps: Render parts from prior steps faded.
 </source>
         <translation>  --fade-steps: Renderizar as peças dos passos anteriores desvanecidas.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="624"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="626"/>
         <source>  --no-fade-steps: Do not render parts from prior steps faded.
 </source>
         <translation>  --no-fade-steps: Não renderizar as peças dos passos anteriores desvanecidas.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="626"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="628"/>
         <source>  --highlight: Highlight parts in the steps they appear.
 </source>
         <translation>  --highlight: Destaque as peças nos passos em que aparecem.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="627"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="629"/>
         <source>  --no-highlight: Do not highlight parts in the steps they appear.
 </source>
         <translation>  --no-highlight: Não destaque as peças nos passos em que aparecem.
@@ -11060,7 +11092,7 @@ Câmara:
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="621"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="623"/>
         <source>  --line-width &lt;width&gt;: Set the width of the edge lines.
 </source>
         <translation>  --line-width &lt;width&gt;: Defina a largura das linhas de bordo.
@@ -11153,63 +11185,63 @@ Câmara:
         <translation type="obsolete">  -html, --export-html &lt;folder&gt;: Crie uma página HTML para o modelo.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="663"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="667"/>
         <source>  --import-settings &lt;infile.ini&gt;: Import the application settings and exit.
 </source>
         <translation>  --import-settings &lt;infile.ini&gt;: Importa as definições da aplicação e sai.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="664"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="668"/>
         <source>  --export-settings &lt;outfile.ini&gt;: Export the application settings and exit.
 </source>
         <translation>  --export-settings &lt;outfile.ini&gt;: Exporta as definições da aplicação e sai.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="665"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="669"/>
         <source>  --import-keyboard-shortcuts &lt;infile.txt&gt;: Import the keyboard shortcuts and exit.
 </source>
         <translation>  --import-keyboard-shortcuts &lt;infile.txt&gt;: Importa os atalhos de teclado e sai.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="666"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="670"/>
         <source>  --export-keyboard-shortcuts &lt;outfile.txt&gt;: Export the keyboard shortcuts and exit.
 </source>
         <translation>  --export-keyboard-shortcuts &lt;outfile.txt&gt;: Exporta os atalhos de teclado e sai.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="667"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="671"/>
         <source>  --import-mouse-shortcuts &lt;infile.txt&gt;: Import the mouse shortcuts and exit.
 </source>
         <translation>  --import-mouse-shortcuts &lt;infile.txt&gt;: Importa os atalhos do rato e sai.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="668"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="672"/>
         <source>  --export-mouse-shortcuts &lt;outfile.txt&gt;: Export the mouse shortcuts and exit.
 </source>
         <translation>  --export-mouse-shortcuts &lt;outfile.txt&gt;: Exporta os atalhos do rato e sai.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="669"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="673"/>
         <source>  --import-categories &lt;infile.txt&gt;: Import the part categories and exit.
 </source>
         <translation>  --import-categories &lt;infile.txt&gt;: Importa as categorias de peças e sai.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="670"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="674"/>
         <source>  --export-categories &lt;outfile.txt&gt;: Export the part categories and exit.
 </source>
         <translation>  --export-categories &lt;outfile.txt&gt;: Exporta as categorias de peças e sai.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="672"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="676"/>
         <source>  -v, --version: Output version information and exit.
 </source>
         <translation>  -v, --version: Mostra a informação da versão e sai.
@@ -11222,7 +11254,7 @@ Câmara:
         <translation type="obsolete">  -?, --help: Apresenta esta mensagem de ajuda e sai.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="679"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="705"/>
         <source>Unknown option: &apos;%1&apos;.
 </source>
         <translation>Opção desconhecida: &apos;%1&apos;.
@@ -11235,7 +11267,7 @@ Câmara:
         <translation type="obsolete">As definições de cores de bordo e de alto contraste são ignoradas quando -aec ou --automate-edge-color é definido.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="734"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="789"/>
         <source>--viewpoint is ignored when --camera is set.
 </source>
         <translation>--viewpoint é ignorado quando --camera é definido.
@@ -11254,7 +11286,7 @@ Câmara:
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="745"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="800"/>
         <source>--camera-position is ignored when --camera is set.
 </source>
         <translation>--camera-position é ignorado quando --camera é definido.
@@ -11267,7 +11299,7 @@ Câmara:
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="755"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="810"/>
         <source>--camera-position is ignored when --viewpoint is set.
 </source>
         <translation>--camera-position é ignorado quando --viewpoint é definido.
@@ -11280,72 +11312,72 @@ Câmara:
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="767"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="822"/>
         <source>No file name specified.
 </source>
         <translation>Sem nome de ficheiro especificado.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="338"/>
+        <location filename="../../source/application/sw_application.cpp" line="339"/>
         <source>Command line image export is not supported on iOS.
 </source>
         <translation>A exportação de imagens de linha de comandos não é compatível com o iOS.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="352"/>
-        <location filename="../../source/application/sw_application.cpp" line="1102"/>
+        <location filename="../../source/application/sw_application.cpp" line="353"/>
+        <location filename="../../source/application/sw_application.cpp" line="1133"/>
         <source>Initialize Renderer</source>
         <translation>Inicializar o renderizador</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="587"/>
+        <location filename="../../source/application/sw_application.cpp" line="618"/>
         <source>--transparent is ignored for &apos;%1&apos; files: only PNG and GIF files keep transparency.
 </source>
         <translation>--transparent é ignorado para ficheiros &apos;%1&apos;: apenas os ficheiros PNG e GIF mantêm a transparência.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="721"/>
+        <location filename="../../source/application/sw_application.cpp" line="752"/>
         <source>Could not create a temporary folder for the POV-Ray scene.
 </source>
         <translation>Não foi possível criar uma pasta temporária para a cena POV-Ray.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="773"/>
+        <location filename="../../source/application/sw_application.cpp" line="804"/>
         <source>Could not render &apos;%1&apos; with POV-Ray:
 </source>
         <translation>Não foi possível renderizar &apos;%1&apos; com o POV-Ray:
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="987"/>
+        <location filename="../../source/application/sw_application.cpp" line="1018"/>
         <source>Saved 1 lot to &apos;%1&apos;.
 </source>
         <translation>Gravado 1 lote em &apos;%1&apos;.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="987"/>
+        <location filename="../../source/application/sw_application.cpp" line="1018"/>
         <source>Saved %1 lots to &apos;%2&apos;.
 </source>
         <translation>Gravados %1 lotes em &apos;%2&apos;.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1325"/>
+        <location filename="../../source/application/sw_application.cpp" line="1363"/>
         <source>The new language and antialiasing settings apply the next time you start StudWorx.</source>
         <translation>As novas definições de idioma e de suavização aplicam-se da próxima vez que arrancar o StudWorx.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1327"/>
+        <location filename="../../source/application/sw_application.cpp" line="1365"/>
         <source>The new language applies the next time you start StudWorx.</source>
         <translation>O novo idioma aplica-se da próxima vez que arrancar o StudWorx.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1329"/>
+        <location filename="../../source/application/sw_application.cpp" line="1367"/>
         <source>The new antialiasing setting applies the next time you start StudWorx.</source>
         <translation>A nova definição de suavização aplica-se da próxima vez que arrancar o StudWorx.</translation>
     </message>
@@ -11358,10 +11390,10 @@ Please visit https://github.com/nathaneltitane/studworx for information on how t
 Veja https://github.com/nathaneltitane/studworx para saber como descarragar e instalar uma biblioteca.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1280"/>
-        <location filename="../../source/application/sw_application.cpp" line="1297"/>
-        <location filename="../../source/application/sw_application.cpp" line="1305"/>
-        <location filename="../../source/application/sw_application.cpp" line="1309"/>
+        <location filename="../../source/application/sw_application.cpp" line="1318"/>
+        <location filename="../../source/application/sw_application.cpp" line="1335"/>
+        <location filename="../../source/application/sw_application.cpp" line="1343"/>
+        <location filename="../../source/application/sw_application.cpp" line="1347"/>
         <location filename="../../source/application/sw_application_library.cpp" line="97"/>
         <location filename="../../source/application/sw_application_library.cpp" line="102"/>
         <location filename="../../source/application/sw_application_library.cpp" line="118"/>
@@ -11370,192 +11402,204 @@ Veja https://github.com/nathaneltitane/studworx para saber como descarragar e in
         <translation>Carregar biblioteca de peças</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="630"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="632"/>
         <source>  --stud-style &lt;id&gt;: Set the stud style (0=Plain, 1=Thin-Line Logo, 2=Outline Logo, 3=Sharp Top Logo, 4=Rounded Top Logo, 5=Flattened Logo, 6=High Contrast, 7=High Contrast Logo).
 </source>
         <translation>  --stud-style &lt;id&gt;: Define o estilo dos pregos (0=Simples, 1=Logótipo de Linha Fina, 2=Logótipo em Contorno, 3=Logótipo de Topo Angular, 4=Logótipo de Topo Arredondado, 5=Logótipo Achatado, 6=Alto Contraste, 7=Logótipo de Alto Contraste).
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="646"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="648"/>
         <source>  --export-wavefront [outfile.obj]: Export the model to Wavefront OBJ format.
 </source>
         <translation>  --export-wavefront [outfile.obj]: Exporta o modelo para o formato Wavefront OBJ.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="647"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="649"/>
         <source>  --export-3ds [outfile.3ds]: Export the model to 3D Studio 3DS format.
 </source>
         <translation>  --export-3ds [outfile.3ds]: Exporta o modelo para o formato 3D Studio 3DS.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="648"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="650"/>
         <source>  --export-collada [outfile.dae]: Export the model to COLLADA DAE format.
 </source>
         <translation>  --export-collada [outfile.dae]: Exporta o modelo para o formato COLLADA DAE.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="649"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="651"/>
         <source>  --export-kmz [outfile.kmz]: Export the model to KMZ format.
 </source>
         <translation>  --export-kmz [outfile.kmz]: Exporta o modelo para o formato KMZ.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="650"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="652"/>
         <source>  --kmz-geometry &lt;all|visible&gt;: Keep every part, or flatten to the visible surfaces with one mesh per color, in KMZ exports.
 </source>
         <translation>  --kmz-geometry &lt;all|visible&gt;: Mantém todas as peças, ou achata para as superfícies visíveis com uma malha por cor, nas exportações KMZ.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application_command_line.cpp" line="673"/>
+        <location filename="../../source/application/sw_application_command_line.cpp" line="677"/>
         <source>  -h, --help: Display this help message and exit.
 </source>
         <translation>  -h, --help: Mostra esta mensagem de ajuda e sai.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="218"/>
+        <location filename="../../source/application/sw_application.cpp" line="219"/>
         <source>Could not load settings file &apos;%1&apos;.
 </source>
         <translation>Não foi possível carregar o ficheiro de definições &apos;%1&apos;.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="234"/>
+        <location filename="../../source/application/sw_application.cpp" line="235"/>
         <source>Could not load keyboard shortcuts file &apos;%1&apos;.
 </source>
         <translation>Não foi possível carregar o ficheiro de atalhos de teclado &apos;%1&apos;.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="242"/>
+        <location filename="../../source/application/sw_application.cpp" line="243"/>
         <source>Could not load mouse shortcuts file &apos;%1&apos;.
 </source>
         <translation>Não foi possível carregar o ficheiro de atalhos do rato &apos;%1&apos;.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="252"/>
+        <location filename="../../source/application/sw_application.cpp" line="253"/>
         <source>Could not load categories file &apos;%1&apos;.
 </source>
         <translation>Não foi possível carregar o ficheiro de categorias &apos;%1&apos;.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="274"/>
+        <location filename="../../source/application/sw_application.cpp" line="275"/>
         <source>Could not save settings file &apos;%1&apos;.
 </source>
         <translation>Não foi possível gravar o ficheiro de definições &apos;%1&apos;.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="282"/>
+        <location filename="../../source/application/sw_application.cpp" line="283"/>
         <source>Could not save keyboard shortcuts file &apos;%1&apos;.
 </source>
         <translation>Não foi possível gravar o ficheiro de atalhos de teclado &apos;%1&apos;.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="290"/>
+        <location filename="../../source/application/sw_application.cpp" line="291"/>
         <source>Could not save mouse shortcuts file &apos;%1&apos;.
 </source>
         <translation>Não foi possível gravar o ficheiro de atalhos do rato &apos;%1&apos;.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="298"/>
+        <location filename="../../source/application/sw_application.cpp" line="299"/>
         <source>Could not save categories file &apos;%1&apos;.
 </source>
         <translation>Não foi possível gravar o ficheiro de categorias &apos;%1&apos;.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="410"/>
-        <location filename="../../source/application/sw_application.cpp" line="1309"/>
+        <location filename="../../source/application/sw_application.cpp" line="411"/>
+        <location filename="../../source/application/sw_application.cpp" line="1347"/>
         <source>Could not open the unofficial library archive &apos;%1&apos;.</source>
         <translation>Não foi possível abrir o arquivo da biblioteca não oficial &apos;%1&apos;.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="421"/>
+        <location filename="../../source/application/sw_application.cpp" line="422"/>
         <source>The %1 file &apos;%2&apos; was not found, using the bundled copy.</source>
         <translation>O ficheiro %1 &apos;%2&apos; não foi encontrado, a usar a cópia incluída.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="429"/>
-        <location filename="../../source/application/sw_application.cpp" line="1316"/>
+        <location filename="../../source/application/sw_application.cpp" line="430"/>
+        <location filename="../../source/application/sw_application.cpp" line="1354"/>
         <source>Could not find a shadow library in &apos;%1&apos;.</source>
         <translation>Não foi possível encontrar uma biblioteca de sombras em &apos;%1&apos;.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="481"/>
+        <location filename="../../source/application/sw_application.cpp" line="447"/>
+        <source>Showing &apos;%1&apos;.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_application.cpp" line="457"/>
+        <source>No model in &apos;%1&apos; could be shown.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_application.cpp" line="512"/>
         <source>Error: model &apos;%1&apos; does not exist.
 </source>
         <translation>Erro: o modelo &apos;%1&apos; não existe.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="534"/>
-        <location filename="../../source/application/sw_application.cpp" line="549"/>
-        <location filename="../../source/application/sw_application.cpp" line="566"/>
-        <location filename="../../source/application/sw_application.cpp" line="649"/>
-        <location filename="../../source/application/sw_application.cpp" line="683"/>
-        <location filename="../../source/application/sw_application.cpp" line="780"/>
-        <location filename="../../source/application/sw_application.cpp" line="809"/>
-        <location filename="../../source/application/sw_application.cpp" line="843"/>
-        <location filename="../../source/application/sw_application.cpp" line="877"/>
-        <location filename="../../source/application/sw_application.cpp" line="914"/>
-        <location filename="../../source/application/sw_application.cpp" line="948"/>
-        <location filename="../../source/application/sw_application.cpp" line="1008"/>
-        <location filename="../../source/application/sw_application.cpp" line="1038"/>
-        <location filename="../../source/application/sw_application.cpp" line="1071"/>
+        <location filename="../../source/application/sw_application.cpp" line="565"/>
+        <location filename="../../source/application/sw_application.cpp" line="580"/>
+        <location filename="../../source/application/sw_application.cpp" line="597"/>
+        <location filename="../../source/application/sw_application.cpp" line="680"/>
+        <location filename="../../source/application/sw_application.cpp" line="714"/>
+        <location filename="../../source/application/sw_application.cpp" line="811"/>
+        <location filename="../../source/application/sw_application.cpp" line="840"/>
+        <location filename="../../source/application/sw_application.cpp" line="874"/>
+        <location filename="../../source/application/sw_application.cpp" line="908"/>
+        <location filename="../../source/application/sw_application.cpp" line="945"/>
+        <location filename="../../source/application/sw_application.cpp" line="979"/>
+        <location filename="../../source/application/sw_application.cpp" line="1039"/>
+        <location filename="../../source/application/sw_application.cpp" line="1069"/>
+        <location filename="../../source/application/sw_application.cpp" line="1102"/>
         <source>Saved &apos;%1&apos;.
 </source>
         <translation>Gravado &apos;%1&apos;.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="716"/>
+        <location filename="../../source/application/sw_application.cpp" line="747"/>
         <source>LGEO parts need the standard POV-Ray include files such as colors.inc, which POV-Ray %1 could not find.
 </source>
         <translation>As peças LGEO precisam dos ficheiros de inclusão padrão do POV-Ray, como colors.inc, que o POV-Ray %1 não encontrou.
 </translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1042"/>
-        <location filename="../../source/application/sw_application.cpp" line="1075"/>
+        <location filename="../../source/application/sw_application.cpp" line="1073"/>
+        <location filename="../../source/application/sw_application.cpp" line="1106"/>
         <source>Failed to save &apos;%1&apos;.
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1046"/>
+        <location filename="../../source/application/sw_application.cpp" line="1077"/>
         <source>--export-pdf needs printing support.
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1062"/>
+        <location filename="../../source/application/sw_application.cpp" line="1093"/>
         <source>Failed to create folder &apos;%1&apos;.
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1280"/>
+        <location filename="../../source/application/sw_application.cpp" line="1318"/>
         <source>Could not reload the parts library &apos;%1&apos;.</source>
         <translation>Não foi possível recarregar a biblioteca de peças &apos;%1&apos;.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1297"/>
+        <location filename="../../source/application/sw_application.cpp" line="1335"/>
         <source>Could not find a default parts library. &apos;%1&apos; stays in use until StudWorx starts again and offers to download one.</source>
         <translation>Não foi possível encontrar uma biblioteca de peças por omissão. &apos;%1&apos; continua em uso até o StudWorx arrancar novamente e oferecer a transferência de uma.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1316"/>
+        <location filename="../../source/application/sw_application.cpp" line="1354"/>
         <source>Load Part Connections</source>
         <translation>Carregar Ligações das Peças</translation>
     </message>
@@ -11565,9 +11609,9 @@ Veja https://github.com/nathaneltitane/studworx para saber como descarragar e in
         <translation type="obsolete">Algumas alterações só entrarão em vigor na próxima vez que iniciar o StudWorx.</translation>
     </message>
     <message>
-        <location filename="../../source/application/sw_application.cpp" line="1325"/>
-        <location filename="../../source/application/sw_application.cpp" line="1327"/>
-        <location filename="../../source/application/sw_application.cpp" line="1329"/>
+        <location filename="../../source/application/sw_application.cpp" line="1363"/>
+        <location filename="../../source/application/sw_application.cpp" line="1365"/>
+        <location filename="../../source/application/sw_application.cpp" line="1367"/>
         <source>Preferences</source>
         <translation>Preferências</translation>
     </message>
@@ -11582,6 +11626,63 @@ Veja https://github.com/nathaneltitane/studworx para saber como descarragar e in
     <message>
         <source>Anti-aliasing changes will only take effect the next time you start StudWorx.</source>
         <translation type="vanished">As mudanças de Antisserrilhamento só tomam efeito após o próximo arranque do StudWorx.</translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="13"/>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="32"/>
+        <source>&lt;seconds&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="14"/>
+        <source>Set how long the model takes for one full turn.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="19"/>
+        <source>Set the axis the model turns around, z turns it upright.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="24"/>
+        <source>Read models from the folder only, or from its subfolders too.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="29"/>
+        <source>Show the models of a folder at random, every model once before any repeats, or by name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="33"/>
+        <source>Set how long each model shows before the next one, 0 keeps the first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="38"/>
+        <source>Fill the primary screen only, or every screen.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="43"/>
+        <source>Show the same model on every screen, or a different one on each.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="46"/>
+        <source>&lt;frames&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="47"/>
+        <source>Set how many frames a second the model turns at, fewer use less graphics power.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="203"/>
+        <source>  %1 [path]: Show a model, or the models of a folder, turning full screen until any input, the turntable folder of the preferences without a path. The options below default to the turntable preferences.
+</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -20293,7 +20394,7 @@ Escolher onde o gravar e transferir agora a última versão de %3?</translation>
     </message>
     <message>
         <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="679"/>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="538"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="481"/>
         <source>Connection Side</source>
         <translation type="unfinished"></translation>
     </message>
@@ -20364,13 +20465,13 @@ Escolher onde o gravar e transferir agora a última versão de %3?</translation>
     </message>
     <message>
         <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1130"/>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="260"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="203"/>
         <source>Relative</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1130"/>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="260"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="203"/>
         <source>Default</source>
         <translation type="unfinished">Predefinição</translation>
     </message>
@@ -20439,18 +20540,18 @@ Escolher onde o gravar e transferir agora a última versão de %3?</translation>
         <translation type="obsolete">&lt;p&gt;&lt;b&gt;Quadros-chave&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Uma linha do tempo de largura total das chaves de animação dos objetos selecionados ou de todos, uma coluna por passo. Adicione ou remova chaves no passo atual e percorra os passos para ver o movimento com chaves.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="120"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="119"/>
         <source>Terminal</source>
         <translation>Terminal</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="122"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="121"/>
         <source>&lt;p&gt;&lt;b&gt;Terminal&lt;/b&gt;&lt;/p&gt;&lt;p&gt;An embedded Konsole terminal that starts in the folder of the current model.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Terminal&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Um terminal Konsole incorporado que começa na pasta do modelo atual.&lt;/p&gt;</translation>
     </message>
     <message>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="196"/>
         <location filename="../../source/interface/window/sw_window_main.cpp" line="197"/>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="198"/>
         <source>Preview</source>
         <translation>Pré-visualização</translation>
     </message>
@@ -20465,28 +20566,28 @@ Escolher onde o gravar e transferir agora a última versão de %3?</translation>
         <translation>Falha no carregamento de recursos</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="576"/>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="672"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="575"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="671"/>
         <source>Could not load part.</source>
         <translation>Não foi possível carregar a peça.</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="598"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="597"/>
         <source>Could not generate geometry.</source>
         <translation>Não foi possível gerar geometria.</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="612"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="611"/>
         <source>Regenerating synthesized part geometry.</source>
         <translation>A regenerar a geometria da peça sintetizada.</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="614"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="613"/>
         <source>Loading model parts (%1 / %2).</source>
         <translation>A carregar as peças do modelo (%1 / %2).</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="621"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="620"/>
         <source>The model could not be fully loaded. Some parts may be missing.
 
 %1</source>
@@ -20498,7 +20599,7 @@ Escolher onde o gravar e transferir agora a última versão de %3?</translation>
 %1</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="856"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="855"/>
         <source>Close Other Tabs</source>
         <translation>Fechar outros separadores</translation>
     </message>
@@ -20555,7 +20656,7 @@ Escolher onde o gravar e transferir agora a última versão de %3?</translation>
         <translation>Um modelo migrado é gravado com os metacomandos do StudWorx. O LeoCAD passa então a ignorar as suas câmaras, luzes, grupos e definições de peças. Um modelo mantido como está continua legível no LeoCAD.</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="960"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="959"/>
         <source>Export HTML</source>
         <translation>Exportar HTML</translation>
     </message>
@@ -20565,22 +20666,22 @@ Escolher onde o gravar e transferir agora a última versão de %3?</translation>
         <translation type="obsolete">POV-Ray Exportar</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1167"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1166"/>
         <source>Save Image</source>
         <translation>Gravar Imagem</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1179"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1178"/>
         <source>Nothing to select.</source>
         <translation>Nada a selecionar.</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1179"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1178"/>
         <source>Select Objects</source>
         <translation>Selecionar Objetos</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="250"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="193"/>
         <source>Step %1 View</source>
         <translation>Vista do Passo %1</translation>
     </message>
@@ -20594,7 +20695,7 @@ Escolher onde o gravar e transferir agora a última versão de %3?</translation>
     </message>
     <message>
         <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="1130"/>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="260"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="203"/>
         <source>Absolute</source>
         <translation>Absoluta</translation>
     </message>
@@ -20619,307 +20720,307 @@ Escolher onde o gravar e transferir agora a última versão de %3?</translation>
         <translation type="vanished">Preenche a rotação absoluta que corresponde à vista atual.</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="479"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="422"/>
         <source>Use Model View Settings</source>
         <translation>Usar as Definições da Vista do Modelo</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="481"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="424"/>
         <source>Shading</source>
         <translation>Sombreamento</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="485"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="428"/>
         <source>Wireframe</source>
         <translation>Estrutura de arame</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="484"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="427"/>
         <source>Flat Shading</source>
         <translation>Sombreamento plano</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="261"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="204"/>
         <source>How this step turns the view, saved as an MLCAD ROTSTEP line ending the step: absolute angles from the world zero (the front view) or relative angles from the home view, filled in from the model view, or default to go back to the home view for this and the next steps.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="483"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="426"/>
         <source>Default Lights</source>
         <translation>Luzes por omissão</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="489"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="432"/>
         <source>Standard Lighting</source>
         <translation>Iluminação Padrão</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="489"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="432"/>
         <source>Studio Lighting</source>
         <translation>Iluminação de Estúdio</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="489"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="432"/>
         <source>Matte Lighting</source>
         <translation>Iluminação Mate</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="489"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="432"/>
         <source>Toon Lighting</source>
         <translation>Iluminação Toon</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="498"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="441"/>
         <source>Edge Lines</source>
         <translation>Linhas de Arestas</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="499"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="442"/>
         <source>Conditional Lines</source>
         <translation>Linhas Condicionais</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="509"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="452"/>
         <source>Steps and Highlighting</source>
         <translation>Passos e Destaque</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="510"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="453"/>
         <source>Highlight New Parts</source>
         <translation>Destacar peças novas</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="512"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="455"/>
         <source>Fade on Edit</source>
         <translation>Desvanecer ao Editar</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="513"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="456"/>
         <source>Fade on Joint Set</source>
         <translation>Desvanecer ao Definir Junta</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="516"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="459"/>
         <source>Fade on Joint Move and Rotate</source>
         <translation>Desvanecer ao Mover e Rodar Junta</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="517"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="460"/>
         <source>Submodel Hover Outline</source>
         <translation>Contorno do Submodelo ao Passar o Rato</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="536"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="479"/>
         <source>Connection Points</source>
         <translation>Pontos de Ligação</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="519"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="462"/>
         <source>Grid</source>
         <translation>Grelha</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="520"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="463"/>
         <source>All Grids</source>
         <translation>Todas as Grelhas</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="535"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="478"/>
         <source>Part Connections</source>
         <translation>Ligações das Peças</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="546"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="489"/>
         <source>View Cube</source>
         <translation>Cubo de Vista</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="547"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="490"/>
         <source>Axis Icon</source>
         <translation>Ícone dos Eixos</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="552"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="495"/>
         <source>Mesh Detail Control</source>
         <translation>Controlo do Detalhe da Malha</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="854"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="797"/>
         <source>Close this model tab.</source>
         <translation>Fecha este separador do modelo.</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="855"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="798"/>
         <source>Close Model Tab</source>
         <translation>Fechar Separador do Modelo</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="856"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="799"/>
         <source>&lt;p&gt;&lt;b&gt;Close Model Tab&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Close this tab. The model stays in the file; open it again from the Models menu.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Fechar Separador do Modelo&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Fecha este separador. O modelo permanece no ficheiro; volte a abri-lo a partir do menu Modelos.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="522"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="465"/>
         <source>Base Grid</source>
         <translation>Grelha de Base</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="523"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="466"/>
         <source>XZ Height Grid</source>
         <translation>Grelha de Altura XZ</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="524"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="467"/>
         <source>YZ Height Grid</source>
         <translation>Grelha de Altura YZ</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="525"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="468"/>
         <source>Height Grids Behind Model</source>
         <translation>Grelhas de Altura Atrás do Modelo</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="527"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="470"/>
         <source>X Axis Line</source>
         <translation>Linha do Eixo X</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="528"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="471"/>
         <source>Y Axis Line</source>
         <translation>Linha do Eixo Y</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="529"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="472"/>
         <source>Z Axis Line</source>
         <translation>Linha do Eixo Z</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="511"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="454"/>
         <source>Fade Previous Steps</source>
         <translation>Desvanecer Passos Anteriores</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="262"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="205"/>
         <source>Rotation</source>
         <translation>Rotação</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="265"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="208"/>
         <source>X</source>
         <translation>X</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="265"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="208"/>
         <source>Y</source>
         <translation>Y</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="265"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="208"/>
         <source>Z</source>
         <translation>Z</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="274"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="217"/>
         <source>°</source>
         <translation>°</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="534"/>
+        <location filename="../../source/interface/window/sw_window_main_view.cpp" line="477"/>
         <source>Insert First Part at Origin</source>
         <translation>Inserir a Primeira Peça na Origem</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="200"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="199"/>
         <source>&lt;p&gt;&lt;b&gt;Preview&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Inspect a part or model without placing it in the model. Double-click a part in the Parts dock to preview it. Lock Preview keeps the current preview when the source selection changes; unlock it to allow updates.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Pré-visualização&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Inspecione uma peça ou um modelo sem o colocar no modelo. Faça duplo clique numa peça no painel Peças para a pré-visualizar. Bloquear Pré-visualização mantém a pré-visualização atual quando a seleção de origem muda; desbloqueie-a para permitir atualizações.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="669"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="668"/>
         <source>Found through BrickLink number %1</source>
         <translation>Encontrada através do número BrickLink %1</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="677"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="676"/>
         <source>Marked as an alias in the parts library.</source>
         <translation>Marcada como alias na biblioteca de peças.</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="678"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="677"/>
         <source>The part the alias stands for</source>
         <translation>A peça que o alias representa</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="683"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="682"/>
         <source>Marked as moved in the parts library.</source>
         <translation>Marcada como movida na biblioteca de peças.</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="684"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="683"/>
         <source>The part it moved to</source>
         <translation>A peça para onde foi movida</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="968"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="967"/>
         <source>Export POV-Ray</source>
         <translation>Exportar POV-Ray</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1053"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1052"/>
         <source>Print</source>
         <translation>Imprimir</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1053"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1052"/>
         <source>Could not start the print job.</source>
         <translation>Não foi possível iniciar o trabalho de impressão.</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1086"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1085"/>
         <source>Preview...</source>
         <translation>Pré-visualização...</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1322"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1321"/>
         <source>Insert Color</source>
         <translation>Cor de Inserção</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1324"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1323"/>
         <source>Current Color</source>
         <translation>Cor Atual</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1325"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1324"/>
         <source>Selected Part Color</source>
         <translation>Cor da Peça Selecionada</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1326"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1325"/>
         <source>Last Inserted Part Color</source>
         <translation>Cor da Última Peça Inserida</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1328"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1327"/>
         <source>Lock Parts Color</source>
         <translation>Bloquear Cor das Peças</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1372"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1371"/>
         <source>Custom Rotation Snap</source>
         <translation>Fixação de Rotação Personalizada</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1380"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1379"/>
         <source>Snap Angle</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1387"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1386"/>
         <source>Snap angle in degrees</source>
         <translation>Ângulo de fixação em graus</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.cpp" line="1405"/>
+        <location filename="../../source/interface/window/sw_window_main.cpp" line="1404"/>
         <source>Custom (%1 Degrees)...</source>
         <translation>Personalizado (%1 Graus)...</translation>
     </message>
@@ -21260,84 +21361,84 @@ Escolher onde o gravar e transferir agora a última versão de %3?</translation>
         <translation>Gravar as modificações de &apos;%1&apos;?</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="146"/>
-        <location filename="../../source/interface/window/sw_window_main.h" line="152"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="147"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="153"/>
         <source>0</source>
         <translation>0</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="146"/>
-        <location filename="../../source/interface/window/sw_window_main.h" line="152"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="147"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="153"/>
         <source>1/20S</source>
         <translation>1/20P</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="146"/>
-        <location filename="../../source/interface/window/sw_window_main.h" line="152"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="147"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="153"/>
         <source>1/4S</source>
         <translation>1/4P</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="146"/>
-        <location filename="../../source/interface/window/sw_window_main.h" line="152"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="147"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="153"/>
         <source>1F</source>
         <translation>1Pl</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="146"/>
-        <location filename="../../source/interface/window/sw_window_main.h" line="152"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="147"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="153"/>
         <source>1/2S</source>
         <translation>1/2P</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="146"/>
-        <location filename="../../source/interface/window/sw_window_main.h" line="152"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="147"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="153"/>
         <source>1S</source>
         <translation>1P</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="146"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="147"/>
         <source>2S</source>
         <translation>2P</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="146"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="147"/>
         <source>3S</source>
         <translation>3P</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="146"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="147"/>
         <source>4S</source>
         <translation>4P</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="146"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="147"/>
         <source>8S</source>
         <translation>8P</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="147"/>
-        <location filename="../../source/interface/window/sw_window_main.h" line="153"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="148"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="154"/>
         <source>None</source>
         <translation>Nenhum</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="152"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="153"/>
         <source>1B</source>
         <translation>1T</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="152"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="153"/>
         <source>2B</source>
         <translation>2T</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="152"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="153"/>
         <source>4B</source>
         <translation>4T</translation>
     </message>
     <message>
-        <location filename="../../source/interface/window/sw_window_main.h" line="152"/>
+        <location filename="../../source/interface/window/sw_window_main.h" line="153"/>
         <source>8B</source>
         <translation>8T</translation>
     </message>
@@ -24015,7 +24116,7 @@ Peso: %1</translation>
         <translation type="vanished">Desenhar pregos</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1741"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1790"/>
         <source>studs</source>
         <translation>pregos</translation>
     </message>
@@ -25095,6 +25196,7 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="28"/>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences_context.cpp" line="298"/>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences_context.cpp" line="311"/>
         <source>Name</source>
@@ -25456,17 +25558,17 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
         <translation type="vanished">Escolher a Pasta LGEO</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1416"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1465"/>
         <source>Reset Colors</source>
         <translation>Reiniciar cores</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1416"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1465"/>
         <source>Would you like to also reset the interface colors to match the color theme?</source>
         <translation>Gostaria também de reiniciar as cores da interface para combinar com o tema de cores?</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1430"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1479"/>
         <source>Select Background Color</source>
         <translation>Selecionar a Cor do Fundo</translation>
     </message>
@@ -25481,7 +25583,7 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
         <translation type="obsolete">Selecione a cor inferior do gradiente</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="945"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="963"/>
         <source>&apos;%1&apos; did not run as Blender, so Blender rendering stays unavailable.
 
 %2</source>
@@ -25490,42 +25592,42 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
 %2</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1111"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1135"/>
         <source>Select Parts Library</source>
         <translation>Selecionar Biblioteca de Peças</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1127"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1151"/>
         <source>Select Unofficial Library Archive</source>
         <translation>Selecionar Ficheiro da Biblioteca Não Oficial</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1135"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1159"/>
         <source>Select Part Connections Folder</source>
         <translation>Selecionar Pasta das Ligações das Peças</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1300"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1324"/>
         <source>Choose Minifigure Builder Settings</source>
         <translation>Escolher Definições do Construtor de Minifiguras</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1313"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1337"/>
         <source>Save Minifigure Builder Settings</source>
         <translation>Gravar Definições do Construtor de Minifiguras</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1330"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1354"/>
         <source>Saved the latest minifigure builder settings to &apos;%1&apos;.</source>
         <translation>As últimas definições do construtor de minifiguras foram gravadas em &apos;%1&apos;.</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1335"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1359"/>
         <source>Select BrickLink Mapping File</source>
         <translation>Selecionar Ficheiro de Mapeamento BrickLink</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1111"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1135"/>
         <source>Parts Library Files (*.zip *.bin LDConfig.ldr ldconfig.ldr);;All Files (*)</source>
         <translation>Ficheiros de Biblioteca de Peças (*.zip *.bin LDConfig.ldr ldconfig.ldr);;Todos os Ficheiros (*)</translation>
     </message>
@@ -25537,291 +25639,297 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
         </translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="643"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="645"/>
         <source>plates</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="659"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="662"/>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="10"/>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="13"/>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="32"/>
         <source>s</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="752"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="770"/>
         <source>px</source>
         <translation type="unfinished">px</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1127"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1151"/>
         <source>Supported Archives (*.zip);;All Files (*)</source>
         <translation>Ficheiros Suportados (*.zip);;Todos os Ficheiros (*)</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1147"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1171"/>
         <source>Downloading the LDCad shadow library...</source>
         <translation>A transferir a biblioteca de sombras do LDCad...</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1154"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1178"/>
         <source>Could not download the LDCad shadow library from %1.</source>
         <translation>Não foi possível transferir a biblioteca de sombras do LDCad de %1.</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1300"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1313"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1324"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1337"/>
         <source>Settings Files (*.ini);;All Files (*)</source>
         <translation>Ficheiros de Definições (*.ini);;Todos os Ficheiros (*)</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1335"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1359"/>
         <source>Mapping Files (*.txt *.json);;All Files (*)</source>
         <translation>Ficheiros de Mapeamento (*.txt *.json);;Todos os Ficheiros (*)</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1371"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1385"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1395"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1409"/>
         <source>Executable Files (*.exe);;All Files (*)</source>
         <translation>Ficheiros Executáveis (*.exe);;Todos os Ficheiros (*)</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1373"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1387"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1397"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1411"/>
         <source>All Files (*)</source>
         <translation>Todos os Ficheiros (*)</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1390"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1414"/>
         <source>Select Blender Executable</source>
         <translation>Selecionar Executável do Blender</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1398"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1422"/>
         <source>Select LGEO Folder</source>
         <translation>Selecionar Pasta do LGEO</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1406"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1447"/>
+        <source>Select Turntable Folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1455"/>
         <source>Select Instructions Template</source>
         <translation>Selecionar Modelo de Instruções</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1406"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1455"/>
         <source>LDraw Files (*.ldr *.dat *.mpd);;All Files (*)</source>
         <translation>Ficheiros LDraw (*.ldr *.dat *.mpd);;Todos os Ficheiros (*)</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1435"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1484"/>
         <source>Select Text Color</source>
         <translation>Selecione a cor do texto</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1440"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1489"/>
         <source>Select Connection Points Color</source>
         <translation>Selecionar a Cor dos Pontos de Ligação</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1446"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1495"/>
         <source>Select Vector Connection Color</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1452"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1501"/>
         <source>Select Text Halo Color</source>
         <translation>Selecione a cor do halo do texto</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1458"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1507"/>
         <source>Select Marquee Border Color</source>
         <translation>Selecione a cor da borda do retângulo de seleção</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1463"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1512"/>
         <source>Select Marquee Fill Color</source>
         <translation>Selecione a cor do preenchimento do retângulo de seleção</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1469"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1518"/>
         <source>Select Overlay Color</source>
         <translation>Selecione a cor da sobreposição</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1474"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1523"/>
         <source>Select Explode Lines Color</source>
         <translation>Selecionar a Cor das Linhas de Explosão</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1480"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1529"/>
         <source>Select Axis Icon Outline Color</source>
         <translation>Selecionar a Cor do Contorno do Ícone dos Eixos</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1486"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1535"/>
         <source>Select Cutaway Shade Color</source>
         <translation>Selecionar a Cor da Sombra do Corte</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1492"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1541"/>
         <source>Select Element Margin Color</source>
         <translation>Selecionar a Cor da Margem do Elemento</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1498"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1547"/>
         <source>Select Element Padding Color</source>
         <translation>Selecionar a Cor do Preenchimento do Elemento</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1504"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1553"/>
         <source>Select Element Anchor Color</source>
         <translation>Selecionar a Cor da Âncora do Elemento</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1510"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1559"/>
         <source>Select Ruler Pointer Color</source>
         <translation>Selecionar a Cor do Ponteiro da Régua</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1516"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1565"/>
         <source>Select Boundary Edge Color</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1522"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1571"/>
         <source>Select Boundary Border Color</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1528"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1577"/>
         <source>Select Layout Area Color</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1534"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1583"/>
         <source>Select Active View Color</source>
         <translation>Selecione a cor da vista ativa</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1539"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1588"/>
         <source>Select Inactive View Color</source>
         <translation>Selecione a cor da visualização inativa</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1544"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1593"/>
         <source>Select Fade Color</source>
         <translation>Selecione a cor do desvanecimento</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1550"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1599"/>
         <source>Select Edit Fade Color</source>
         <translation>Selecionar a Cor do Desvanecimento de Edição</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1556"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1605"/>
         <source>Select Joint Fade Color</source>
         <translation>Selecionar a Cor do Desvanecimento de Junta</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1562"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1611"/>
         <source>Select Hover Outline Color</source>
         <translation>Selecionar a Cor do Contorno ao Pairar</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1567"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1616"/>
         <source>Select Highlight Color</source>
         <translation>Selecione a cor de destaque</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1573"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1622"/>
         <source>Select Grid Stud Color</source>
         <translation>Selecionar a Cor dos Pregos da Grelha</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1579"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1628"/>
         <source>Select Grid Line Color</source>
         <translation>Selecionar a Cor das Linhas da Grelha</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1584"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1633"/>
         <source>Select View Cube Color</source>
         <translation>Selecione a cor do cubo de vista</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1589"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1638"/>
         <source>Select View Cube Text Color</source>
         <translation>Selecione a cor do texto do cubo de vista</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1594"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1643"/>
         <source>Select View Cube Highlight Color</source>
         <translation>Selecione a cor de destaque do cubo de vista</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1599"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1648"/>
         <source>Select X Axis Color</source>
         <translation>Selecionar a Cor do Eixo X</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1604"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1653"/>
         <source>Select Y Axis Color</source>
         <translation>Selecionar a Cor do Eixo Y</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1609"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1658"/>
         <source>Select Z Axis Color</source>
         <translation>Selecionar a Cor do Eixo Z</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1629"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1678"/>
         <source>Select Object Selected Color</source>
         <translation>Selecione a cor do objeto selecionado</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1634"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1683"/>
         <source>Select Object Focused Color</source>
         <translation>Selecione a cor do objeto em foco</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1639"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1688"/>
         <source>Select Object Deactivated Color</source>
         <translation>Selecionar cor de objeto desativado</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1645"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1694"/>
         <source>Select Camera Color</source>
         <translation>Selecione a cor da câmara</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1650"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1699"/>
         <source>Select Light Color</source>
         <translation>Selecione a cor da luz</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1655"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1704"/>
         <source>Select Control Point Color</source>
         <translation>Selecione a cor do ponto de controlo</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1661"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1710"/>
         <source>Select Control Point Focused Color</source>
         <translation>Selecione a cor do ponto de controlo em foco</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1667"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1716"/>
         <source>Select Control Point Seated Color</source>
         <translation>Selecionar a Cor do Ponto de Controlo Encaixado</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1673"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1722"/>
         <source>Select Flex Path Spread Handle Color</source>
         <translation>Selecionar a Cor da Pega de Dispersão do Caminho Flexível</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1679"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1728"/>
         <source>Select Flex Path Color</source>
         <translation>Selecionar a Cor do Caminho Flexível</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1685"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1734"/>
         <source>Select Flex Path Out of Reach Color</source>
         <translation>Selecionar a Cor do Caminho Flexível Fora de Alcance</translation>
     </message>
@@ -26241,12 +26349,12 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
         <translation>Substituir atalho</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="693"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="711"/>
         <source>Default Lights is unavailable. Flat shading is used instead.</source>
         <translation>As luzes padrão não estão disponíveis. Em vez disso, é utilizado sombreado plano.</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="720"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="738"/>
         <source>View cube rendering is unavailable.</source>
         <translation>A renderização do cubo de visualização não está disponível.</translation>
     </message>
@@ -26256,7 +26364,7 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
         <translation type="obsolete">A renderização de contornos não está disponível. Serão utilizadas tonalidades faciais e bordas coloridas.</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1376"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1400"/>
         <source>Select POV-Ray Executable</source>
         <translation>Selecionar Executável do POV-Ray</translation>
     </message>
@@ -26479,7 +26587,7 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
         <translation>Estilo de Destaque</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="742"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="760"/>
         <source>Outline rendering is unavailable; the Tint and Edges style will be used.</source>
         <translation>A renderização de contornos não está disponível; será usado o estilo Tom e Arestas.</translation>
     </message>
@@ -27108,7 +27216,7 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
         <translation>Cor do eixo X negativo</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1614"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1663"/>
         <source>Select Negative X Axis Color</source>
         <translation>Selecionar a cor do eixo X negativo</translation>
     </message>
@@ -27123,7 +27231,7 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
         <translation>Cor do eixo Y negativo</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1619"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1668"/>
         <source>Select Negative Y Axis Color</source>
         <translation>Selecionar a cor do eixo Y negativo</translation>
     </message>
@@ -27138,7 +27246,7 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
         <translation>Cor do eixo Z negativo</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1624"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1673"/>
         <source>Select Negative Z Axis Color</source>
         <translation>Selecionar a cor do eixo Z negativo</translation>
     </message>
@@ -27183,8 +27291,8 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
         <translation>Desenha as metades negativas das linhas de eixo nas cores dos eixos negativos, com a linha Z a estender-se abaixo da grelha base.</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="624"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1786"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="626"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1835"/>
         <source>%1 ldu</source>
         <translation>%1 ldu</translation>
     </message>
@@ -27329,19 +27437,59 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
         <translation>Eixo de Rotação da Plataforma Giratória</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="18"/>
         <source>X Axis</source>
         <translation>Eixo X</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="18"/>
         <source>Y Axis</source>
         <translation>Eixo Y</translation>
     </message>
     <message>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="18"/>
         <source>Z Axis</source>
         <translation>Eixo Z</translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="23"/>
+        <source>Top Folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="23"/>
+        <source>All Folders</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="28"/>
+        <source>Random</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="37"/>
+        <source>Primary Screen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="37"/>
+        <source>All Screens</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="42"/>
+        <source>Same Model</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="42"/>
+        <source>Different Models</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/application/sw_turntable_properties.cpp" line="46"/>
+        <source>fps</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
@@ -27585,7 +27733,7 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1176"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1200"/>
         <source>Update</source>
         <translation>Atualizar</translation>
     </message>
@@ -27656,7 +27804,7 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1308"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1332"/>
         <source>Update Minifigure Builder Settings</source>
         <translation>Atualizar Definições do Construtor de Minifiguras</translation>
     </message>
@@ -27737,7 +27885,7 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="945"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="963"/>
         <source>Blender Executable</source>
         <translation>Executável do Blender</translation>
     </message>
@@ -28200,7 +28348,7 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1144"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1168"/>
         <source>Download Part Connections</source>
         <translation>Transferir Ligações de Peças</translation>
     </message>
@@ -28211,7 +28359,7 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1176"/>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1200"/>
         <source>Download</source>
         <translation>Transferir</translation>
     </message>
@@ -28477,6 +28625,126 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
         <source>Front Only</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>&lt;p&gt;&lt;b&gt;Turntable&lt;/b&gt;&lt;/p&gt;&lt;p&gt;After the idle duration without input the model turns full screen until any input. With a folder set, the turntable shows the models of that folder instead of the open model, at random or by name, changing to the next one after the change time, on the primary screen or on every screen with the same or a different model each.&lt;/p&gt;&lt;p&gt;The same settings apply to the studworx --turntable command line option, which shows the turntable on its own, for example as a screen saver.&lt;/p&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Choose a folder of models the turntable shows instead of the open model, or leave it empty for the open model.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Folder</source>
+        <translation type="unfinished">Pasta</translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Turntable Folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Open Model</source>
+        <translation type="unfinished">Abrir modelo</translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Choose the folder of models the turntable shows.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Choose whether the turntable reads the models of the folder only, or of its subfolders too.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Folders</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Turntable Folders</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Choose whether the turntable shows the models at random, every model once before any repeats, or by name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Order</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Turntable Order</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Choose how long each model shows before the next one, or keep the first model.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Change</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Turntable Change</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Choose whether the turntable fills the primary screen only, or every screen.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Screens</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Turntable Screens</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Choose whether every screen shows the same model, or a different one each.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Models</source>
+        <translation type="unfinished">Modelos</translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Turntable Models</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Choose how many frames a second the model turns at, fewer use less graphics power.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Frame Rate</source>
+        <translation type="unfinished">Taxa de Fotogramas</translation>
+    </message>
+    <message>
+        <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
+        <source>Turntable Frame Rate</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

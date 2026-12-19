@@ -131,6 +131,7 @@ private slots:
 	void LgeoPathBrowseClicked();
 	void LgeoPathDownloadButtonClicked();
 	void DefaultTemplateBrowseClicked();
+	void TurntableFolderBrowseClicked();
 	void ColorThemeCurrentIndexChanged(int Index);
 	void ColorButtonClicked();
 	void AutomateEdgeColor();
@@ -178,6 +179,7 @@ private slots:
 	void MouseFilterEditTextEdited(const QString& Text);
 
 private:
+	std::vector<std::pair<swTurntableProperty, QWidget*>> GetTurntableControls() const;
 	Ui::swPreferencesDialog* ui;
 	QSize mContentSize;
 

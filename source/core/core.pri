@@ -32,7 +32,8 @@ SOURCES += \
 	$$PWD/sw_renderer_blender.cpp \
 	$$PWD/sw_renderer_povray.cpp \
 	$$PWD/sw_string.cpp \
-	$$PWD/sw_track_train.cpp
+	$$PWD/sw_track_train.cpp \
+	$$PWD/sw_turntable_selection.cpp
 
 HEADERS += \
 	$$PWD/sw_builder_minifigure.h \
@@ -53,4 +54,5 @@ HEADERS += \
 	$$PWD/sw_renderer_povray.h \
 	$$PWD/sw_result.h \
 	$$PWD/sw_string.h \
-	$$PWD/sw_track_train.h
+	$$PWD/sw_track_train.h \
+	$$PWD/sw_turntable_selection.h

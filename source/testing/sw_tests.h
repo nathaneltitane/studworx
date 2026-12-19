@@ -35,6 +35,10 @@ private slots:
 	void TranslucentImagesKeepColor_data();
 	void TranslucentImagesKeepColor();
 	void CameraOrbitKeepsModelInPlace();
+	void TurntableSelectionPicksModels();
+	void TurntableOptionsAreChecked();
+	void TurntableShowsFolderModels();
+	void KeyboardShortcutsKeepPanelKeys();
 	void KMZKeepsVisibleSurfaces_data();
 	void KMZKeepsVisibleSurfaces();
 	void BrickLinkUsesBundledMapping();

@@ -1,5 +1,6 @@
 #include "sw_global.h"
 #include "sw_window_main.h"
+#include "sw_window_turntable.h"
 #include "sw_widget_builder_minifigure.h"
 #include "sw_widget_spin_box_double.h"
 #include "sw_widget_selection_part.h"
@@ -72,7 +73,7 @@ swMainWindow::swMainWindow()
 	// turntable starts when idle
 	mIdleTimer.setSingleShot(true);
 	connect(&mIdleTimer, &QTimer::timeout, this, &swMainWindow::StartTurntable);
-	connect(&mTurntableTimer, &QTimer::timeout, this, &swMainWindow::UpdateTurntable);
+	mTurntable = new swTurntable(this);
 	RestartIdleTimer();
 
 	gMainWindow = this;
@@ -84,8 +85,6 @@ swMainWindow::~swMainWindow()
 	disconnect(Library, nullptr, this, nullptr);
 
 	mInsertPartData.Reset();
-
-	delete mTurntableWidget;
 
 	for (size_t FileIndex = 0; FileIndex < mRecentFiles.size(); FileIndex++)
 		swSetProfileString((SW_PROFILE_KEY)(SW_PROFILE_RECENT_FILE1 + FileIndex), mRecentFiles[FileIndex]);
@@ -415,7 +414,7 @@ bool swMainWindow::eventFilter(QObject* Object, QEvent* Event)
 
 	case QEvent::ApplicationStateChange:
 		// ignore brief deactivation
-		if (QApplication::applicationState() != Qt::ApplicationActive && mTurntableWidget && mTurntableClock.elapsed() > 1000)
+		if (QApplication::applicationState() != Qt::ApplicationActive && mTurntable->IsActive() && mTurntable->GetElapsed() > 1000)
 			StopTurntable();
 
 		RestartIdleTimer();

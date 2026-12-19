@@ -2677,6 +2677,9 @@
        </item>
        <item>
         <widget class="QGroupBox" name="TurntableGroup">
+         <property name="whatsThis">
+          <string>&lt;p&gt;&lt;b&gt;Turntable&lt;/b&gt;&lt;/p&gt;&lt;p&gt;After the idle duration without input the model turns full screen until any input. With a folder set, the turntable shows the models of that folder instead of the open model, at random or by name, changing to the next one after the change time, on the primary screen or on every screen with the same or a different model each.&lt;/p&gt;&lt;p&gt;The same settings apply to the studworx --turntable command line option, which shows the turntable on its own, for example as a screen saver.&lt;/p&gt;</string>
+         </property>
          <property name="title">
           <string>Turntable</string>
          </property>
@@ -2766,21 +2769,187 @@
             <property name="toolTip">
              <string>Choose the axis the model turns around, the z axis turns it upright like a turntable.</string>
             </property>
+           </widget>
+          </item>
+          <item row="3" column="0">
+           <widget class="QLabel" name="TurntableFolderLabel">
+            <property name="toolTip">
+             <string>Choose a folder of models the turntable shows instead of the open model, or leave it empty for the open model.</string>
+            </property>
+            <property name="buddy">
+             <cstring>TurntableFolderEdit</cstring>
+            </property>
+            <property name="text">
+             <string>Folder</string>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="1">
+           <layout class="QHBoxLayout" name="TurntableFolderLayout">
             <item>
-             <property name="text">
-              <string>X Axis</string>
-             </property>
+             <widget class="QLineEdit" name="TurntableFolderEdit">
+              <property name="accessibleName">
+               <string>Turntable Folder</string>
+              </property>
+              <property name="toolTip">
+               <string>Choose a folder of models the turntable shows instead of the open model, or leave it empty for the open model.</string>
+              </property>
+              <property name="placeholderText">
+               <string>Open Model</string>
+              </property>
+             </widget>
             </item>
             <item>
-             <property name="text">
-              <string>Y Axis</string>
-             </property>
+             <widget class="QToolButton" name="TurntableFolderBrowseButton">
+              <property name="toolTip">
+               <string>Choose the folder of models the turntable shows.</string>
+              </property>
+              <property name="text">
+               <string>...</string>
+              </property>
+             </widget>
             </item>
-            <item>
-             <property name="text">
-              <string>Z Axis</string>
-             </property>
-            </item>
+           </layout>
+          </item>
+          <item row="4" column="0">
+           <widget class="QLabel" name="TurntableFoldersLabel">
+            <property name="toolTip">
+             <string>Choose whether the turntable reads the models of the folder only, or of its subfolders too.</string>
+            </property>
+            <property name="buddy">
+             <cstring>TurntableFoldersCombo</cstring>
+            </property>
+            <property name="text">
+             <string>Folders</string>
+            </property>
+           </widget>
+          </item>
+          <item row="4" column="1">
+           <widget class="QComboBox" name="TurntableFoldersCombo">
+            <property name="accessibleName">
+             <string>Turntable Folders</string>
+            </property>
+            <property name="toolTip">
+             <string>Choose whether the turntable reads the models of the folder only, or of its subfolders too.</string>
+            </property>
+           </widget>
+          </item>
+          <item row="5" column="0">
+           <widget class="QLabel" name="TurntableOrderLabel">
+            <property name="toolTip">
+             <string>Choose whether the turntable shows the models at random, every model once before any repeats, or by name.</string>
+            </property>
+            <property name="buddy">
+             <cstring>TurntableOrderCombo</cstring>
+            </property>
+            <property name="text">
+             <string>Order</string>
+            </property>
+           </widget>
+          </item>
+          <item row="5" column="1">
+           <widget class="QComboBox" name="TurntableOrderCombo">
+            <property name="accessibleName">
+             <string>Turntable Order</string>
+            </property>
+            <property name="toolTip">
+             <string>Choose whether the turntable shows the models at random, every model once before any repeats, or by name.</string>
+            </property>
+           </widget>
+          </item>
+          <item row="6" column="0">
+           <widget class="QLabel" name="TurntableChangeLabel">
+            <property name="toolTip">
+             <string>Choose how long each model shows before the next one, or keep the first model.</string>
+            </property>
+            <property name="buddy">
+             <cstring>TurntableChangeSpinBox</cstring>
+            </property>
+            <property name="text">
+             <string>Change</string>
+            </property>
+           </widget>
+          </item>
+          <item row="6" column="1">
+           <widget class="swRangeSpinBox" name="TurntableChangeSpinBox">
+            <property name="accessibleName">
+             <string>Turntable Change</string>
+            </property>
+            <property name="toolTip">
+             <string>Choose how long each model shows before the next one, or keep the first model.</string>
+            </property>
+            <property name="specialValueText">
+             <string>Never</string>
+            </property>
+           </widget>
+          </item>
+          <item row="7" column="0">
+           <widget class="QLabel" name="TurntableScreensLabel">
+            <property name="toolTip">
+             <string>Choose whether the turntable fills the primary screen only, or every screen.</string>
+            </property>
+            <property name="buddy">
+             <cstring>TurntableScreensCombo</cstring>
+            </property>
+            <property name="text">
+             <string>Screens</string>
+            </property>
+           </widget>
+          </item>
+          <item row="7" column="1">
+           <widget class="QComboBox" name="TurntableScreensCombo">
+            <property name="accessibleName">
+             <string>Turntable Screens</string>
+            </property>
+            <property name="toolTip">
+             <string>Choose whether the turntable fills the primary screen only, or every screen.</string>
+            </property>
+           </widget>
+          </item>
+          <item row="8" column="0">
+           <widget class="QLabel" name="TurntableModelsLabel">
+            <property name="toolTip">
+             <string>Choose whether every screen shows the same model, or a different one each.</string>
+            </property>
+            <property name="buddy">
+             <cstring>TurntableModelsCombo</cstring>
+            </property>
+            <property name="text">
+             <string>Models</string>
+            </property>
+           </widget>
+          </item>
+          <item row="8" column="1">
+           <widget class="QComboBox" name="TurntableModelsCombo">
+            <property name="accessibleName">
+             <string>Turntable Models</string>
+            </property>
+            <property name="toolTip">
+             <string>Choose whether every screen shows the same model, or a different one each.</string>
+            </property>
+           </widget>
+          </item>
+          <item row="9" column="0">
+           <widget class="QLabel" name="TurntableFrameRateLabel">
+            <property name="toolTip">
+             <string>Choose how many frames a second the model turns at, fewer use less graphics power.</string>
+            </property>
+            <property name="buddy">
+             <cstring>TurntableFrameRateSpinBox</cstring>
+            </property>
+            <property name="text">
+             <string>Frame Rate</string>
+            </property>
+           </widget>
+          </item>
+          <item row="9" column="1">
+           <widget class="swRangeSpinBox" name="TurntableFrameRateSpinBox">
+            <property name="accessibleName">
+             <string>Turntable Frame Rate</string>
+            </property>
+            <property name="toolTip">
+             <string>Choose how many frames a second the model turns at, fewer use less graphics power.</string>
+            </property>
            </widget>
           </item>
          </layout>
@@ -5914,6 +6083,14 @@
   <tabstop>TurntableIdleDurationSpinBox</tabstop>
   <tabstop>TurntableTurnTimeSpinBox</tabstop>
   <tabstop>TurntableAxisCombo</tabstop>
+  <tabstop>TurntableFolderEdit</tabstop>
+  <tabstop>TurntableFolderBrowseButton</tabstop>
+  <tabstop>TurntableFoldersCombo</tabstop>
+  <tabstop>TurntableOrderCombo</tabstop>
+  <tabstop>TurntableChangeSpinBox</tabstop>
+  <tabstop>TurntableScreensCombo</tabstop>
+  <tabstop>TurntableModelsCombo</tabstop>
+  <tabstop>TurntableFrameRateSpinBox</tabstop>
   <tabstop>GridAxisXCheckBox</tabstop>
   <tabstop>GridAxisYCheckBox</tabstop>
   <tabstop>GridAxisZCheckBox</tabstop>

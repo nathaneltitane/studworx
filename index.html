@@ -283,7 +283,7 @@
 			</ul>
 
 			<h3 class="section-subtitle">Command line</h3>
-			<p class="section-paragraph">studworx model.ldr opens a model. The options below work without opening a window, and man studworx describes each one.</p>
+			<p class="section-paragraph">studworx model.ldr opens a model. The options below work without opening the main window, and man studworx describes each one.</p>
 
 			<div class="table">
 				<table class="table-grid">
@@ -311,6 +311,7 @@
 						<tr class="table-row"><td class="table-cell">--export-pdf</td><td class="table-cell">Print the instruction pages to a PDF file, with an optional file name</td></tr>
 						<tr class="table-row"><td class="table-cell">--export-pages</td><td class="table-cell">Save each instruction page as a picture, with an optional folder</td></tr>
 						<tr class="table-row"><td class="table-cell">--render-povray</td><td class="table-cell">Render with POV-Ray, with an optional file name</td></tr>
+						<tr class="table-row"><td class="table-cell">--turntable, --turntable-turn-time, --turntable-axis, --turntable-folders, --turntable-order, --turntable-change, --turntable-screens, --turntable-models, --turntable-frame-rate</td><td class="table-cell">Show a model or a folder of models turning full screen on their own until any input, for example as a screen saver, with the turntable settings of the preferences or your own</td></tr>
 						<tr class="table-row"><td class="table-cell">--import-settings, --export-settings</td><td class="table-cell">Settings as an ini file</td></tr>
 						<tr class="table-row"><td class="table-cell">--import-keyboard-shortcuts, --export-keyboard-shortcuts, --import-mouse-shortcuts, --export-mouse-shortcuts</td><td class="table-cell">Keyboard and mouse shortcuts</td></tr>
 						<tr class="table-row"><td class="table-cell">--import-categories, --export-categories</td><td class="table-cell">Part categories</td></tr>
@@ -368,9 +369,9 @@
 					<figcaption class="gallery-caption">HTML export</figcaption>
 				</figure>
 
-				<figure class="gallery-figure" style="--width-image: 960; --height-image: 561">
+				<figure class="gallery-figure" style="--width-image: 960; --height-image: 562">
 					<button class="shot" data-full="resources/images/files-window-html-style-sheet.png" aria-label="Enlarge HTML style sheet">
-						<img class="shot-image" src="resources/images/files-window-html-style-sheet.png" alt="HTML style sheet" width="960" height="561" loading="lazy">
+						<img class="shot-image" src="resources/images/files-window-html-style-sheet.png" alt="HTML style sheet" width="960" height="562" loading="lazy">
 					</button>
 
 					<figcaption class="gallery-caption">HTML style sheet</figcaption>
@@ -970,11 +971,21 @@
 
 					<figcaption class="gallery-caption">Idle turntable</figcaption>
 				</figure>
+
+				<figure class="gallery-figure" style="--width-image: 3840; --height-image: 2160">
+					<button class="shot" data-full="resources/images/views-feature-screen-saver.png" aria-label="Enlarge Screen saver">
+						<img class="shot-image" src="resources/images/views-feature-screen-saver.png" alt="Screen saver" width="3840" height="2160" loading="lazy">
+					</button>
+
+					<figcaption class="gallery-caption">Screen saver</figcaption>
+				</figure>
 			</div>
 
 			<ul class="points">
+				<li class="point"><b class="point-strong">Turntable folder.</b> Set a folder in <a class="section-link" href="#preferences">Preferences</a> and the turntable shows its <a class="section-link" href="#models">models</a> instead of the open model: at random, every model once before any repeats, or by name, from the folder alone or its subfolders too, changing to the next model after a set time. It fills the primary screen or every screen, with the same model or a different one on each, at a frame rate of your choice.</li>
+				<li class="point"><b class="point-strong">Screen saver.</b> studworx --turntable with a model or a folder, or the turntable folder of the preferences, shows the turntable on its own, without the main window, until any key, click or mouse movement, so a screen saver or idle program can start it. Every turntable setting has its own option, and the preferences fill in the rest.</li>
 				<li class="point"><b class="point-strong">Cutaways.</b> Cube, sphere and cylinder cutaways with solid cut surfaces, a shaded cut and resize knobs, pushed in or pulled out by one plate. The cutaway is saved with the model and comes back when the file opens, and the parts themselves are never changed.</li>
-				<li class="point"><b class="point-strong">Cut edges.</b> With edge lines on, the cut draws edge lines in each part&#x27;s edge color <a class="section-link" href="#where">where</a> it meets the outer faces, and thinner lines along the corners of the cut faces. Cut Edges in <a class="section-link" href="#preferences">Preferences</a> &gt; Views &gt; Cutaway turns them off.</li>
+				<li class="point"><b class="point-strong">Cut edges.</b> With edge lines on, the cut draws edge lines in each part&#x27;s edge color <a class="section-link" href="#where">where</a> it meets the outer faces, and thinner lines along the corners of the cut faces. Cut Edges in Preferences &gt; Views &gt; Cutaway turns them off.</li>
 				<li class="point"><b class="point-strong">Grids.</b> A base grid under the model and height grids beside it grow with the model, so you can always see how big it is in studs and plates. Turn each grid and axis line on or off.</li>
 				<li class="point"><b class="point-strong">Idle turntable.</b> The model turns full screen around the X, Y or Z axis when you leave StudWorx idle. Any input ends it. The idle time and the time for one turn are set in Preferences.</li>
 				<li class="point"><b class="point-strong">Viewpoints.</b> Jump to a front, back, top, bottom, left, right or home view, zoom to fit the whole model, look at the selection, or face a part straight on.</li>
@@ -2327,7 +2338,7 @@
 				<h2 class="section-title">HELP // EVERY &quot;WHAT&#x27;S THIS?&quot; ENTRY</h2>
 			</header>
 
-			<p class="lead">The same help the app shows from Help &gt; &quot;What&#x27;s This?&quot;, the title bar question mark or F1: 492 entries for every menu command, panel and dialog. Search them, or pick an area.</p>
+			<p class="lead">The same help the app shows from Help &gt; &quot;What&#x27;s This?&quot;, the title bar question mark or F1: 493 entries for every menu command, panel and dialog. Search them, or pick an area.</p>
 
 			<div class="search-tools">
 				<input id="search" class="search-input" type="search" placeholder="Search help" aria-label="Search help">
@@ -2409,6 +2420,16 @@ studworx/tools/studworx-install [prefix] [build directory]</code></pre>
 			<p class="lead">The latest release notices from the StudWorx repository.</p>
 
 			<details class="notice" open>
+				<summary class="notice-date">2026-12-19</summary>
+
+				<ul class="notice-list">
+					<li class="notice-item">Turntable: set a folder in <a class="section-link" href="#preferences">Preferences</a> &gt; <a class="section-link" href="#views">Views</a> &gt; Turntable and the turntable shows its <a class="section-link" href="#models">models</a> instead of the open model, at random or by name, changing after a set time, on the primary screen or every screen with the same or a different model each, at the frame rate you choose</li>
+					<li class="notice-item">Command line: studworx --turntable shows a model or a folder of models turning full screen on its own until any input, for example as a screen saver, with an option for every turntable setting</li>
+					<li class="notice-item">Keyboard: a shortcut set for the Poses panel stays on the Poses panel instead of moving to the Joints panel</li>
+				</ul>
+			</details>
+
+			<details class="notice">
 				<summary class="notice-date">2026-12-16</summary>
 
 				<ul class="notice-list">
@@ -2423,7 +2444,7 @@ studworx/tools/studworx-install [prefix] [build directory]</code></pre>
 				<ul class="notice-list">
 					<li class="notice-item"><a class="section-link" href="#tools">Tools</a>: a new Vector Connection tool (Shift+C) joins a picked stud, socket, pin, hole, clip, bar, ball or hinge to the one it goes into on another part: a line joins the two picks, each marked with a dot, only fitting connections light up, the part shows <a class="section-link" href="#where">where</a> it will seat, and right-click, Enter or a double click seats it, with the arrow keys turning it first and Esc stepping back</li>
 					<li class="notice-item">Part connections: a pin or bar can seat in a through hole from either side, with Vector Connection or by dragging, and parts put in that way count as connected</li>
-					<li class="notice-item"><a class="section-link" href="#preferences">Preferences</a>: a Vector Connection color under <a class="section-link" href="#steps">Steps</a> and Highlighting sets the color of the line and its picks</li>
+					<li class="notice-item">Preferences: a Vector Connection color under <a class="section-link" href="#steps">Steps</a> and Highlighting sets the color of the line and its picks</li>
 					<li class="notice-item">Dragging: a new Connection Side setting chooses which way a dragged part goes in: Grab and Pointer, the new default, seats the end you grab in the opening under the pointer, so a pin goes into either side of a through hole; Least Turn keeps the part as you hold it; Front Only is the old behavior</li>
 					<li class="notice-item">Preferences: Editing now lists Insert First Part at Origin, then Use Part Connections with Show Connection Points and the new Connection Side set in under it and greyed out while it is off, then Insert Color and Fixed Direction Keys</li>
 					<li class="notice-item">Menus: Connection Side is in the Movement Snap menu under Joint on Snap and in the view gear menu, where Insert First Part at Origin now comes first to match Preferences</li>
@@ -2455,37 +2476,9 @@ studworx/tools/studworx-install [prefix] [build directory]</code></pre>
 				<ul class="notice-list">
 					<li class="notice-item"><a class="section-link" href="#instructions">Instructions</a>: images linked with ./ are found next to the model file, or from the folder StudWorx was started in</li>
 					<li class="notice-item">Properties: a Case row on the Summary tab turns every publication field UPPERCASE, lowercase, Sentence case or Title Case</li>
-					<li class="notice-item">File managers: hovering a model in Dolphin spins it around in 5 degree steps, sharp even at the largest icon size, and the Information panel shows its title, author and how many parts, steps and <a class="section-link" href="#models">models</a> it has; Preferences &gt; Files &gt; File Manager Previews keeps it still instead</li>
+					<li class="notice-item">File managers: hovering a model in Dolphin spins it around in 5 degree steps, sharp even at the largest icon size, and the Information panel shows its title, author and how many parts, steps and models it has; Preferences &gt; Files &gt; File Manager Previews keeps it still instead</li>
 					<li class="notice-item">Command line: <code class="notice-code">--camera-orbit</code> sets the camera angles around the model center at one distance, so pictures at every angle keep the same center and size</li>
 					<li class="notice-item">Animated GIF: turntables always circle the center at one distance, also with Current View and Next Step, so the model never drifts or zooms</li>
-				</ul>
-			</details>
-
-			<details class="notice">
-				<summary class="notice-date">2026-11-25</summary>
-
-				<ul class="notice-list">
-					<li class="notice-item">Instructions: moved elements and notices keep the edge nearest their side, so they stay put when their content changes</li>
-					<li class="notice-item">Instructions: page units are written as PX, MM, CM or IN in the model file</li>
-					<li class="notice-item">Files: saved models space their header, license and instructions with empty 0 lines, write the author only when set, and end every submodel with 0 NOFILE and a blank line</li>
-					<li class="notice-item">Properties: the Summary tab has a Publication group with title, author, product ID, version, publication date, URL, contact, copyright and notice, saved in the model file</li>
-					<li class="notice-item">Preferences: the Author group is gone, the author of a model lives in Model Properties &gt; Summary</li>
-					<li class="notice-item">Instructions: the front and back cover each have their own Title, Author, Product ID, Version, Publication Date, URL, Contact, Copyright, Notice, Comments, Measurements, Weight and Pieces, and Pieces is the part count of the whole model</li>
-					<li class="notice-item">Instructions: texts fill in %title, %author, %id, %version, %date, %url, %contact, %copyright, %notice, %size, %weight and %comments from the model</li>
-					<li class="notice-item">Instructions: placed cover texts stay put when others are shown or hidden, and the placement tool places every element, pointer tips too</li>
-					<li class="notice-item">Instructions: texts are selected with one click anywhere on them, and pages no longer stall while clicking</li>
-					<li class="notice-item">Instructions: templates keep the notices of the covers, bands and watermark</li>
-					<li class="notice-item">Instructions: templates keep everything laid out, moved cover texts included, so any model gets the same layout</li>
-					<li class="notice-item">Instructions: page texts are the same size on every screen and in every export, notices and labels no longer shift or get cut</li>
-					<li class="notice-item">Instructions: the file properties of every instructions setting start with their scope, like COVER FRONT TITLE_FONT, the old names are no longer read</li>
-					<li class="notice-item">Instructions: Relative To places the step number against the parts list and the parts list against the number, choosing one frees the other</li>
-					<li class="notice-item">Instructions: the parts list sits centered beside the step number, and the pair keeps the same spacing in every step</li>
-					<li class="notice-item">Instructions: Copy, Paste and Duplicate for notices, images and pointers, with the main window keys and in the right-click menu, each copy one grid step away, a paste on another page lands in place</li>
-					<li class="notice-item">Instructions: Paste works from the page list too, and locked pages grey out Paste and Duplicate</li>
-					<li class="notice-item">Instructions: saved pages keep their layout, placements are always written so new defaults never move them, and older files keep their cover cells</li>
-					<li class="notice-item">Instructions: pages redraw at once after moving or editing texts, step pictures and parts lists are kept in memory until the model changes, closing Instructions frees all of its memory</li>
-					<li class="notice-item"><a class="section-link" href="#panels">Panels</a> open at the full height of their rows, saved layouts no longer cut them</li>
-					<li class="notice-item">Instructions: each cover text starts on its own cell, the title above the author, so turning texts on never stacks them</li>
 				</ul>
 			</details>
 
@@ -2587,6 +2580,7 @@ studworx/tools/studworx-install [prefix] [build directory]</code></pre>
 				{"group":"Preferences","title":"Rendering Preferences","paragraphs":["Control the display quality, stud style, shading and lighting, edge lines, part colors, and step fading and highlighting. The step and highlight colors are set on the Interface page. Some options are unavailable when the graphics system does not support them."]},
 				{"group":"Preferences","title":"Highlight Style","paragraphs":["Choose how selected parts and parts added in the current step are highlighted in the viewport. Outline uses fading outlines in the selection, focus, or new-part highlight color. Selected parts also receive a faint fill over obscured portions. Tint and Edges uses tinted faces and colored edges for selection, and colored edges for new parts.","New-part highlighting requires Highlight New Parts. Wireframe views, image exports, and systems without outline support use Tint and Edges."]},
 				{"group":"Preferences","title":"View Preferences","paragraphs":["Choose how model views follow steps, the navigation aids for model views and the preview, the cutaway size and cut edges, the idle turntable, the axis lines, the base grid, and the rendering of the parts list, preview and Minifigure Builder. Locations select the corner where each navigation aid appears."]},
+				{"group":"Preferences","title":"Turntable","paragraphs":["After the idle duration without input the model turns full screen until any input. With a folder set, the turntable shows the models of that folder instead of the open model, at random or by name, changing to the next one after the change time, on the primary screen or on every screen with the same or a different model each.","The same settings apply to the studworx --turntable command line option, which shows the turntable on its own, for example as a screen saver."]},
 				{"group":"Preferences","title":"Axis Lines","paragraphs":["Show the X, Y and Z axis lines through the grid origin, or the Z line along the height grids when they are on. The lines span the base grid and grow with the model, and Draw Negative Axes colors their halves below zero in the negative axis colors."]},
 				{"group":"Preferences","title":"Base Grid","paragraphs":["Set the grid under the model and the vertical height grids. An empty model shows 2 × 2 studs and one brick, 3 plates, of height. The grids grow stud by stud and plate by plate around the parts, plus Grid Margin studs on X and Y and Height Margin plates on Z, and the axis lines follow them. For example, a Height Margin of 3 ends the grid one brick below a part placed under the base grid."]},
 				{"group":"Preferences","title":"Interface Preferences","paragraphs":["Choose the colors of the interface, grid, objects, step highlighting, flexible parts, axes, view cube and instructions page, from the farthest back to the closest. Each color picker sets its alpha where the color can be see-through. These settings control the display; they do not change the LDraw colors assigned to model parts."]},

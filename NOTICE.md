@@ -1,6 +1,15 @@
 ### NOTICE
 
   <details open>
+  <summary>2026-12-19</summary>
+
+  - Turntable: set a folder in Preferences > Views > Turntable and the turntable shows its models instead of the open model, at random or by name, changing after a set time, on the primary screen or every screen with the same or a different model each, at the frame rate you choose
+  - Command line: studworx --turntable shows a model or a folder of models turning full screen on its own until any input, for example as a screen saver, with an option for every turntable setting
+  - Keyboard: a shortcut set for the Poses panel stays on the Poses panel instead of moving to the Joints panel
+
+  </details>
+
+  <details>
   <summary>2026-12-16</summary>
 
   - Vector Connection: the two picks are marked with round dots instead of squares, the same size as before

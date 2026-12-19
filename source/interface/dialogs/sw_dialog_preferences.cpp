@@ -2,6 +2,7 @@
 #include "sw_dialog_preferences.h"
 #include "sw_model.h"
 #include "ui_sw_dialog_preferences.h"
+#include "sw_turntable_properties.h"
 #include "sw_window_utilities.h"
 #include "sw_widget_spin_box.h"
 #include "sw_library.h"
@@ -360,6 +361,7 @@ swPreferencesDialog::swPreferencesDialog(QWidget* Parent, swPreferencesDialogOpt
 	connect(ui->povrayExecutableBrowse, &QPushButton::clicked, this, &swPreferencesDialog::PovrayExecutableBrowseClicked);
 	connect(ui->lgeoPathBrowse, &QPushButton::clicked, this, &swPreferencesDialog::LgeoPathBrowseClicked);
 	connect(ui->DefaultTemplateBrowseButton, &QToolButton::clicked, this, &swPreferencesDialog::DefaultTemplateBrowseClicked);
+	connect(ui->TurntableFolderBrowseButton, &QToolButton::clicked, this, &swPreferencesDialog::TurntableFolderBrowseClicked);
 	connect(ui->RebrickableApiKeyButton, &QToolButton::clicked, this, &swPreferencesDialog::RebrickableApiKeyButtonClicked);
 
 	// path fields end where the update buttons begin
@@ -655,13 +657,29 @@ swPreferencesDialog::swPreferencesDialog(QWidget* Parent, swPreferencesDialogOpt
 	ui->CutawaySizeSpinBox->setValue(mOptions->Preferences.mCutawaySize);
 	UpdateStudSuffix(ui->CutawaySizeSpinBox);
 	ui->CutawayEdgesCheckBox->setChecked(mOptions->Preferences.mCutawayEdges);
-	ui->TurntableIdleDurationSpinBox->SetReference();
-	swAddSpinBoxUnit(ui->TurntableIdleDurationSpinBox, tr("s"));
-	ui->TurntableIdleDurationSpinBox->setValue(mOptions->Preferences.mTurntableIdleDuration);
-	ui->TurntableTurnTimeSpinBox->SetReference();
-	swAddSpinBoxUnit(ui->TurntableTurnTimeSpinBox, tr("s"));
-	ui->TurntableTurnTimeSpinBox->setValue(mOptions->Preferences.mTurntableTurnTime);
-	ui->TurntableAxisCombo->setCurrentIndex(static_cast<int>(mOptions->Preferences.mTurntableAxis));
+	ui->TurntableFolderEdit->setText(QDir::toNativeSeparators(mOptions->Preferences.mTurntableFolder));
+
+	// turntable rows take their choices, ranges and units from the turntable settings
+
+	for (const auto& [Property, Control] : GetTurntableControls())
+	{
+		const swTurntablePropertyInformation& Information = swGetTurntablePropertyInformation(Property);
+		const int Value = swGetTurntableValue(mOptions->Preferences, Property);
+
+		if (QComboBox* Combo = qobject_cast<QComboBox*>(Control))
+		{
+			Combo->clear();
+			Combo->addItems(swGetTurntableDisplayNames(Property));
+			Combo->setCurrentIndex(Value);
+		}
+		else if (swRangeSpinBox* SpinBox = dynamic_cast<swRangeSpinBox*>(Control))
+		{
+			SpinBox->setRange(Information.mMinimum, Information.mMaximum);
+			SpinBox->SetReference();
+			swAddSpinBoxUnit(SpinBox, tr(Information.mUnit));
+			SpinBox->setValue(Value);
+		}
+	}
 
 	ui->AxisIconLocationCombo->setCurrentIndex((int)mOptions->Preferences.mAxisIconLocation);
 	ui->AxisIconLabelsCheckBox->setChecked(mOptions->Preferences.mAxisIconLabels);
@@ -1053,9 +1071,15 @@ void swPreferencesDialog::accept()
 	mOptions->Preferences.mProjectionScope = static_cast<swProjectionScope>(ui->ProjectionScopeCombo->currentIndex());
 	mOptions->Preferences.mCutawaySize = ui->CutawaySizeSpinBox->value();
 	mOptions->Preferences.mCutawayEdges = ui->CutawayEdgesCheckBox->isChecked();
-	mOptions->Preferences.mTurntableIdleDuration = ui->TurntableIdleDurationSpinBox->value();
-	mOptions->Preferences.mTurntableTurnTime = ui->TurntableTurnTimeSpinBox->value();
-	mOptions->Preferences.mTurntableAxis = static_cast<swTurntableAxis>(ui->TurntableAxisCombo->currentIndex());
+	mOptions->Preferences.mTurntableFolder = QDir::fromNativeSeparators(ui->TurntableFolderEdit->text().trimmed());
+
+	for (const auto& [Property, Control] : GetTurntableControls())
+	{
+		if (QComboBox* Combo = qobject_cast<QComboBox*>(Control))
+			swSetTurntableValue(mOptions->Preferences, Property, Combo->currentIndex());
+		else if (swRangeSpinBox* SpinBox = dynamic_cast<swRangeSpinBox*>(Control))
+			swSetTurntableValue(mOptions->Preferences, Property, SpinBox->value());
+	}
 	mOptions->Preferences.mAxisIconLocation = (swAxisIconLocation)ui->AxisIconLocationCombo->currentIndex();
 	mOptions->Preferences.mAxisIconLabels = ui->AxisIconLabelsCheckBox->isChecked();
 	mOptions->Preferences.mAxisIconNegative = ui->AxisIconNegativeCheckBox->isChecked();
@@ -1399,6 +1423,31 @@ void swPreferencesDialog::LgeoPathBrowseClicked()
 
 	if (!Result.isEmpty())
 		ui->lgeoPath->setText(QDir::toNativeSeparators(Result));
+}
+
+// use to pair every turntable setting with its row control
+std::vector<std::pair<swTurntableProperty, QWidget*>> swPreferencesDialog::GetTurntableControls() const
+{
+	return
+	{
+		{ swTurntableProperty::IdleDuration, ui->TurntableIdleDurationSpinBox },
+		{ swTurntableProperty::TurnTime, ui->TurntableTurnTimeSpinBox },
+		{ swTurntableProperty::Axis, ui->TurntableAxisCombo },
+		{ swTurntableProperty::Folders, ui->TurntableFoldersCombo },
+		{ swTurntableProperty::Order, ui->TurntableOrderCombo },
+		{ swTurntableProperty::Change, ui->TurntableChangeSpinBox },
+		{ swTurntableProperty::Screens, ui->TurntableScreensCombo },
+		{ swTurntableProperty::Models, ui->TurntableModelsCombo },
+		{ swTurntableProperty::FrameRate, ui->TurntableFrameRateSpinBox }
+	};
+}
+
+void swPreferencesDialog::TurntableFolderBrowseClicked()
+{
+	const QString Result = QFileDialog::getExistingDirectory(this, tr("Select Turntable Folder"), ui->TurntableFolderEdit->text());
+
+	if (!Result.isEmpty())
+		ui->TurntableFolderEdit->setText(QDir::toNativeSeparators(Result));
 }
 
 void swPreferencesDialog::DefaultTemplateBrowseClicked()

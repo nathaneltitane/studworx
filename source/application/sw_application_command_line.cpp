@@ -5,6 +5,8 @@
 #include "sw_dialog_preferences.h"
 #include "sw_object_camera.h"
 #include "sw_window_utilities.h"
+#include "sw_turntable_properties.h"
+#include <QFileInfo>
 
 swCommandLineOptions swApplication::ParseCommandLineOptions()
 {
@@ -659,6 +661,8 @@ swCommandLineOptions swApplication::ParseCommandLineOptions()
 			Options.StdOut += tr("  --export-pages [folder]: Save each instruction page as a PNG image at the page setup size, named after the model with its page number, beside the model or in the folder.\n");
 			Options.StdOut += tr("  --export-povray [outfile.pov]: Export the model to POV-Ray format.\n");
 			Options.StdOut += tr("  --render-povray [outfile.png]: Render the model with POV-Ray using the POV-Ray window settings, the picture width and height, and the transparent background.\n");
+			Options.StdOut += tr("\nTurntable:\n");
+			Options.StdOut += swGetTurntableHelp();
 			Options.StdOut += tr("\nSettings:\n");
 			Options.StdOut += tr("  --import-settings <infile.ini>: Import the application settings and exit.\n");
 			Options.StdOut += tr("  --export-settings <outfile.ini>: Export the application settings and exit.\n");
@@ -674,11 +678,62 @@ swCommandLineOptions swApplication::ParseCommandLineOptions()
 			Options.StdOut += QLatin1String("\n");
 			Options.Exit = true;
 		}
+		else if (Option == QLatin1String(SW_TURNTABLE_OPTION))
+		{
+			if (ParseString(Options.Turntable.mPath, false))
+				Options.Turntable.mEnabled = true;
+		}
+		else if (std::optional<swTurntableProperty> TurntableProperty = swFindTurntableOption(Option))
+		{
+			QString ValueText;
+
+			if (ParseString(ValueText, true))
+			{
+				const std::optional<int> Value = swParseTurntableValue(*TurntableProperty, ValueText);
+
+				if (Value)
+					Options.Turntable.mValues[static_cast<int>(*TurntableProperty)] = *Value;
+				else
+				{
+					Options.StdErr += tr("Invalid parameter value specified for the '%1' option: '%2'.\n").arg(Option, ValueText);
+					Options.ParseOK = false;
+				}
+			}
+		}
 		else
 		{
 			Options.StdErr += tr("Unknown option: '%1'.\n").arg(Option);
 			Options.ParseOK = false;
 		}
+	}
+
+	// turntable settings only apply to a turntable run
+
+	if (!Options.Turntable.mEnabled)
+	{
+		for (const swTurntablePropertyInformation& Information : swGetTurntableProperties())
+		{
+			if (Options.Turntable.mValues[static_cast<int>(Information.mProperty)])
+			{
+				Options.StdErr += tr("The '%1' option needs the '%2' option.\n").arg(QLatin1String(Information.mOptionName), QLatin1String(SW_TURNTABLE_OPTION));
+				Options.ParseOK = false;
+			}
+		}
+	}
+	else if (Options.HasSaveAndExit())
+	{
+		Options.StdErr += tr("The '%1' option cannot be combined with saving or exporting.\n").arg(QLatin1String(SW_TURNTABLE_OPTION));
+		Options.ParseOK = false;
+	}
+	else if (Options.Turntable.mPath.isEmpty() && swGetProfileString(SW_PROFILE_TURNTABLE_FOLDER).isEmpty())
+	{
+		Options.StdErr += tr("The '%1' option needs a model or folder, or a turntable folder set in the preferences.\n").arg(QLatin1String(SW_TURNTABLE_OPTION));
+		Options.ParseOK = false;
+	}
+	else if (!QFileInfo::exists(Options.Turntable.mPath.isEmpty() ? swGetProfileString(SW_PROFILE_TURNTABLE_FOLDER) : Options.Turntable.mPath))
+	{
+		Options.StdErr += tr("The model or folder '%1' given to the '%2' option does not exist.\n").arg(Options.Turntable.mPath, QLatin1String(SW_TURNTABLE_OPTION));
+		Options.ParseOK = false;
 	}
 
 	if (Options.AutomateEdgeColor && swIsHighContrast(Options.StudStyle))

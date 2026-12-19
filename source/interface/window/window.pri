@@ -10,6 +10,7 @@ SOURCES += \
 	$$PWD/sw_window_main_project.cpp \
 	$$PWD/sw_window_main_update.cpp \
 	$$PWD/sw_window_main_view.cpp \
+	$$PWD/sw_window_turntable.cpp \
 	$$PWD/sw_window_utilities.cpp \
 	$$PWD/sw_window_utilities_docks.cpp \
 	$$PWD/sw_window_utilities_icons.cpp \
@@ -18,4 +19,5 @@ SOURCES += \
 
 HEADERS += \
 	$$PWD/sw_window_main.h \
+	$$PWD/sw_window_turntable.h \
 	$$PWD/sw_window_utilities.h

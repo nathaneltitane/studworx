@@ -1,10 +1,13 @@
 #pragma once
 
 #include "sw_math.h"
+#include "sw_turntable_selection.h"
+#include "sw_turntable_properties.h"
 #include <array>
 
 class Project;
 class swPartsLibrary;
+class swTurntable;
 enum class swViewCubeLocation;
 
 enum class swShadingMode
@@ -124,6 +127,20 @@ enum class swTurntableAxis
 	Z
 };
 
+// The screens the turntable fills.
+enum class swTurntableScreens
+{
+	Primary,
+	All
+};
+
+// Whether every screen of the turntable shows the same model.
+enum class swTurntableModels
+{
+	Same,
+	Different
+};
+
 // The views a projection change applies to.
 enum class swProjectionScope
 {
@@ -201,6 +218,13 @@ public:
 	int mTurntableIdleDuration;
 	int mTurntableTurnTime;
 	swTurntableAxis mTurntableAxis;
+	QString mTurntableFolder;
+	swTurntableFolders mTurntableFolders;
+	swTurntableOrder mTurntableOrder;
+	int mTurntableChange;
+	swTurntableScreens mTurntableScreens;
+	swTurntableModels mTurntableModels;
+	int mTurntableFrameRate;
 	swAxisIconLocation mAxisIconLocation;
 	int mAxisIconSize;
 	bool mAxisIconLabels;
@@ -429,6 +453,8 @@ struct swCommandLineOptions
 	QString StdErr;
 
 	// Tells if only settings transfer.
+	swTurntableOptions Turntable;
+
 	bool HasSaveAndExit() const
 	{
 		return SaveImage || SaveFlatten || SaveUndo || SaveResave || SaveWavefront || Save3DS || SaveCOLLADA || SaveKMZ || SaveCSV || SaveBrickLink || SaveHTML || SavePDF || SavePages || SavePOVRay || RenderPOVRay;
@@ -483,6 +509,7 @@ public:
 
 	Project* mProject = nullptr;
 	swPartsLibrary* mLibrary = nullptr;
+	swTurntable* mTurntable = nullptr;
 	swPreferences mPreferences;
 	QByteArray mClipboard;
 

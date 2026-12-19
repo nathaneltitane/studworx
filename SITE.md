@@ -68,7 +68,7 @@ Models are plain LDraw text files in LeoCAD's format, so they open in either pro
 
 ### Command line
 
-studworx model.ldr opens a model. The options below work without opening a window, and man studworx describes each one.
+studworx model.ldr opens a model. The options below work without opening the main window, and man studworx describes each one.
 
 | Options | What they do |
 | --- | --- |
@@ -91,6 +91,7 @@ studworx model.ldr opens a model. The options below work without opening a windo
 | --export-pdf | Print the instruction pages to a PDF file, with an optional file name |
 | --export-pages | Save each instruction page as a picture, with an optional folder |
 | --render-povray | Render with POV-Ray, with an optional file name |
+| --turntable, --turntable-turn-time, --turntable-axis, --turntable-folders, --turntable-order, --turntable-change, --turntable-screens, --turntable-models, --turntable-frame-rate | Show a model or a folder of models turning full screen on their own until any input, for example as a screen saver, with the turntable settings of the preferences or your own |
 | --import-settings, --export-settings | Settings as an ini file |
 | --import-keyboard-shortcuts, --export-keyboard-shortcuts, --import-mouse-shortcuts, --export-mouse-shortcuts | Keyboard and mouse shortcuts |
 | --import-categories, --export-categories | Part categories |
@@ -329,6 +330,7 @@ Look at a model from any side, see inside it without changing it, and measure it
 ![Camera bar](resources/images/views-feature-camera-bar.png)
 ![XZ and YZ height grids](resources/images/views-feature-height-grids.png)
 ![Idle turntable](resources/images/views-feature-idle-turntable.gif)
+![Screen saver](resources/images/views-feature-screen-saver.png)
 
 - **View cube.** Chamfered edges and corners: click any of its 6 faces, 12 edges or 8 corners for that view.
 - **View cube settings.** Put the view cube in any corner, at any size, with your own colors, and full or short names on its faces.
@@ -344,6 +346,8 @@ Look at a model from any side, see inside it without changing it, and measure it
 - **Grids.** A base grid under the model and height grids beside it grow with the model, so you can always see how big it is in studs and plates. Turn each grid and axis line on or off.
 - **Grid settings.** Line spacing, stud and line colors, and Height Grids Behind Model to keep the height grids behind the parts.
 - **Idle turntable.** The model turns full screen around the X, Y or Z axis when you leave StudWorx idle. Any input ends it. The idle time and the time for one turn are set in Preferences.
+- **Turntable folder.** Set a folder in Preferences and the turntable shows its models instead of the open model: at random, every model once before any repeats, or by name, from the folder alone or its subfolders too, changing to the next model after a set time. It fills the primary screen or every screen, with the same model or a different one on each, at a frame rate of your choice.
+- **Screen saver.** studworx --turntable with a model or a folder, or the turntable folder of the preferences, shows the turntable on its own, without the main window, until any key, click or mouse movement, so a screen saver or idle program can start it. Every turntable setting has its own option, and the preferences fill in the rest.
 
 ## Steps
 

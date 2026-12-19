@@ -85,6 +85,13 @@ static swProfileEntry gProfileEntries[SW_PROFILE_KEY_COUNT] =
 	swProfileEntry("Settings", "TurntableIdleDuration", 300),                                                  // SW_PROFILE_TURNTABLE_IDLE_DURATION
 	swProfileEntry("Settings", "TurntableTurnTime", 30),                                                   // SW_PROFILE_TURNTABLE_TURN_TIME
 	swProfileEntry("Settings", "TurntableAxis", static_cast<int>(swTurntableAxis::Z)),                     // SW_PROFILE_TURNTABLE_AXIS
+	swProfileEntry("Settings", "TurntableFolder", ""),                                                     // SW_PROFILE_TURNTABLE_FOLDER
+	swProfileEntry("Settings", "TurntableFolders", static_cast<int>(swTurntableFolders::All)),             // SW_PROFILE_TURNTABLE_FOLDERS
+	swProfileEntry("Settings", "TurntableOrder", static_cast<int>(swTurntableOrder::Random)),              // SW_PROFILE_TURNTABLE_ORDER
+	swProfileEntry("Settings", "TurntableChange", 0),                                                      // SW_PROFILE_TURNTABLE_CHANGE
+	swProfileEntry("Settings", "TurntableScreens", static_cast<int>(swTurntableScreens::All)),             // SW_PROFILE_TURNTABLE_SCREENS
+	swProfileEntry("Settings", "TurntableModels", static_cast<int>(swTurntableModels::Different)),         // SW_PROFILE_TURNTABLE_MODELS
+	swProfileEntry("Settings", "TurntableFrameRate", 60),                                                  // SW_PROFILE_TURNTABLE_FRAME_RATE
 	swProfileEntry("Settings", "DrawAxesLocation", static_cast<int>(swAxisIconLocation::BottomLeft)),      // SW_PROFILE_DRAW_AXES_LOCATION
 	swProfileEntry("Settings", "AxisIconSize", 96),                                                       // SW_PROFILE_AXIS_ICON_SIZE
 	swProfileEntry("Settings", "AxisIconLabels", 1),                                                      // SW_PROFILE_AXIS_ICON_LABELS

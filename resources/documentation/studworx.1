@@ -316,6 +316,51 @@ Exports the model to POV-Ray format.
 Renders the model with POV-Ray 3.7 or newer into a PNG picture, using the POV-Ray window settings with the picture width, height and transparency from \fB\-w\fR, \fB\-\-height\fR and \fB\-\-transparent\fR. POV-Ray is found in the Preferences path, the PATH, Flatpak or Snap.
 
 .TP
+\fB\-\-turntable \fR[\fIpath\fR]
+.br
+Shows the model, or the models of the folder, or without a path the models of the turntable folder set in the preferences, turning full screen on its own without the main window until any key, click or mouse movement, like the idle turntable. The turntable options below default to the Turntable settings of the Views preferences. Prints the name of each model it shows, skips files that show nothing and exits with an error when no model can be shown. It cannot be combined with saving or exporting.
+
+.TP
+\fB\-\-turntable\-turn\-time \fIseconds
+.br
+Sets how long the model takes for one full turn, between 5 and 600 seconds.
+
+.TP
+\fB\-\-turntable\-axis \fIx|y|z
+.br
+Sets the axis the model turns around, z turns it upright.
+
+.TP
+\fB\-\-turntable\-folders \fItop|all
+.br
+Reads the models of the folder only, or of its subfolders too.
+
+.TP
+\fB\-\-turntable\-order \fIrandom|name
+.br
+Shows the models of a folder at random, every model once before any repeats, or by name.
+
+.TP
+\fB\-\-turntable\-change \fIseconds
+.br
+Sets how long each model shows before the next one, between 0 and 3600 seconds, 0 keeps the first model.
+
+.TP
+\fB\-\-turntable\-screens \fIprimary|all
+.br
+Fills the primary screen only, or every screen.
+
+.TP
+\fB\-\-turntable\-models \fIsame|different
+.br
+Shows the same model on every screen, or a different one on each.
+
+.TP
+\fB\-\-turntable\-frame\-rate \fIframes
+.br
+Sets how many frames a second the model turns at, between 5 and 120, fewer use less graphics power.
+
+.TP
 \fB\-\-import\-settings \fIinfile.ini
 .br
 Imports the application settings and exits.
@@ -381,6 +426,11 @@ Set ``QT_QPA_PLATFORM'' to choose another platform.
 .PP
 This will start StudWorx, load the file "car.ldr", create a png called
 "car.png" with a resolution of 640x480 and exit when done.
+.PP
+ $ studworx \-\-turntable ~/Models \-\-turntable\-change 60
+.PP
+This will show a random model of the folder "~/Models" turning full screen on
+every screen, a different one on each, changing every minute until any input.
 
 .SH FILES
 .TP
