@@ -30,7 +30,7 @@ that translucent pixels keep their color and opaque images keep the background
 A long bar saved with `--camera-orbit` from the side and from the end must stay
 centered and keep its height, where `--camera-angles` zooms in on the end.
 The turntable folder source must list every model type the open dialog lists in
-natural name order, read subfolders only with all folders, wrap around in name
+natural name order under the C locale too, read subfolders only with all folders, wrap around in name
 order, show every model once before any repeats in random order without starting
 a round with the model just shown, and never pick a skipped file again. With
 `SW_TEST_BINARY` set, the turntable options must refuse unknown and out of range

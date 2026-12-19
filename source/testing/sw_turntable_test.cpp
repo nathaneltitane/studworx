@@ -1,6 +1,7 @@
 #include "sw_global.h"
 #include "sw_tests.h"
 #include "sw_turntable_selection.h"
+#include <QScopeGuard>
 
 // use to write a small model of one brick from the test library, or an empty file without a brick
 static void swWriteTurntableModel(const QString& FileName, int ColorIndex)
@@ -30,6 +31,11 @@ static void swWriteTurntableLibrary(const QString& Folder)
 // missing path work too
 void swTests::TurntableSelectionPicksModels()
 {
+	// name order must not lean on the locale, the c locale of build machines has no numeric collation
+	const QLocale LocaleDefault;
+	QLocale::setDefault(QLocale::c());
+	const auto LocaleRestore = qScopeGuard([&LocaleDefault]() { QLocale::setDefault(LocaleDefault); });
+
 	QTemporaryDir Folder;
 	QVERIFY(Folder.isValid());
 	QVERIFY(QDir(Folder.path()).mkpath("sub"));

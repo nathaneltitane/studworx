@@ -1,5 +1,4 @@
 #include "sw_turntable_selection.h"
-#include <QCollator>
 #include <QDirIterator>
 #include <QFileInfo>
 #include <algorithm>
@@ -16,6 +15,67 @@ swTurntableSelection::swTurntableSelection()
 const QStringList& swTurntableSelection::GetModelSuffixes()
 {
 	return gTurntableModelSuffixes;
+}
+
+// use to compare names the way people count, digit runs by value and letters without case, whatever the locale
+// qcollator drops its numeric mode under the c locale, so the order is worked out here
+static int swTurntableNameCompare(const QString& First, const QString& Second)
+{
+	int FirstIndex = 0;
+	int SecondIndex = 0;
+
+	while (FirstIndex < First.size() && SecondIndex < Second.size())
+	{
+		if (First[FirstIndex].isDigit() && Second[SecondIndex].isDigit())
+		{
+			int FirstEnd = FirstIndex;
+			int SecondEnd = SecondIndex;
+
+			while (FirstEnd < First.size() && First[FirstEnd].isDigit())
+				FirstEnd++;
+
+			while (SecondEnd < Second.size() && Second[SecondEnd].isDigit())
+				SecondEnd++;
+
+			// leading zeros do not count, then the longer run is the larger number
+			while (FirstIndex < FirstEnd - 1 && First[FirstIndex] == QLatin1Char('0'))
+				FirstIndex++;
+
+			while (SecondIndex < SecondEnd - 1 && Second[SecondIndex] == QLatin1Char('0'))
+				SecondIndex++;
+
+			const int FirstLength = FirstEnd - FirstIndex;
+			const int SecondLength = SecondEnd - SecondIndex;
+
+			if (FirstLength != SecondLength)
+				return FirstLength < SecondLength ? -1 : 1;
+
+			const int Digits = QStringView(First).mid(FirstIndex, FirstLength).compare(QStringView(Second).mid(SecondIndex, SecondLength));
+
+			if (Digits != 0)
+				return Digits;
+
+			FirstIndex = FirstEnd;
+			SecondIndex = SecondEnd;
+
+			continue;
+		}
+
+		const ushort FirstLetter = First[FirstIndex].toCaseFolded().unicode();
+		const ushort SecondLetter = Second[SecondIndex].toCaseFolded().unicode();
+
+		if (FirstLetter != SecondLetter)
+			return FirstLetter < SecondLetter ? -1 : 1;
+
+		FirstIndex++;
+		SecondIndex++;
+	}
+
+	if (FirstIndex < First.size() || SecondIndex < Second.size())
+		return FirstIndex < First.size() ? 1 : -1;
+
+	// names equal but for case or zeros keep one fixed order
+	return First.compare(Second);
 }
 
 // use to read one model file or every model of a folder, sorted by name so both orders start from the same list
@@ -43,13 +103,9 @@ void swTurntableSelection::SetSource(const QString& Path, swTurntableFolders Fol
 		while (FileIterator.hasNext())
 			mFiles.append(FileIterator.next());
 
-		QCollator Collator;
-		Collator.setNumericMode(true);
-		Collator.setCaseSensitivity(Qt::CaseInsensitive);
-
-		std::sort(mFiles.begin(), mFiles.end(), [&Collator](const QString& First, const QString& Second)
+		std::sort(mFiles.begin(), mFiles.end(), [](const QString& First, const QString& Second)
 		{
-			return Collator.compare(First, Second) < 0;
+			return swTurntableNameCompare(First, Second) < 0;
 		});
 	}
 }
