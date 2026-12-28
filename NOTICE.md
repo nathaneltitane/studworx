@@ -1,6 +1,13 @@
 ### NOTICE
 
   <details open>
+  <summary>2026-12-28</summary>
+
+  - Turntable: a model that closed StudWorx as the turntable started it, as a screen saver too, now shows and turns
+
+  </details>
+
+  <details>
   <summary>2026-12-19</summary>
 
   - Turntable: set a folder in Preferences > Views > Turntable and the turntable shows its models instead of the open model, at random or by name, changing after a set time, on the primary screen or every screen with the same or a different model each, at the frame rate you choose

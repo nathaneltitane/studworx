@@ -441,6 +441,8 @@ bool Project::LoadDocument(const QByteArray& FileData, const QString& FileName, 
 	if (!mIsPreview)
 		parent = gMainWindow;
 
+	// the active model goes with the models it belongs to, a load that keeps it would leave it dangling (turntable crash 2026-12-28)
+	mActiveModel = nullptr;
 	mModels.clear();
 	mDocumentBlocks.clear();
 	mLoadWarnings.clear();
@@ -519,6 +521,9 @@ bool Project::LoadDocument(const QByteArray& FileData, const QString& FileName, 
 			Model->SetFileName(ModelName);
 		}
 	}
+
+	// the first model is active until the caller picks another, the turntable and previews read it straight after the load
+	mActiveModel = mModels.front().get();
 
 	swModel::DistributePoses(mModels);
 
