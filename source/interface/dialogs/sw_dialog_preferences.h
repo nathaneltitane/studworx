@@ -131,7 +131,7 @@ private slots:
 	void LgeoPathBrowseClicked();
 	void LgeoPathDownloadButtonClicked();
 	void DefaultTemplateBrowseClicked();
-	void TurntableFolderBrowseClicked();
+	void TurntableDirectoryBrowseClicked();
 	void ColorThemeCurrentIndexChanged(int Index);
 	void ColorButtonClicked();
 	void AutomateEdgeColor();

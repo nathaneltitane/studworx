@@ -1164,12 +1164,12 @@
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2041"/>
-        <source>View.Terminal.GoToModelFolder</source>
+        <source>View.Terminal.GoToModelDirectory</source>
         <translation>视图.终端.转到模型文件夹</translation>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2050"/>
-        <source>View.Terminal.OpenModelFolder</source>
+        <source>View.Terminal.OpenModelDirectory</source>
         <translation>视图.终端.打开模型文件夹</translation>
     </message>
     <message>
@@ -3261,17 +3261,17 @@
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2033"/>
-        <source>Follow Model Folder</source>
+        <source>Follow Model Directory</source>
         <translation>跟随模型文件夹</translation>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2042"/>
-        <source>Go to Model Folder</source>
+        <source>Go to Model Directory</source>
         <translation>转到模型文件夹</translation>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2051"/>
-        <source>Open Model Folder</source>
+        <source>Open Model Directory</source>
         <translation>打开模型文件夹</translation>
     </message>
     <message>
@@ -4814,7 +4814,7 @@
     </message>
     <message>
         <location filename="../../source/core/sw_project_file.cpp" line="389"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="498"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="500"/>
         <source>Could not open file &apos;%1&apos;:
 The file format is not recognized.</source>
         <translation>无法打开文件 &apos;%1&apos;：
@@ -4831,7 +4831,7 @@ The file format is not recognized.</source>
         <location filename="../../source/core/sw_project_file.cpp" line="389"/>
         <location filename="../../source/core/sw_project_file.cpp" line="399"/>
         <location filename="../../source/core/sw_project_file.cpp" line="408"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="498"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="500"/>
         <source>Load Model</source>
         <translation>加载模型</translation>
     </message>
@@ -4843,8 +4843,8 @@ File format is not recognized.</source>
  文件格式无法识别。</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_project_file.cpp" line="601"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="703"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="606"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="708"/>
         <source>Could not write all model data.</source>
         <translation>无法写入所有模型数据。</translation>
     </message>
@@ -4912,17 +4912,17 @@ File format is not recognized.</source>
         <translation>无法保留子模型名称 &apos;%1&apos;。</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_project_file.cpp" line="822"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="827"/>
         <source>Cannot export different submodels named &apos;%1&apos;.</source>
         <translation>无法导出名为 &apos;%1&apos; 的不同子模型。</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_project_file.cpp" line="872"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="877"/>
         <source>Could not serialize all model data.</source>
         <translation>无法序列化所有模型数据。</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_project_file.cpp" line="910"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="915"/>
         <source>Cannot export different embedded data named &apos;%1&apos;.</source>
         <translation>无法导出名为 &apos;%1&apos; 的不同嵌入数据。</translation>
     </message>
@@ -4998,12 +4998,12 @@ File format is not recognized.</source>
         <location filename="../../source/core/sw_project_export_html.cpp" line="678"/>
         <location filename="../../source/core/sw_project_export_html.cpp" line="714"/>
         <location filename="../../source/core/sw_project_export_html.cpp" line="747"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="585"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="601"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="612"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="690"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="703"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="707"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="590"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="606"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="617"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="695"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="708"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="712"/>
         <source>Could not write file &apos;%1&apos;:
 %2</source>
         <translation>无法写入文件 &apos;%1&apos;：
@@ -5041,7 +5041,7 @@ File format is not recognized.</source>
     </message>
     <message>
         <location filename="../../source/core/sw_project_export_html.cpp" line="447"/>
-        <source>Could not create folder &apos;%1&apos;.</source>
+        <source>Could not create directory &apos;%1&apos;.</source>
         <translation>无法创建文件夹 &apos;%1&apos;。</translation>
     </message>
     <message>
@@ -5147,7 +5147,7 @@ File format is not recognized.</source>
     </message>
     <message>
         <location filename="../../source/core/sw_project_export_povray.cpp" line="497"/>
-        <source>Could not find LGEO files in folder &apos;%1&apos;.</source>
+        <source>Could not find LGEO files in directory &apos;%1&apos;.</source>
         <translation>在文件夹 &apos;%1&apos; 中找不到 LGEO 文件。</translation>
     </message>
     <message>
@@ -7813,17 +7813,17 @@ File format is not recognized.</source>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2034"/>
-        <source>Toggle changing the terminal to the folder of each model that is opened</source>
+        <source>Toggle changing the terminal to the directory of each model that is opened</source>
         <translation>切换将终端切换到所打开每个模型所在的文件夹</translation>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2043"/>
-        <source>Change the terminal to the folder of the current model</source>
+        <source>Change the terminal to the directory of the current model</source>
         <translation>将终端切换到当前模型所在的文件夹</translation>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2052"/>
-        <source>Open the model folder</source>
+        <source>Open the model directory</source>
         <translation>打开模型文件夹</translation>
     </message>
     <message>
@@ -8541,7 +8541,7 @@ File format is not recognized.</source>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="83"/>
-        <source>&lt;p&gt;&lt;b&gt;Save As&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Save the current model under a new name or in a new folder. The extension is added when left out: .ldr for a single model, .mpd for a model with submodels or embedded data.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Save As&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Save the current model under a new name or in a new directory. The extension is added when left out: .ldr for a single model, .mpd for a model with submodels or embedded data.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;另存为&lt;/b&gt;&lt;/p&gt;&lt;p&gt;将当前模型以新名称或保存到新文件夹。若未填写扩展名则自动添加：单个模型为 .ldr，含子模型或嵌入数据的模型为 .mpd。&lt;/p&gt;</translation>
     </message>
     <message>
@@ -8571,7 +8571,7 @@ File format is not recognized.</source>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="137"/>
-        <source>&lt;p&gt;&lt;b&gt;HTML&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Open the Instructions window to export the building instructions as styled HTML pages in a folder named after the model.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;HTML&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Open the Instructions window to export the building instructions as styled HTML pages in a directory named after the model.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;HTML&lt;/b&gt;&lt;/p&gt;&lt;p&gt;打开说明书窗口，将搭建说明导出为带样式的 HTML 页面，保存在以模型命名的文件夹中。&lt;/p&gt;</translation>
     </message>
     <message>
@@ -8724,7 +8724,7 @@ File format is not recognized.</source>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="434"/>
-        <source>&lt;p&gt;&lt;b&gt;Part Connections&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Use the connection shapes of the LDCad shadow library to find connected parts, for Select Connected Parts, joints and Explode. The shadow library folder is chosen in Preferences.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Part Connections&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Use the connection shapes of the LDCad shadow library to find connected parts, for Select Connected Parts, joints and Explode. The shadow library directory is chosen in Preferences.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;零件连接&lt;/b&gt;&lt;/p&gt;&lt;p&gt;使用 LDCad 阴影库的连接形状查找相连的零件，供选择相连零件、关节和分解使用。阴影库文件夹在偏好设置中选择。&lt;/p&gt;</translation>
     </message>
     <message>
@@ -9233,12 +9233,12 @@ File format is not recognized.</source>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2035"/>
-        <source>&lt;p&gt;&lt;b&gt;Follow Model Folder&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the terminal to the folder of each model you open.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Follow Model Directory&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the terminal to the directory of each model you open.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;跟随模型文件夹&lt;/b&gt;&lt;/p&gt;&lt;p&gt;将终端移到您打开的每个模型所在的文件夹。&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2044"/>
-        <source>&lt;p&gt;&lt;b&gt;Go to Model Folder&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the terminal to the folder of the current model.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Go to Model Directory&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the terminal to the directory of the current model.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;转到模型文件夹&lt;/b&gt;&lt;/p&gt;&lt;p&gt;将终端移到当前模型所在的文件夹。&lt;/p&gt;</translation>
     </message>
     <message>
@@ -10070,7 +10070,7 @@ File format is not recognized.</source>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2053"/>
-        <source>&lt;p&gt;&lt;b&gt;Open Model Folder&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Open the folder of the current model in the file manager. The button is unavailable until the model is saved to a file.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Open Model Directory&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Open the directory of the current model in the file manager. The button is unavailable until the model is saved to a file.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;打开模型文件夹&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在文件管理器中打开当前模型所在的文件夹。在模型保存为文件之前，此按钮不可用。&lt;/p&gt;</translation>
     </message>
 </context>
@@ -10426,9 +10426,9 @@ Pictures:
     </message>
     <message>
         <location filename="../../source/application/sw_application_command_line.cpp" line="659"/>
-        <source>  --export-html [folder]: Create HTML instructions in a folder named after the model inside the folder.
+        <source>  --export-html [directory]: Create HTML instructions in a directory named after the model inside the directory.
 </source>
-        <translation>  --export-html [folder]: 在该文件夹内以模型命名的文件夹中创建 HTML 说明书。
+        <translation>  --export-html [directory]: 在该文件夹内以模型命名的文件夹中创建 HTML 说明书。
 </translation>
     </message>
     <message>
@@ -10447,7 +10447,7 @@ Pictures:
     </message>
     <message>
         <location filename="../../source/application/sw_application.cpp" line="752"/>
-        <source>Could not create a temporary folder for the POV-Ray scene.
+        <source>Could not create a temporary directory for the POV-Ray scene.
 </source>
         <translation>无法为 POV-Ray 场景创建临时文件夹。
 </translation>
@@ -10942,10 +10942,10 @@ Rendering:
         <translation type="obsolete">  -csv, --export-csv &lt;outfile.csv&gt;: 导出csv格式使用的片段列表.</translation>
     </message>
     <message>
-        <source>  -html, --export-html &lt;folder&gt;: Create an HTML page for the model.
+        <source>  -html, --export-html &lt;directory&gt;: Create an HTML page for the model.
 </source>
         <translatorcomment>Machine-translated draft (Google Translate); requires human review.</translatorcomment>
-        <translation type="obsolete">  -html, --export-html &lt;folder&gt;：为模型创建 HTML 页面.</translation>
+        <translation type="obsolete">  -html, --export-html &lt;directory&gt;：为模型创建 HTML 页面.</translation>
     </message>
     <message>
         <location filename="../../source/application/sw_application_command_line.cpp" line="667"/>
@@ -11163,7 +11163,7 @@ Rendering:
     </message>
     <message>
         <location filename="../../source/application/sw_application.cpp" line="1093"/>
-        <source>Failed to create folder &apos;%1&apos;.
+        <source>Failed to create directory &apos;%1&apos;.
 </source>
         <translation type="unfinished"></translation>
     </message>
@@ -11398,7 +11398,7 @@ Export:
     </message>
     <message>
         <location filename="../../source/application/sw_application_command_line.cpp" line="661"/>
-        <source>  --export-pages [folder]: Save each instruction page as a PNG image at the page setup size, named after the model with its page number, beside the model or in the folder.
+        <source>  --export-pages [directory]: Save each instruction page as a PNG image at the page setup size, named after the model with its page number, beside the model or in the directory.
 </source>
         <translation type="unfinished"></translation>
     </message>
@@ -11441,13 +11441,13 @@ Information:
     </message>
     <message>
         <location filename="../../source/application/sw_application_command_line.cpp" line="730"/>
-        <source>The &apos;%1&apos; option needs a model or folder, or a turntable folder set in the preferences.
+        <source>The &apos;%1&apos; option needs a model or directory, or a turntable directory set in the preferences.
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/application/sw_application_command_line.cpp" line="735"/>
-        <source>The model or folder &apos;%1&apos; given to the &apos;%2&apos; option does not exist.
+        <source>The model or directory &apos;%1&apos; given to the &apos;%2&apos; option does not exist.
 </source>
         <translation type="unfinished"></translation>
     </message>
@@ -11792,7 +11792,7 @@ Download one from %1 and pass it with --library.</source>
         <translation type="vanished">  -csv, --export-csv &lt;输出文件.csv&gt;: 以 CSV 格式导出使用的零件列表。</translation>
     </message>
     <message>
-        <source>  -html, --export-html &lt;folder&gt;: Create an HTML page for the model.</source>
+        <source>  -html, --export-html &lt;directory&gt;: Create an HTML page for the model.</source>
         <translation type="vanished">  -html, --export-html &lt;文件夹&gt;: 为模型创建 HTML 页面。</translation>
     </message>
     <message>
@@ -11893,12 +11893,12 @@ Download one from %1 and pass it with --library.</source>
     </message>
     <message>
         <location filename="../../source/application/sw_turntable_properties.cpp" line="24"/>
-        <source>Read models from the folder only, or from its subfolders too.</source>
+        <source>Read models from the directory only, or from its subdirectories too.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/application/sw_turntable_properties.cpp" line="29"/>
-        <source>Show the models of a folder at random, every model once before any repeats, or by name.</source>
+        <source>Show the models of a directory at random, every model once before any repeats, or by name.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -11928,7 +11928,7 @@ Download one from %1 and pass it with --library.</source>
     </message>
     <message>
         <location filename="../../source/application/sw_turntable_properties.cpp" line="203"/>
-        <source>  %1 [path]: Show a model, or the models of a folder, turning full screen until any input, the turntable folder of the preferences without a path. The options below default to the turntable preferences.
+        <source>  %1 [path]: Show a model, or the models of a directory, turning full screen until any input, the turntable directory of the preferences without a path. The options below default to the turntable preferences.
 </source>
         <translation type="unfinished"></translation>
     </message>
@@ -12708,12 +12708,12 @@ Download one from %1 and pass it with --library.</source>
         <translation type="obsolete">LDraw 导入 TN 附加路径</translation>
     </message>
     <message>
-        <source>&lt;p&gt;&lt;b&gt;Add-on Paths&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Set the files and folders used by the selected importer. Use Browse to locate an entry. TN and MM use different optional paths. Configure Blender first to enable these controls.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Add-on Paths&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Set the files and directories used by the selected importer. Use Browse to locate an entry. TN and MM use different optional paths. Configure Blender first to enable these controls.&lt;/p&gt;</source>
         <translatorcomment>Machine-translated draft (Google Translate); requires human review.</translatorcomment>
         <translation type="obsolete">&lt;p&gt;&lt;b&gt;附加路径&lt;/b&gt;&lt;/p&gt;&lt;p&gt;设置所选导入器使用的文件和文件夹。使用浏览来查找条目。 TN和MM使用不同的可选路径。首先配置 Blender 以启用这些控件。&lt;/p&gt;</translation>
     </message>
     <message>
-        <source>Choose a file or folder for %1.</source>
+        <source>Choose a file or directory for %1.</source>
         <translatorcomment>Machine-translated draft (Google Translate); requires human review.</translatorcomment>
         <translation type="obsolete">选择 %1 的文件或文件夹。</translation>
     </message>
@@ -13539,7 +13539,7 @@ Download one from %1 and pass it with --library.</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_export_bricklink.cpp" line="96"/>
-        <source>The comma or tab separated file the part exceptions are kept in, the StudWorx data folder keeps it when empty.</source>
+        <source>The comma or tab separated file the part exceptions are kept in, the StudWorx data directory keeps it when empty.</source>
         <translation>保存零件例外的逗号或制表符分隔文件，留空时由 StudWorx 数据文件夹保存。</translation>
     </message>
     <message>
@@ -14427,8 +14427,8 @@ Choose where to save it and download the latest %3 now?</source>
         <translation type="vanished">常规</translation>
     </message>
     <message>
-        <source>Output Folder:</source>
-        <oldsource>Output folder:</oldsource>
+        <source>Output Directory:</source>
+        <oldsource>Output directory:</oldsource>
         <translation type="obsolete">输出文件夹:</translation>
     </message>
     <message>
@@ -14469,27 +14469,27 @@ Choose where to save it and download the latest %3 now?</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_html.ui"/>
-        <source>&lt;p&gt;&lt;b&gt;Export HTML&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Create browser-viewable building instructions and PNG images in the output folder. Choose which models to include, how to organize the step pages, and where to show parts lists.&lt;/p&gt;&lt;p&gt;Keep the generated HTML and image files together when copying or sharing the instructions.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Export HTML&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Create browser-viewable building instructions and PNG images in the output directory. Choose which models to include, how to organize the step pages, and where to show parts lists.&lt;/p&gt;&lt;p&gt;Keep the generated HTML and image files together when copying or sharing the instructions.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;导出 HTML&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在输出文件夹中创建浏览器可查看的搭建说明和 PNG 图像。选择要包含的模型、如何组织步骤页面以及在何处显示零件列表。&lt;/p&gt;&lt;p&gt;复制或共享说明时，将生成的 HTML 和图像文件放在一起。&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_html.ui"/>
-        <source>Folder for the generated HTML pages and images.</source>
+        <source>Directory for the generated HTML pages and images.</source>
         <translation>生成的 HTML 页面和图像的文件夹。</translation>
     </message>
     <message>
-        <source>&lt;p&gt;&lt;b&gt;Output Folder&lt;/b&gt;&lt;/p&gt;&lt;p&gt;The exporter creates this folder if needed and writes the instruction pages and their images into it. Use a separate folder for each export to keep the generated files together.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Output Directory&lt;/b&gt;&lt;/p&gt;&lt;p&gt;The exporter creates this directory if needed and writes the instruction pages and their images into it. Use a separate directory for each export to keep the generated files together.&lt;/p&gt;</source>
         <translatorcomment>Machine-translated draft (Google Translate); requires human review.</translatorcomment>
         <translation type="obsolete">&lt;p&gt;&lt;b&gt;输出文件夹&lt;/b&gt;&lt;/p&gt;&lt;p&gt;导出器根据需要创建此文件夹，并将说明页面及其图像写入其中。每次导出使用单独的文件夹，将生成的文件保存在一起。&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_html.ui"/>
-        <source>Choose the folder for the exported instructions.</source>
+        <source>Choose the directory for the exported instructions.</source>
         <translation>选择导出说明的文件夹。</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_html.ui"/>
-        <source>Choose Output Folder</source>
+        <source>Choose Output Directory</source>
         <translation>选择输出文件夹</translation>
     </message>
     <message>
@@ -14771,7 +14771,7 @@ Choose where to save it and download the latest %3 now?</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_html.cpp" line="199"/>
-        <source>Output folder cannot be empty.</source>
+        <source>Output directory cannot be empty.</source>
         <translation>输出文件夹不能为空。</translation>
     </message>
     <message>
@@ -14791,7 +14791,7 @@ Choose where to save it and download the latest %3 now?</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_html.cpp" line="242"/>
-        <source>Select Output Folder</source>
+        <source>Select Output Directory</source>
         <translation>选择输出文件夹</translation>
     </message>
     <message>
@@ -14816,7 +14816,7 @@ Choose where to save it and download the latest %3 now?</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_html.ui"/>
-        <source>Folder</source>
+        <source>Directory</source>
         <translation>文件夹</translation>
     </message>
     <message>
@@ -14860,7 +14860,7 @@ Choose where to save it and download the latest %3 now?</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_html.ui"/>
-        <source>&lt;p&gt;&lt;b&gt;Output Folder&lt;/b&gt;&lt;/p&gt;&lt;p&gt;The exporter writes the instruction pages and their images into a folder named after the model inside this folder, starting at index.html, so nothing else in this folder is touched.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Output Directory&lt;/b&gt;&lt;/p&gt;&lt;p&gt;The exporter writes the instruction pages and their images into a directory named after the model inside this directory, starting at index.html, so nothing else in this directory is touched.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;输出文件夹&lt;/b&gt;&lt;/p&gt;&lt;p&gt;导出器会将说明书页面及其图像写入此文件夹内以模型命名的文件夹中，从 index.html 开始，因此此文件夹中的其他内容不会被改动。&lt;/p&gt;</translation>
     </message>
     <message>
@@ -15026,7 +15026,7 @@ Choose where to save it and download the latest %3 now?</source>
         <translation type="obsolete">导出图像的路径和文件名。</translation>
     </message>
     <message>
-        <source>&lt;p&gt;&lt;b&gt;File Name&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Choose an output folder, file name, and image extension, such as .png, .jpg, or .bmp.&lt;/p&gt;&lt;p&gt;When saving several steps, the step number is added before the extension. For example, &apos;model.png&apos; becomes &apos;model01.png&apos;, &apos;model02.png&apos;, and so on.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;File Name&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Choose an output directory, file name, and image extension, such as .png, .jpg, or .bmp.&lt;/p&gt;&lt;p&gt;When saving several steps, the step number is added before the extension. For example, &apos;model.png&apos; becomes &apos;model01.png&apos;, &apos;model02.png&apos;, and so on.&lt;/p&gt;</source>
         <translatorcomment>Machine-translated draft (Google Translate); requires human review.</translatorcomment>
         <translation type="obsolete">&lt;p&gt;&lt;b&gt;文件名&lt;/b&gt;&lt;/p&gt;&lt;p&gt;选择输出文件夹、文件名和图像扩展名，例如.png、.jpg或.bmp。&lt;/p&gt;&lt;p&gt;保存多个步骤时，步骤编号将添加在扩展名之前。例如，“model.png”变为“model01.png”、“model02.png”等。&lt;/p&gt;</translation>
     </message>
@@ -15315,7 +15315,7 @@ Choose where to save it and download the latest %3 now?</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_image.cpp" line="141"/>
-        <source>&lt;p&gt;&lt;b&gt;File&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Choose an output folder, file name, and image extension, such as .png, .jpg, .bmp, or .gif for an animation.&lt;/p&gt;&lt;p&gt;When saving several steps, the step number is added before the extension. For example, &apos;model.png&apos; becomes &apos;model01.png&apos;, &apos;model02.png&apos;, and so on.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;File&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Choose an output directory, file name, and image extension, such as .png, .jpg, .bmp, or .gif for an animation.&lt;/p&gt;&lt;p&gt;When saving several steps, the step number is added before the extension. For example, &apos;model.png&apos; becomes &apos;model01.png&apos;, &apos;model02.png&apos;, and so on.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;文件&lt;/b&gt;&lt;/p&gt;&lt;p&gt;选择输出文件夹、文件名和图像扩展名，例如 .png、.jpg、.bmp，或用于动画的 .gif。&lt;/p&gt;&lt;p&gt;保存多个步骤时，步骤编号会添加在扩展名之前。例如 &apos;model.png&apos; 会变成 &apos;model01.png&apos;、&apos;model02.png&apos;，依此类推。&lt;/p&gt;</translation>
     </message>
     <message>
@@ -17501,7 +17501,7 @@ Choose where to save it and download the latest %3 now?</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_instructions_properties.cpp" line="332"/>
-        <source>Save Template turns the model&apos;s own title, author, web address and other details into codes like %title, and its image paths into paths from the model folder, so the template fits any model</source>
+        <source>Save Template turns the model&apos;s own title, author, web address and other details into codes like %title, and its image paths into paths from the model directory, so the template fits any model</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -20541,7 +20541,7 @@ Choose where to save it and download the latest %3 now?</source>
     </message>
     <message>
         <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="164"/>
-        <source>Open Model Folder</source>
+        <source>Open Model Directory</source>
         <translation>打开模型文件夹</translation>
     </message>
     <message>
@@ -20747,7 +20747,7 @@ Choose where to save it and download the latest %3 now?</source>
     </message>
     <message>
         <location filename="../../source/interface/window/sw_window_main.cpp" line="121"/>
-        <source>&lt;p&gt;&lt;b&gt;Terminal&lt;/b&gt;&lt;/p&gt;&lt;p&gt;An embedded Konsole terminal that starts in the folder of the current model.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Terminal&lt;/b&gt;&lt;/p&gt;&lt;p&gt;An embedded Konsole terminal that starts in the directory of the current model.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;终端&lt;/b&gt;&lt;/p&gt;&lt;p&gt;内嵌的 Konsole 终端，在当前模型所在的文件夹中启动。&lt;/p&gt;</translation>
     </message>
     <message>
@@ -23145,7 +23145,7 @@ Choose where to save it and download the latest %3 now?</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_list_model.ui"/>
-        <source>&lt;p&gt;&lt;b&gt;Export Submodels&lt;/b&gt;&lt;/p&gt;&lt;p&gt;For one selected model, choose its output file. For several selected models, choose an output folder. Export writes files immediately, even if you later cancel this dialog.&lt;/p&gt;&lt;p&gt;A newly created empty model has nothing to export until the list changes have been applied.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Export Submodels&lt;/b&gt;&lt;/p&gt;&lt;p&gt;For one selected model, choose its output file. For several selected models, choose an output directory. Export writes files immediately, even if you later cancel this dialog.&lt;/p&gt;&lt;p&gt;A newly created empty model has nothing to export until the list changes have been applied.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;导出子模型&lt;/b&gt;&lt;/p&gt;&lt;p&gt;对于一个选定的模型，选择其输出文件。对于多个选定的模型，选择一个输出文件夹。即使您稍后取消此对话框，“导出”也会立即写入文件。&lt;/p&gt;&lt;p&gt;在应用列表更改之前，新创建的空模型无法导出任何内容。&lt;/p&gt;</translation>
     </message>
     <message>
@@ -23259,7 +23259,7 @@ Choose where to save it and download the latest %3 now?</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_list_model.cpp" line="230"/>
-        <source>Select Export Folder</source>
+        <source>Select Export Directory</source>
         <translation>选择导出文件夹</translation>
     </message>
     <message>
@@ -24646,7 +24646,7 @@ Weight: %1</source>
         <translation>StudWorx 启动时打开最近使用的文件。</translation>
     </message>
     <message>
-        <source>Choose a part-library folder or supported archive to load after restarting StudWorx.</source>
+        <source>Choose a part-library directory or supported archive to load after restarting StudWorx.</source>
         <translatorcomment>Machine-translated draft (Google Translate); requires human review.</translatorcomment>
         <translation type="obsolete">选择要在重新启动 StudWorx 后加载的零件库文件夹或支持的存档。</translation>
     </message>
@@ -24656,7 +24656,7 @@ Weight: %1</source>
         <translation>零件库</translation>
     </message>
     <message>
-        <source>Choose a part-library folder.</source>
+        <source>Choose a part-library directory.</source>
         <translatorcomment>Machine-translated draft (Google Translate); requires human review.</translatorcomment>
         <translation type="obsolete">选择一个零件库文件夹。</translation>
     </message>
@@ -24712,7 +24712,7 @@ Weight: %1</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Set the LGEO library folder used by POV-Ray exports.</source>
+        <source>Set the LGEO library directory used by POV-Ray exports.</source>
         <translation>设置 POV-Ray 导出使用的 LGEO 库文件夹。</translation>
     </message>
     <message>
@@ -24722,7 +24722,7 @@ Weight: %1</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Choose the LGEO library folder.</source>
+        <source>Choose the LGEO library directory.</source>
         <translation>选择 LGEO 库文件夹。</translation>
     </message>
     <message>
@@ -25757,7 +25757,7 @@ Unsupported video cards use face tint and colored edges.</source>
         <translation type="vanished">网格间距必须大于 0。</translation>
     </message>
     <message>
-        <source>Select Parts Library Folder</source>
+        <source>Select Parts Library Directory</source>
         <translation type="vanished">选择零件库文件夹</translation>
     </message>
     <message>
@@ -25797,7 +25797,7 @@ Unsupported video cards use face tint and colored edges.</source>
         <translation type="vanished">打开 POV-Ray</translation>
     </message>
     <message>
-        <source>Open LGEO Folder</source>
+        <source>Open LGEO Directory</source>
         <translation type="vanished">打开 LGEO 文件夹</translation>
     </message>
     <message>
@@ -25848,7 +25848,7 @@ Unsupported video cards use face tint and colored edges.</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1159"/>
-        <source>Select Part Connections Folder</source>
+        <source>Select Part Connections Directory</source>
         <translation>选择零件连接文件夹</translation>
     </message>
     <message>
@@ -25944,12 +25944,12 @@ Unsupported video cards use face tint and colored edges.</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1422"/>
-        <source>Select LGEO Folder</source>
+        <source>Select LGEO Directory</source>
         <translation>选择 LGEO 文件夹</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1447"/>
-        <source>Select Turntable Folder</source>
+        <source>Select Turntable Directory</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -27544,17 +27544,17 @@ Unsupported video cards use face tint and colored edges.</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Choose a part-library folder or supported archive. Leave it empty to use the default library after restarting StudWorx.</source>
+        <source>Choose a part-library directory or supported archive. Leave it empty to use the default library after restarting StudWorx.</source>
         <translation>选择零件库文件夹或受支持的压缩包。留空则在重启 StudWorx 后使用默认库。</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Choose a part-library ZIP or BIN archive, or the LDConfig.ldr file of a part-library folder.</source>
+        <source>Choose a part-library ZIP or BIN archive, or the LDConfig.ldr file of a part-library directory.</source>
         <translation>选择零件库 ZIP 或 BIN 压缩包，或零件库文件夹中的 LDConfig.ldr 文件。</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Choose the LDraw unofficial parts archive, or leave empty to use ldrawunf.zip next to an archive library or inside a folder library.</source>
+        <source>Choose the LDraw unofficial parts archive, or leave empty to use ldrawunf.zip next to an archive library or inside a directory library.</source>
         <translation>选择 LDraw 非官方零件压缩包，或留空以使用压缩包库旁边或文件夹库内的 ldrawunf.zip。</translation>
     </message>
     <message>
@@ -27569,7 +27569,7 @@ Unsupported video cards use face tint and colored edges.</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Choose the LDCad shadow library folder that describes how parts connect, used to select connected parts.</source>
+        <source>Choose the LDCad shadow library directory that describes how parts connect, used to select connected parts.</source>
         <translation>选择描述零件如何连接的 LDCad 阴影库文件夹，用于选择相连的零件。</translation>
     </message>
     <message>
@@ -27584,7 +27584,7 @@ Unsupported video cards use face tint and colored edges.</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Choose an LDCad shadow library folder.</source>
+        <source>Choose an LDCad shadow library directory.</source>
         <translation>选择 LDCad 阴影库文件夹。</translation>
     </message>
     <message>
@@ -27694,12 +27694,12 @@ Unsupported video cards use face tint and colored edges.</source>
     </message>
     <message>
         <location filename="../../source/application/sw_turntable_properties.cpp" line="23"/>
-        <source>Top Folder</source>
+        <source>Top Directory</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/application/sw_turntable_properties.cpp" line="23"/>
-        <source>All Folders</source>
+        <source>All Directories</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -28595,7 +28595,7 @@ Unsupported video cards use face tint and colored edges.</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Download the latest LDCad shadow library by Roland Melkert from GitHub into the folder named here, or into the StudWorx data folder when none is named.</source>
+        <source>Download the latest LDCad shadow library by Roland Melkert from GitHub into the directory named here, or into the StudWorx data directory when none is named.</source>
         <translation>从 GitHub 下载 Roland Melkert 的最新 LDCad 阴影库到此处指定的文件夹，未指定时下载到 StudWorx 数据文件夹。</translation>
     </message>
     <message>
@@ -28611,7 +28611,7 @@ Unsupported video cards use face tint and colored edges.</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Download the LGEO part library by Lutz Uhlmann from GitHub into the folder named here, or into the StudWorx data folder when none is named.</source>
+        <source>Download the LGEO part library by Lutz Uhlmann from GitHub into the directory named here, or into the StudWorx data directory when none is named.</source>
         <translation>从 GitHub 下载 Lutz Uhlmann 的 LGEO 零件库到此处指定的文件夹，未指定时下载到 StudWorx 数据文件夹。</translation>
     </message>
     <message>
@@ -28631,7 +28631,7 @@ Unsupported video cards use face tint and colored edges.</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Turn part connections from the LDCad shadow library on or off. The library folder is set under Reference Paths.</source>
+        <source>Turn part connections from the LDCad shadow library on or off. The library directory is set under Reference Paths.</source>
         <translation>开启或关闭来自 LDCad 阴影库的零件连接。库文件夹在“参考路径”下设置。</translation>
     </message>
     <message>
@@ -28870,22 +28870,22 @@ Unsupported video cards use face tint and colored edges.</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>&lt;p&gt;&lt;b&gt;Turntable&lt;/b&gt;&lt;/p&gt;&lt;p&gt;After the idle duration without input the model turns full screen until any input. With a folder set, the turntable shows the models of that folder instead of the open model, at random or by name, changing to the next one after the change time, on the primary screen or on every screen with the same or a different model each.&lt;/p&gt;&lt;p&gt;The same settings apply to the studworx --turntable command line option, which shows the turntable on its own, for example as a screen saver.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Turntable&lt;/b&gt;&lt;/p&gt;&lt;p&gt;After the idle duration without input the model turns full screen until any input. With a directory set, the turntable shows the models of that directory instead of the open model, at random or by name, changing to the next one after the change time, on the primary screen or on every screen with the same or a different model each.&lt;/p&gt;&lt;p&gt;The same settings apply to the studworx --turntable command line option, which shows the turntable on its own, for example as a screen saver.&lt;/p&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Choose a folder of models the turntable shows instead of the open model, or leave it empty for the open model.</source>
+        <source>Choose a directory of models the turntable shows instead of the open model, or leave it empty for the open model.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Folder</source>
+        <source>Directory</source>
         <translation type="unfinished">文件夹</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Turntable Folder</source>
+        <source>Turntable Directory</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -28895,22 +28895,22 @@ Unsupported video cards use face tint and colored edges.</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Choose the folder of models the turntable shows.</source>
+        <source>Choose the directory of models the turntable shows.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Choose whether the turntable reads the models of the folder only, or of its subfolders too.</source>
+        <source>Choose whether the turntable reads the models of the directory only, or of its subdirectories too.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Folders</source>
+        <source>Directories</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Turntable Folders</source>
+        <source>Turntable Directories</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -31926,17 +31926,17 @@ Download it (about 7 MB) from %1 into &apos;%2&apos;?</source>
         <translation>无法从 %1 下载 LGEO 零件库。</translation>
     </message>
     <message>
-        <source>Open LGEO Folder</source>
+        <source>Open LGEO Directory</source>
         <translation type="obsolete">打开 LGEO 文件夹</translation>
     </message>
     <message>
         <location filename="../../source/core/sw_renderer_povray.cpp" line="300"/>
-        <source>Select LGEO Folder</source>
+        <source>Select LGEO Directory</source>
         <translation>选择 LGEO 文件夹</translation>
     </message>
     <message>
         <location filename="../../source/core/sw_renderer_povray.cpp" line="311"/>
-        <source>&apos;%1&apos; is not an LGEO part library. It has no lg_elements.lst and lg folder.</source>
+        <source>&apos;%1&apos; is not an LGEO part library. It has no lg_elements.lst and lg directory.</source>
         <translation>&apos;%1&apos; 不是 LGEO 零件库。其中没有 lg_elements.lst 和 lg 文件夹。</translation>
     </message>
     <message>
@@ -31999,7 +31999,7 @@ Install POV-Ray 3.7 or newer from %1 and set it under Preferences › General �
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_render.ui"/>
-        <source>&lt;p&gt;&lt;b&gt;Choose Render Output&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Pick the folder, name and format of the rendered image in a file dialog. The path appears in the output field beside it.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Choose Render Output&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Pick the directory, name and format of the rendered image in a file dialog. The path appears in the output field beside it.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;选择渲染输出&lt;/b&gt;&lt;/p&gt;&lt;p&gt;在文件对话框中选择渲染图像的文件夹、名称和格式。路径会显示在旁边的输出框中。&lt;/p&gt;</translation>
     </message>
 </context>
@@ -32323,12 +32323,12 @@ Install POV-Ray 3.7 or newer from %1 and set it under Preferences › General �
     </message>
     <message>
         <location filename="../../source/interface/widgets/sw_widget_terminal.cpp" line="237"/>
-        <source>Follow Model Folder</source>
+        <source>Follow Model Directory</source>
         <translation>跟随模型文件夹</translation>
     </message>
     <message>
         <location filename="../../source/interface/widgets/sw_widget_terminal.cpp" line="244"/>
-        <source>Go to Model Folder</source>
+        <source>Go to Model Directory</source>
         <translation>转到模型文件夹</translation>
     </message>
 </context>

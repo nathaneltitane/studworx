@@ -22,9 +22,9 @@ bool swShadowLibrary::SetPath(const QString& Path)
 	const QDir RootDirectory(Path);
 
 	// parts win over primitives
-	for (const char* Folder : { "parts", "p" })
+	for (const char* Subdirectory : { "parts", "p" })
 	{
-		const QDir Directory(RootDirectory.filePath(QLatin1String(Folder)));
+		const QDir Directory(RootDirectory.filePath(QLatin1String(Subdirectory)));
 		QDirIterator FileIt(Directory.absolutePath(), QStringList() << QLatin1String("*.dat"), QDir::Files, QDirIterator::Subdirectories);
 
 		while (FileIt.hasNext())

@@ -158,10 +158,10 @@ void swMainWindow::CreateActions()
 
 	mActions[SW_FILE_SAVE]->setIcon(swCreatePaintedIcon(swPaintedIcon::FileSave));
 
-	QIcon FileOpenIcon = swCreatePaintedIcon(swPaintedIcon::Folder);
+	QIcon FileOpenIcon = swCreatePaintedIcon(swPaintedIcon::Directory);
 	mActions[SW_FILE_OPEN]->setIcon(FileOpenIcon);
-	mActions[SW_VIEW_TERMINAL_OPEN_MODEL_FOLDER]->setIcon(FileOpenIcon);
-	mActions[SW_VIEW_TERMINAL_OPEN_MODEL_FOLDER]->setToolTip(tr("Open Model Folder"));
+	mActions[SW_VIEW_TERMINAL_OPEN_MODEL_DIRECTORY]->setIcon(FileOpenIcon);
+	mActions[SW_VIEW_TERMINAL_OPEN_MODEL_DIRECTORY]->setToolTip(tr("Open Model Directory"));
 
 	mActions[SW_EDIT_UNDO]->setIcon(swCreatePaintedIcon(swPaintedIcon::EditUndo));
 

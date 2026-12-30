@@ -170,24 +170,24 @@ void swTests::MenusNameEveryCommand()
 	if (Binary.isEmpty())
 		QSKIP("SW_TEST_BINARY is not set");
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
-	QVERIFY(QDir(Folder.path()).mkpath("library/parts"));
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
+	QVERIFY(QDir(Directory.path()).mkpath("library/parts"));
 
-	QFile Model(Folder.filePath("model.ldr"));
+	QFile Model(Directory.filePath("model.ldr"));
 	QVERIFY(Model.open(QIODevice::WriteOnly));
 	QVERIFY(Model.write("0 Menus\r\n0 Name: model.ldr\r\n") > 0);
 	Model.close();
 
 	QProcessEnvironment MenusEnvironment = Environment;
-	MenusEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath("config"));
-	MenusEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-	MenusEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+	MenusEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath("config"));
+	MenusEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+	MenusEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 	MenusEnvironment.insert("QT_QPA_PLATFORM", "offscreen");
 
 	QProcess Menus;
 	Menus.setProcessEnvironment(MenusEnvironment);
-	Menus.start(Binary, { "--library", Folder.filePath("library"), "--menus", Model.fileName() });
+	Menus.start(Binary, { "--library", Directory.filePath("library"), "--menus", Model.fileName() });
 	QVERIFY2(Menus.waitForFinished(180000), "the menus were not printed");
 	QVERIFY2(Menus.exitCode() == 0, Menus.readAllStandardError().constData());
 

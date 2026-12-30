@@ -218,8 +218,8 @@ public:
 	int mTurntableIdleDuration;
 	int mTurntableTurnTime;
 	swTurntableAxis mTurntableAxis;
-	QString mTurntableFolder;
-	swTurntableFolders mTurntableFolders;
+	QString mTurntableDirectory;
+	swTurntableDirectories mTurntableDirectories;
 	swTurntableOrder mTurntableOrder;
 	int mTurntableChange;
 	swTurntableScreens mTurntableScreens;

@@ -307,14 +307,14 @@ bool swMainWindow::MigrateMetaCommands(const QString& FileName)
 
 void swMainWindow::ShowMergeDialog()
 {
-	QString InitialFolder = swGetActiveProject()->GetFileName();
+	QString InitialDirectory = swGetActiveProject()->GetFileName();
 
-	if (InitialFolder.isEmpty())
-		InitialFolder = swGetProfileString(SW_PROFILE_PROJECTS_PATH);
+	if (InitialDirectory.isEmpty())
+		InitialDirectory = swGetProfileString(SW_PROFILE_PROJECTS_PATH);
 	else
-		InitialFolder = QFileInfo(InitialFolder).absolutePath();
+		InitialDirectory = QFileInfo(InitialDirectory).absolutePath();
 
-	QStringList LoadFileNames = QFileDialog::getOpenFileNames(this, tr("Merge Model"), InitialFolder, tr("LDraw Models (*.ldr *.mpd *.dat);;LeoCAD Models (*.lcd);;All Files (*)"));
+	QStringList LoadFileNames = QFileDialog::getOpenFileNames(this, tr("Merge Model"), InitialDirectory, tr("LDraw Models (*.ldr *.mpd *.dat);;LeoCAD Models (*.lcd);;All Files (*)"));
 
 	if (LoadFileNames.isEmpty())
 		return;

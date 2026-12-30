@@ -454,7 +454,7 @@ swStartupMode swApplication::Initialize(const QList<QPair<QString, bool>>& Libra
 
 		if (!mTurntable->Start(TurntablePreferences, nullptr, nullptr, true))
 		{
-			StdErr << tr("No model in '%1' could be shown.\n").arg(TurntablePreferences.mTurntableFolder);
+			StdErr << tr("No model in '%1' could be shown.\n").arg(TurntablePreferences.mTurntableDirectory);
 			return swStartupMode::Error;
 		}
 
@@ -749,7 +749,7 @@ swStartupMode swApplication::Initialize(const QList<QPair<QString, bool>>& Libra
 			else if (!TemporaryDir.isValid())
 			{
 				OutputFailed = true;
-				StdErr << tr("Could not create a temporary folder for the POV-Ray scene.\n");
+				StdErr << tr("Could not create a temporary directory for the POV-Ray scene.\n");
 			}
 			else
 			{
@@ -1090,7 +1090,7 @@ swStartupMode swApplication::Initialize(const QList<QPair<QString, bool>>& Libra
 			if (!Dir.mkpath(QLatin1String(".")))
 			{
 				OutputFailed = true;
-				StdErr << tr("Failed to create folder '%1'.\n").arg(Dir.path());
+				StdErr << tr("Failed to create directory '%1'.\n").arg(Dir.path());
 			}
 			else
 			{

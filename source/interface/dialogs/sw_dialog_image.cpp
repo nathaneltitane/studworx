@@ -138,7 +138,7 @@ swImageDialog::swImageDialog(QWidget* Parent, swImageDialogOptions* Options, swM
 	QVBoxLayout* SettingsLayout = new QVBoxLayout();
 	MainLayout->addLayout(SettingsLayout);
 
-	const QString FileHelp = tr("<p><b>File</b></p><p>Choose an output folder, file name, and image extension, such as .png, .jpg, .bmp, or .gif for an animation.</p><p>When saving several steps, the step number is added before the extension. For example, 'model.png' becomes 'model01.png', 'model02.png', and so on.</p>");
+	const QString FileHelp = tr("<p><b>File</b></p><p>Choose an output directory, file name, and image extension, such as .png, .jpg, .bmp, or .gif for an animation.</p><p>When saving several steps, the step number is added before the extension. For example, 'model.png' becomes 'model01.png', 'model02.png', and so on.</p>");
 
 	QGroupBox* FileGroup = new QGroupBox(tr("File"), this);
 	FileGroup->setWhatsThis(FileHelp);

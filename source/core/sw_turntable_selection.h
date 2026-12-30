@@ -3,27 +3,27 @@
 #include <QRandomGenerator>
 #include <QStringList>
 
-// The folders a turntable folder source reads.
-enum class swTurntableFolders
+// The directories a turntable directory source reads.
+enum class swTurntableDirectories
 {
 	Top,
 	All
 };
 
-// The order a turntable folder source shows its models in.
+// The order a turntable directory source shows its models in.
 enum class swTurntableOrder
 {
 	Random,
 	Name
 };
 
-// Picks the models a turntable shows from one model file or a folder of models.
+// Picks the models a turntable shows from one model file or a directory of models.
 class swTurntableSelection
 {
 public:
 	swTurntableSelection();
 
-	void SetSource(const QString& Path, swTurntableFolders Folders, swTurntableOrder Order);
+	void SetSource(const QString& Path, swTurntableDirectories Directories, swTurntableOrder Order);
 	void SetSeed(quint32 Seed);
 	void Skip(const QString& FileName);
 

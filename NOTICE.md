@@ -1,6 +1,13 @@
 ### NOTICE
 
   <details open>
+  <summary>2026-12-29</summary>
+
+  - Wording: every label, menu, dialog, help text, command line option and document says directory instead of folder, Preferences > Views > Turntable shows Turntable Directory and Turntable Directories, the terminal panel menu Follow Model Directory, Go to Model Directory and Open Model Directory, and the settings keep their values under TurntableDirectory and TurntableDirectories
+
+  </details>
+
+  <details>
   <summary>2026-12-28</summary>
 
   - Turntable: a model that closed StudWorx as the turntable started it, as a screen saver too, now shows and turns
@@ -10,8 +17,8 @@
   <details>
   <summary>2026-12-19</summary>
 
-  - Turntable: set a folder in Preferences > Views > Turntable and the turntable shows its models instead of the open model, at random or by name, changing after a set time, on the primary screen or every screen with the same or a different model each, at the frame rate you choose
-  - Command line: studworx --turntable shows a model or a folder of models turning full screen on its own until any input, for example as a screen saver, with an option for every turntable setting
+  - Turntable: set a directory in Preferences > Views > Turntable and the turntable shows its models instead of the open model, at random or by name, changing after a set time, on the primary screen or every screen with the same or a different model each, at the frame rate you choose
+  - Command line: studworx --turntable shows a model or a directory of models turning full screen on its own until any input, for example as a screen saver, with an option for every turntable setting
   - Keyboard: a shortcut set for the Poses panel stays on the Poses panel instead of moving to the Joints panel
 
   </details>
@@ -56,7 +63,7 @@
   <details>
   <summary>2026-11-26</summary>
 
-  - Instructions: images linked with ./ are found next to the model file, or from the folder StudWorx was started in
+  - Instructions: images linked with ./ are found next to the model file, or from the directory StudWorx was started in
   - Properties: a Case row on the Summary tab turns every publication field UPPERCASE, lowercase, Sentence case or Title Case
   - File managers: hovering a model in Dolphin spins it around in 5 degree steps, sharp even at the largest icon size, and the Information panel shows its title, author and how many parts, steps and models it has; Preferences > Files > File Manager Previews keeps it still instead
   - Command line: '--camera-orbit' sets the camera angles around the model center at one distance, so pictures at every angle keep the same center and size
@@ -95,7 +102,7 @@
   <summary>2026-11-24</summary>
 
   - Command line: --export-pages saves each instruction page as a PNG picture at the page setup size
-  - Command line: the pictures are named after the model and page number, and saved beside the model or in a folder you name
+  - Command line: the pictures are named after the model and page number, and saved beside the model or in a directory you name
   - Properties: the Summary tab has a Publication group with title, author, product ID, version, publication date, URL, contact, copyright and notice, saved in the model file
   - Instructions: the front and back cover each have their own Title, Author, Product ID, Version, Publication Date, URL, Contact, Copyright, Notice, Comments, Measurements, Weight and Pieces, the Publication group picks the cover to edit, and Pieces is the part count of the whole model
   - Preferences: the Author group is gone, the author of a model lives in Model Properties > Summary
@@ -394,7 +401,7 @@
   - POV-Ray: Editor beside Log shows the scene file with syntax colors, renders your edits when Render using this configuration instead of the model configuration is ticked, greys out the settings it ignores, writes the scene again with Reset, opens a scene file with Open and saves a copy with Save As
   - POV-Ray: the render window is a normal window with minimize and maximize like the Instructions window, and its buttons read Editor, Render, Log
   - Render and Instructions windows: panels use the main window title bar with Float and Close, follow Lock Interface and reopen from the right-click panel list, where the Render panel stays greyed out as the one that never closes
-  - Preferences: Download beside Part Connections and LGEO Library fetches the LDCad shadow library and the LGEO library from GitHub into the folder named there or the StudWorx data folder, with a download icon that turns into Update with the refresh icon once the library is there, and Use Part Connections moves to the second row of the Editing group of General, greying out the Part Connections path while off, and the window is a normal window with the window manager buttons like Instructions
+  - Preferences: Download beside Part Connections and LGEO Library fetches the LDCad shadow library and the LGEO library from GitHub into the directory named there or the StudWorx data directory, with a download icon that turns into Update with the refresh icon once the library is there, and Use Part Connections moves to the second row of the Editing group of General, greying out the Part Connections path while off, and the window is a normal window with the window manager buttons like Instructions
   - Connection Points: with Part Connections on, the part under the pointer shows its connection points within a 2x2 stud area, as stud sized cylinders standing out of each opening, filled for male and hollow for female, only where they face the camera, and clips, hinge fingers and balls filled at their own size, all drawn over the parts, toggled under Steps and Highlighting in the view gear menu, with its color in Preferences
   - Connection Points: no longer crash the program with NVIDIA graphics on Windows
   - Snap to Connections: with Part Connections on, a part dragged or inserted over another part seats on the matching stud, anti stud, hole, axle, bar, clip, ball socket or hinge finger nearest the pointer, turning onto side studs and other sideways connections, turned in quarter turns to fit, balls keeping the part's turn and hinge fingers meshing with the gaps of the other side, exactly on the seat even when the part keeps its turn, Alt moves freely, and Joint on Snap sets a hinge joint where a dragged submodel snaps on a single round axis, both in the Movement Snap menu of the toolbar and the Edit menu
@@ -456,7 +463,7 @@
   - Translations: the Log button of the Render window is translated, Render reads Renderizar in Portuguese and Rendu in French, Add Keys reads Adicionar chaves in Portuguese and 添加關鍵影格 in Traditional Chinese, and Set Keys reads Schlüssel setzen in German
   - Site: help search groups the panel controls under Explode Panel, Joints and Poses Panels and Keyframes Panel, and the Export BrickLink and Missing and Moved Parts help under their window names, instead of Main Window
   - Packaging: the publisher reads StudWorx.app in the Windows uninstall entry and the software store listing, and macOS keeps its settings under studworx.app
-  - Windows: resources/packaging/windows/windows-portable.sh builds a portable self extractor that needs no admin rights, and StudWorx keeps its settings in an INI file in the settings folder beside StudWorx.exe and leaves the registry alone
+  - Windows: resources/packaging/windows/windows-portable.sh builds a portable self extractor that needs no admin rights, and StudWorx keeps its settings in an INI file in the settings directory beside StudWorx.exe and leaves the registry alone
 
   </details>
 
@@ -556,7 +563,7 @@
   - Blender Render: StudWorx brings its own LDraw import and render add-ons, the output, image, scene, parts and editing settings sit in panels of the render window, and Open in Blender opens the model there to keep working on the scene
   - Render menu: Blender Render and POV-Ray Render are listed alphabetically
   - Preferences: the Blender executable is set on the General page with the other program and library locations
-  - Export HTML: pages go into a folder named after the model inside the chosen folder, open at index.html and are styled with light and dark colors that follow the browser
+  - Export HTML: pages go into a directory named after the model inside the chosen directory, open at index.html and are styled with light and dark colors that follow the browser
   - Export HTML moved from File > Export to the Instructions window, between Editor and Print
   - Export HTML: Single Page shows the Instructions window pages on one scrolling index.html that stops at each page, with #page-N and #step-N links and First, Previous, Next and Last Page arrows on the right, left or bottom edge set by Arrows
   - Export HTML: Display lays the Single Page pages out for the Instructions Page or a Landscape Display (1920 x 1080), Portrait Display (1080 x 1920) or Tablet (2048 x 1536), filling Width and Height, and pages are saved at twice their shown size for high density screens
@@ -660,7 +667,7 @@
 
   - File managers: LDraw model files show a thumbnail of the model, from a KDE thumbnail plugin or the desktop thumbnailer, rendered with the new '--transparent' command line option
   - Select Connected Parts: selects every part joined to the selection, with the connection shapes of the [LDCad shadow library](https://github.com/RolandMelkert/LDCadShadowLibrary) by Roland Melkert, set and turned on or off under Preferences › Part Connections
-  - Parts library: no longer bundled, the first start offers to download the official LDraw 'complete.zip' into the data folder or to choose an existing archive
+  - Parts library: no longer bundled, the first start offers to download the official LDraw 'complete.zip' into the data directory or to choose an existing archive
   - Install: 'tools/studworx-install' builds and installs StudWorx without a package, with thumbnails, file types and associations, '~/.local' needs no superuser rights, run it again after 'git pull' to update
   - Instructions: step images outline the parts new to each step and fade the earlier ones, set by Fade Previous Steps and Highlight New Parts in the Document settings, their colors kept 85% to 95% opaque
   - Instructions: every page element stays within the page margins, page numbers included, and Page Setup margins are limited to the room the page size leaves
@@ -720,7 +727,7 @@
   - Preferences: label and control columns lined up on every page, mouse shortcuts recorded by clicking, mouse tools grouped like the keyboard commands
   - Menus: new Steps menu, Instructions and Properties in the File menu, Image under Export, Preferences at the bottom of the Edit menu
   - Parts panel snaps its categories to the longest name when docked on top or bottom
-  - Terminal panel: 'Open Model Folder' button
+  - Terminal panel: 'Open Model Directory' button
   - Traditional Chinese, Russian and Ukrainian added to the language choices
   - About dialog shows the LEGO® trademark notice
 

@@ -13,7 +13,7 @@ swHTMLDialog::swHTMLDialog(QWidget* Parent, swHTMLExportOptions* Options)
     ui->setupUi(this);
 	swSetupDialogHelp(this);
 
-	connect(ui->outputFolderBrowse, &QPushButton::clicked, this, &swHTMLDialog::OutputFolderBrowseClicked);
+	connect(ui->outputDirectoryBrowse, &QPushButton::clicked, this, &swHTMLDialog::OutputDirectoryBrowseClicked);
 	connect(ui->editStyleSheet, &QPushButton::clicked, this, &swHTMLDialog::EditStyleSheetClicked);
 
 	ui->stepWidth->setValidator(new QIntValidator(1, SW_MAXIMUM_IMAGE_DIMENSION, ui->stepWidth));
@@ -21,7 +21,7 @@ swHTMLDialog::swHTMLDialog(QWidget* Parent, swHTMLExportOptions* Options)
 
 	mOptions = Options;
 
-	ui->outputFolder->setText(QDir::toNativeSeparators(mOptions->PathName));
+	ui->outputDirectory->setText(QDir::toNativeSeparators(mOptions->PathName));
 
 	if (mOptions->CurrentOnly)
 		ui->currentModelOnly->setChecked(true);
@@ -192,11 +192,11 @@ swHTMLDialog::~swHTMLDialog()
 
 void swHTMLDialog::accept()
 {
-	QString pathName = ui->outputFolder->text();
+	QString pathName = ui->outputDirectory->text();
 
 	if (pathName.isEmpty())
 	{
-		QMessageBox::information(this, tr("Export HTML"), tr("Output folder cannot be empty."));
+		QMessageBox::information(this, tr("Export HTML"), tr("Output directory cannot be empty."));
 		return;
 	}
 
@@ -237,12 +237,12 @@ void swHTMLDialog::accept()
 	QDialog::accept();
 }
 
-void swHTMLDialog::OutputFolderBrowseClicked()
+void swHTMLDialog::OutputDirectoryBrowseClicked()
 {
-	QString result = QFileDialog::getExistingDirectory(this, tr("Select Output Folder"), ui->outputFolder->text());
+	QString result = QFileDialog::getExistingDirectory(this, tr("Select Output Directory"), ui->outputDirectory->text());
 
 	if (!result.isEmpty())
-		ui->outputFolder->setText(QDir::toNativeSeparators(result));
+		ui->outputDirectory->setText(QDir::toNativeSeparators(result));
 }
 
 // color css selectors, properties, values and comments

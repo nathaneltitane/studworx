@@ -48,7 +48,7 @@ QString swApplication::GetEnvironmentLibraryPath()
 	return LibraryPath.isEmpty() ? qEnvironmentVariable("LDRAWDIR") : LibraryPath;
 }
 
-// use to name the folder of the library in use
+// use to name the directory of the library in use
 QString swApplication::GetLibraryDirectory()
 {
 	const QString LibraryPath = gApplication && gApplication->mLibrary ? gApplication->mLibrary->GetLibraryPath() : swGetProfileString(SW_PROFILE_PARTS_LIBRARY);

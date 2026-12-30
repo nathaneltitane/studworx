@@ -42,9 +42,9 @@ QString swChooseColorConfigurationFile(QWidget* Parent, swColorSource Source, co
 	{
 		const QString LibraryPath = swGetPartsLibrary() ? swGetPartsLibrary()->GetLibraryPath() : swGetProfileString(SW_PROFILE_PARTS_LIBRARY);
 		const QFileInfo LibraryInfo(LibraryPath);
-		const QString LibraryFolder = LibraryInfo.isFile() ? LibraryInfo.absolutePath() : LibraryPath;
+		const QString LibraryDirectory = LibraryInfo.isFile() ? LibraryInfo.absolutePath() : LibraryPath;
 
-		StartPath = QDir(LibraryFolder).absoluteFilePath(swGetColorConfigurationOfficialName(Source));
+		StartPath = QDir(LibraryDirectory).absoluteFilePath(swGetColorConfigurationOfficialName(Source));
 	}
 
 	const QString Title = Existing ? QCoreApplication::translate("swColorConfiguration", "Choose %1").arg(swGetColorConfigurationName(Source)) : QCoreApplication::translate("swColorConfiguration", "Save %1").arg(swGetColorConfigurationName(Source));
@@ -429,7 +429,7 @@ int swTerminateChildProcess(QWidget* Parent, const qint64 Pid, const qint64 Ppid
 	return 0;
 }
 
-bool swRunElevatedProcess(const LPCWSTR ExeName, const LPCWSTR Arguments, const LPCWSTR WorkingFolder)
+bool swRunElevatedProcess(const LPCWSTR ExeName, const LPCWSTR Arguments, const LPCWSTR WorkingDirectory)
 {
 	SHELLEXECUTEINFO ShellExecuteInfo = {};
 
@@ -439,7 +439,7 @@ bool swRunElevatedProcess(const LPCWSTR ExeName, const LPCWSTR Arguments, const 
 	ShellExecuteInfo.lpVerb = L"runas";
 	ShellExecuteInfo.lpFile = ExeName;
 	ShellExecuteInfo.lpParameters = Arguments;
-	ShellExecuteInfo.lpDirectory = WorkingFolder;
+	ShellExecuteInfo.lpDirectory = WorkingDirectory;
 	ShellExecuteInfo.nShow = SW_SHOW;
 	ShellExecuteInfo.hInstApp = NULL;
 

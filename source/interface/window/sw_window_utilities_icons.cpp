@@ -121,8 +121,8 @@ static QPainterPath swCreateGearPath(const QSizeF& Size)
 	return Path;
 }
 
-// use to lay out the open folder
-static QPainterPath swCreateFolderPath(const QSizeF& Size)
+// use to lay out the open directory
+static QPainterPath swCreateDirectoryPath(const QSizeF& Size)
 {
 	const qreal Extent = qMin(Size.width(), Size.height());
 	const qreal Unit = Extent / 16.0;
@@ -271,9 +271,9 @@ static void swDrawPaintedIcon(QPainter* Painter, swPaintedIcon Icon, const QSize
 	Painter->save();
 	Painter->setRenderHint(QPainter::Antialiasing);
 
-	if (Icon == swPaintedIcon::Gear || Icon == swPaintedIcon::Folder)
+	if (Icon == swPaintedIcon::Gear || Icon == swPaintedIcon::Directory)
 	{
-		Painter->fillPath(Icon == swPaintedIcon::Gear ? swCreateGearPath(Size) : swCreateFolderPath(Size), Color);
+		Painter->fillPath(Icon == swPaintedIcon::Gear ? swCreateGearPath(Size) : swCreateDirectoryPath(Size), Color);
 		Painter->restore();
 
 		return;
@@ -289,7 +289,7 @@ static void swDrawPaintedIcon(QPainter* Painter, swPaintedIcon Icon, const QSize
 	switch (Icon)
 	{
 	case swPaintedIcon::Gear:
-	case swPaintedIcon::Folder:
+	case swPaintedIcon::Directory:
 	case swPaintedIcon::Count:
 		break;
 

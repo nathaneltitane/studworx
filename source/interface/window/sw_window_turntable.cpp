@@ -11,7 +11,7 @@
 #include <QScreen>
 #include <QWindow>
 
-// camera height above the turning plane and the side a folder model starts from
+// camera height above the turning plane and the side a directory model starts from
 
 #define SW_TURNTABLE_LATITUDE_DEGREES 25.0f
 #define SW_TURNTABLE_START_ANGLE_DEGREES 45.0f
@@ -31,7 +31,7 @@ swTurntable::~swTurntable()
 	Stop(true);
 }
 
-// use to show the turntable on the chosen screens, the models of the folder setting or else the open model
+// use to show the turntable on the chosen screens, the models of the directory setting or else the open model
 bool swTurntable::Start(const swPreferences& Settings, swModel* CurrentModel, const swCamera* StartCamera, bool HandleInput)
 {
 	if (IsActive())
@@ -66,7 +66,7 @@ bool swTurntable::Start(const swPreferences& Settings, swModel* CurrentModel, co
 
 	bool Shown = false;
 
-	if (Settings.mTurntableFolder.isEmpty())
+	if (Settings.mTurntableDirectory.isEmpty())
 	{
 		// the open model turns from the side the active view shows
 
@@ -87,7 +87,7 @@ bool swTurntable::Start(const swPreferences& Settings, swModel* CurrentModel, co
 	}
 	else
 	{
-		mSelection.SetSource(Settings.mTurntableFolder, Settings.mTurntableFolders, Settings.mTurntableOrder);
+		mSelection.SetSource(Settings.mTurntableDirectory, Settings.mTurntableDirectories, Settings.mTurntableOrder);
 		ShowNextModels();
 
 		for (const swTurntableScreen& Screen : mScreens)
@@ -149,7 +149,7 @@ void swTurntable::RemoveWidget(swViewWidget* Widget, std::shared_ptr<Project> Wi
 	Widget->deleteLater();
 }
 
-// use to load the next model of the folder, files that fail to load or show nothing are skipped for good
+// use to load the next model of the directory, files that fail to load or show nothing are skipped for good
 std::shared_ptr<Project> swTurntable::LoadNextProject(QString& FileName)
 {
 	while (!mSelection.IsEmpty())

@@ -76,25 +76,25 @@ void swTests::CommandMetaKeepsCutaway()
 	if (Binary.isEmpty())
 		QSKIP("SW_TEST_BINARY is not set");
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
-	QVERIFY(QDir(Folder.path()).mkpath("library/parts"));
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
+	QVERIFY(QDir(Directory.path()).mkpath("library/parts"));
 
-	QFile Part(Folder.filePath("library/parts/3001.dat"));
+	QFile Part(Directory.filePath("library/parts/3001.dat"));
 	QVERIFY(Part.open(QIODevice::WriteOnly));
 	Part.write("0 Brick  2 x  4\r\n0 Name: 3001.dat\r\n4 16 -40 0 -20 40 0 -20 40 0 20 -40 0 20\r\n");
 	Part.close();
 
 	QProcessEnvironment SaveEnvironment = Environment;
-	SaveEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath("config"));
-	SaveEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-	SaveEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+	SaveEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath("config"));
+	SaveEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+	SaveEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 	SaveEnvironment.insert("QT_QPA_PLATFORM", "offscreen");
 
 	// flattens a model with this cutaway line and returns its cutaway lines
 	const auto SaveCutaway = [&](const QByteArray& CutawayLine)
 	{
-		QFile Model(Folder.filePath("model.mpd"));
+		QFile Model(Directory.filePath("model.mpd"));
 
 		if (!Model.open(QIODevice::WriteOnly))
 			return QStringList{ "model not written" };
@@ -105,12 +105,12 @@ void swTests::CommandMetaKeepsCutaway()
 		QProcess Save;
 		Save.setProcessEnvironment(SaveEnvironment);
 		Save.setProcessChannelMode(QProcess::MergedChannels);
-		Save.start(Binary, { "--library", Folder.filePath("library"), Model.fileName(), "--flatten", Folder.filePath("saved.mpd") });
+		Save.start(Binary, { "--library", Directory.filePath("library"), Model.fileName(), "--flatten", Directory.filePath("saved.mpd") });
 
 		if (!Save.waitForFinished(120000) || Save.exitCode() != 0)
 			return QStringList{ QString::fromUtf8(Save.readAll()) };
 
-		QFile Saved(Folder.filePath("saved.mpd"));
+		QFile Saved(Directory.filePath("saved.mpd"));
 
 		if (!Saved.open(QIODevice::ReadOnly))
 			return QStringList{ "model not saved" };

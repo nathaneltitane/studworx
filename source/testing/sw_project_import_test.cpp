@@ -11,13 +11,13 @@ void swTests::OpenLXFMLImportsModel()
 	if (Binary.isEmpty())
 		QSKIP("SW_TEST_BINARY is not set");
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
-	QVERIFY(QDir(Folder.path()).mkpath("library/parts"));
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
+	QVERIFY(QDir(Directory.path()).mkpath("library/parts"));
 
-	const auto WriteFile = [&Folder](const QString& Name, const QByteArray& Text)
+	const auto WriteFile = [&Directory](const QString& Name, const QByteArray& Text)
 	{
-		QFile File(Folder.filePath(Name));
+		QFile File(Directory.filePath(Name));
 
 		if (!File.open(QIODevice::WriteOnly))
 			return false;
@@ -33,17 +33,17 @@ void swTests::OpenLXFMLImportsModel()
 		"</Brick></Bricks></LXFML>\n"));
 
 	QProcessEnvironment ImportEnvironment = Environment;
-	ImportEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath("config"));
-	ImportEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-	ImportEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+	ImportEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath("config"));
+	ImportEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+	ImportEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 	ImportEnvironment.insert("QT_QPA_PLATFORM", "offscreen");
 
-	const QString OutName = Folder.filePath("out.mpd");
+	const QString OutName = Directory.filePath("out.mpd");
 
 	QProcess Import;
 	Import.setProcessEnvironment(ImportEnvironment);
 	Import.setProcessChannelMode(QProcess::MergedChannels);
-	Import.start(Binary, { "--library", Folder.filePath("library"), Folder.filePath("model.lxfml"), "--flatten", OutName });
+	Import.start(Binary, { "--library", Directory.filePath("library"), Directory.filePath("model.lxfml"), "--flatten", OutName });
 	QVERIFY2(Import.waitForFinished(120000), "the imported model was not saved");
 	QVERIFY2(Import.exitCode() == 0, Import.readAll().constData());
 

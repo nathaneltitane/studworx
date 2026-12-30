@@ -30,7 +30,7 @@ QString swFindLGEOPath();
 // Offers to get a missing LGEO.
 QString swSetupLGEO(QWidget* Parent);
 
-// Downloads LGEO into a folder and sets it.
+// Downloads LGEO into a directory and sets it.
 bool swDownloadLGEO(QWidget* Parent, const QString& Path);
 QString swGetDownloadLGEOPath();
 bool swIsLGEOPath(const QString& Path);

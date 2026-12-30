@@ -37,14 +37,14 @@ private slots:
 	void CameraOrbitKeepsModelInPlace();
 	void TurntableSelectionPicksModels();
 	void TurntableOptionsAreChecked();
-	void TurntableShowsFolderModels();
+	void TurntableShowsDirectoryModels();
 	void KeyboardShortcutsKeepPanelKeys();
 	void KMZKeepsVisibleSurfaces_data();
 	void KMZKeepsVisibleSurfaces();
 	void BrickLinkUsesBundledMapping();
 	void ExportsResolveMovedParts();
 	void BrickLinkUsesExceptions();
-	void HTMLExportUsesModelFolder();
+	void HTMLExportUsesModelDirectory();
 	void InstructionsExportPDF();
 	void InstructionsExportPages();
 	void InstructionsImageFallsBackToWorkingDirectory();

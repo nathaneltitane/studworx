@@ -1,7 +1,7 @@
 #include "sw_global.h"
 #include "sw_migration.h"
 
-static void swCopyFolder(const QString& Source, const QString& Destination)
+static void swCopyDirectory(const QString& Source, const QString& Destination)
 {
 	QDir().mkpath(Destination);
 
@@ -10,7 +10,7 @@ static void swCopyFolder(const QString& Source, const QString& Destination)
 		const QString Target = QDir(Destination).filePath(Entry.fileName());
 
 		if (Entry.isDir())
-			swCopyFolder(Entry.absoluteFilePath(), Target);
+			swCopyDirectory(Entry.absoluteFilePath(), Target);
 		else
 			QFile::copy(Entry.absoluteFilePath(), Target);
 	}
@@ -47,7 +47,7 @@ static bool swTakeOverSettings(const QString& EarlierDomain, const QString& Earl
 		QDir().mkpath(QFileInfo(DataPath).absolutePath());
 
 		if (!MoveData || !QDir().rename(OldDataPath, DataPath))
-			swCopyFolder(OldDataPath, DataPath);
+			swCopyDirectory(OldDataPath, DataPath);
 	}
 
 	Settings.sync();

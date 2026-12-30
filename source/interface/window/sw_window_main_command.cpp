@@ -594,11 +594,11 @@ void swMainWindow::HandleCommand(swCommandId CommandId)
 			UpdateTerminalDirectory(false);
 		break;
 
-	case SW_VIEW_TERMINAL_GO_TO_MODEL_FOLDER:
+	case SW_VIEW_TERMINAL_GO_TO_MODEL_DIRECTORY:
 		UpdateTerminalDirectory(true);
 		break;
 
-	case SW_VIEW_TERMINAL_OPEN_MODEL_FOLDER:
+	case SW_VIEW_TERMINAL_OPEN_MODEL_DIRECTORY:
 		if (!swGetActiveProject()->GetFileName().isEmpty())
 			QDesktopServices::openUrl(QUrl::fromLocalFile(QFileInfo(swGetActiveProject()->GetFileName()).absolutePath()));
 		break;

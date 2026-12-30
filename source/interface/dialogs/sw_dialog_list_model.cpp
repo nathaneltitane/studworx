@@ -227,7 +227,7 @@ void swModelListDialog::ExportModelClicked()
 	}
 	else
 	{
-		QString Folder = QFileDialog::getExistingDirectory(this, tr("Select Export Folder"), swGetProfileString(SW_PROFILE_PROJECTS_PATH));
+		QString Directory = QFileDialog::getExistingDirectory(this, tr("Select Export Directory"), swGetProfileString(SW_PROFILE_PROJECTS_PATH));
 
 		for (QListWidgetItem* CurrentItem : SelectedItems)
 		{
@@ -238,7 +238,7 @@ void swModelListDialog::ExportModelClicked()
 
 			if (Model)
 			{
-				QString SaveFileName = QFileInfo(QDir(Folder), CurrentItem->text()).absoluteFilePath();
+				QString SaveFileName = QFileInfo(QDir(Directory), CurrentItem->text()).absoluteFilePath();
 				swResult<void> ExportResult = swGetActiveProject()->ExportModel(SaveFileName, Model);
 
 				if (!ExportResult && !ExportResult.error().isEmpty())
@@ -249,7 +249,7 @@ void swModelListDialog::ExportModelClicked()
 			}
 		}
 
-		swSetProfileString(SW_PROFILE_PROJECTS_PATH, Folder);
+		swSetProfileString(SW_PROFILE_PROJECTS_PATH, Directory);
 	}
 }
 

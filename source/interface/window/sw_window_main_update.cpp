@@ -594,8 +594,8 @@ void swMainWindow::UpdateTitle()
 
 	setWindowTitle(isWindowModified() ? swGetActiveProject()->GetTitle() + QLatin1String(" *") : swGetActiveProject()->GetTitle());
 
-	// unsaved model has no folder
-	mActions[SW_VIEW_TERMINAL_OPEN_MODEL_FOLDER]->setEnabled(!swGetActiveProject()->GetFileName().isEmpty());
+	// unsaved model has no directory
+	mActions[SW_VIEW_TERMINAL_OPEN_MODEL_DIRECTORY]->setEnabled(!swGetActiveProject()->GetFileName().isEmpty());
 
 	if (swGetPreferences().mTerminalFollowModel)
 		UpdateTerminalDirectory(false);

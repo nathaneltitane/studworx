@@ -1154,12 +1154,12 @@
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2041"/>
-        <source>View.Terminal.GoToModelFolder</source>
+        <source>View.Terminal.GoToModelDirectory</source>
         <translation>Вигляд.Термінал.ПерейтиДоТекиМоделі</translation>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2050"/>
-        <source>View.Terminal.OpenModelFolder</source>
+        <source>View.Terminal.OpenModelDirectory</source>
         <translation>Вигляд.Термінал.ВідкритиТекуМоделі</translation>
     </message>
     <message>
@@ -3234,17 +3234,17 @@
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2033"/>
-        <source>Follow Model Folder</source>
+        <source>Follow Model Directory</source>
         <translation>Стежити за текою моделі</translation>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2042"/>
-        <source>Go to Model Folder</source>
+        <source>Go to Model Directory</source>
         <translation>Перейти до теки моделі</translation>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2051"/>
-        <source>Open Model Folder</source>
+        <source>Open Model Directory</source>
         <translation>Відкрити теку моделі</translation>
     </message>
     <message>
@@ -4846,7 +4846,7 @@
     </message>
     <message>
         <location filename="../../source/core/sw_project_file.cpp" line="389"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="498"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="500"/>
         <source>Could not open file &apos;%1&apos;:
 The file format is not recognized.</source>
         <translation>Не вдалося відкрити файл &apos;%1&apos;:
@@ -4875,8 +4875,8 @@ File format is not recognized.</source>
 %2</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_project_file.cpp" line="601"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="703"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="606"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="708"/>
         <source>Could not write all model data.</source>
         <translation>Не вдалося записати всі дані моделі.</translation>
     </message>
@@ -4954,7 +4954,7 @@ File format is not recognized.</source>
         <location filename="../../source/core/sw_project_file.cpp" line="389"/>
         <location filename="../../source/core/sw_project_file.cpp" line="399"/>
         <location filename="../../source/core/sw_project_file.cpp" line="408"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="498"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="500"/>
         <source>Load Model</source>
         <translation>Завантажити модель</translation>
     </message>
@@ -4980,17 +4980,17 @@ File format is not recognized.</source>
         <translation>Не вдалося зарезервувати назву підмоделі &apos;%1&apos;.</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_project_file.cpp" line="822"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="827"/>
         <source>Cannot export different submodels named &apos;%1&apos;.</source>
         <translation>Неможливо експортувати різні підмоделі з назвою &apos;%1&apos;.</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_project_file.cpp" line="872"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="877"/>
         <source>Could not serialize all model data.</source>
         <translation>Не вдалося серіалізувати всі дані моделі.</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_project_file.cpp" line="910"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="915"/>
         <source>Cannot export different embedded data named &apos;%1&apos;.</source>
         <translation>Неможливо експортувати різні вбудовані дані під назвою &apos;%1&apos;.</translation>
     </message>
@@ -5066,12 +5066,12 @@ File format is not recognized.</source>
         <location filename="../../source/core/sw_project_export_html.cpp" line="678"/>
         <location filename="../../source/core/sw_project_export_html.cpp" line="714"/>
         <location filename="../../source/core/sw_project_export_html.cpp" line="747"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="585"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="601"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="612"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="690"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="703"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="707"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="590"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="606"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="617"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="695"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="708"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="712"/>
         <source>Could not write file &apos;%1&apos;:
 %2</source>
         <translation>Не вдалося записати файл &apos;%1&apos;:
@@ -5109,7 +5109,7 @@ File format is not recognized.</source>
     </message>
     <message>
         <location filename="../../source/core/sw_project_export_html.cpp" line="447"/>
-        <source>Could not create folder &apos;%1&apos;.</source>
+        <source>Could not create directory &apos;%1&apos;.</source>
         <translation>Не вдалося створити теку &apos;%1&apos;.</translation>
     </message>
     <message>
@@ -5215,7 +5215,7 @@ File format is not recognized.</source>
     </message>
     <message>
         <location filename="../../source/core/sw_project_export_povray.cpp" line="497"/>
-        <source>Could not find LGEO files in folder &apos;%1&apos;.</source>
+        <source>Could not find LGEO files in directory &apos;%1&apos;.</source>
         <translation>Не вдалося знайти файли LGEO у теці &apos;%1&apos;.</translation>
     </message>
     <message>
@@ -7558,17 +7558,17 @@ File format is not recognized.</source>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2034"/>
-        <source>Toggle changing the terminal to the folder of each model that is opened</source>
+        <source>Toggle changing the terminal to the directory of each model that is opened</source>
         <translation>Перемкнути перехід терміналу до теки кожної відкритої моделі</translation>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2043"/>
-        <source>Change the terminal to the folder of the current model</source>
+        <source>Change the terminal to the directory of the current model</source>
         <translation>Перейти в терміналі до теки поточної моделі</translation>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2052"/>
-        <source>Open the model folder</source>
+        <source>Open the model directory</source>
         <translation>Відкрити теку моделі</translation>
     </message>
     <message>
@@ -8570,7 +8570,7 @@ File format is not recognized.</source>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="83"/>
-        <source>&lt;p&gt;&lt;b&gt;Save As&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Save the current model under a new name or in a new folder. The extension is added when left out: .ldr for a single model, .mpd for a model with submodels or embedded data.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Save As&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Save the current model under a new name or in a new directory. The extension is added when left out: .ldr for a single model, .mpd for a model with submodels or embedded data.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Зберегти як&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Зберегти поточну модель під новою назвою або в новій теці. Якщо розширення не вказано, воно додається: .ldr для однієї моделі, .mpd для моделі з підмоделями або вбудованими даними.&lt;/p&gt;</translation>
     </message>
     <message>
@@ -8600,7 +8600,7 @@ File format is not recognized.</source>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="137"/>
-        <source>&lt;p&gt;&lt;b&gt;HTML&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Open the Instructions window to export the building instructions as styled HTML pages in a folder named after the model.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;HTML&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Open the Instructions window to export the building instructions as styled HTML pages in a directory named after the model.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;HTML&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Відкрити вікно інструкцій, щоб експортувати інструкції зі збирання як стильні сторінки HTML у теку з назвою моделі.&lt;/p&gt;</translation>
     </message>
     <message>
@@ -8753,7 +8753,7 @@ File format is not recognized.</source>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="434"/>
-        <source>&lt;p&gt;&lt;b&gt;Part Connections&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Use the connection shapes of the LDCad shadow library to find connected parts, for Select Connected Parts, joints and Explode. The shadow library folder is chosen in Preferences.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Part Connections&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Use the connection shapes of the LDCad shadow library to find connected parts, for Select Connected Parts, joints and Explode. The shadow library directory is chosen in Preferences.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;З’єднання деталей&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Використовувати форми з’єднань тіньової бібліотеки LDCad, щоб знаходити з’єднані деталі для виділення з’єднаних деталей, шарнірів і розсування. Тека тіньової бібліотеки вибирається в налаштуваннях.&lt;/p&gt;</translation>
     </message>
     <message>
@@ -9262,12 +9262,12 @@ File format is not recognized.</source>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2035"/>
-        <source>&lt;p&gt;&lt;b&gt;Follow Model Folder&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the terminal to the folder of each model you open.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Follow Model Directory&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the terminal to the directory of each model you open.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Стежити за текою моделі&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Переходити в терміналі до теки кожної відкритої моделі.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2044"/>
-        <source>&lt;p&gt;&lt;b&gt;Go to Model Folder&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the terminal to the folder of the current model.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Go to Model Directory&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the terminal to the directory of the current model.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Перейти до теки моделі&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Перейти в терміналі до теки поточної моделі.&lt;/p&gt;</translation>
     </message>
     <message>
@@ -10099,7 +10099,7 @@ File format is not recognized.</source>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2053"/>
-        <source>&lt;p&gt;&lt;b&gt;Open Model Folder&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Open the folder of the current model in the file manager. The button is unavailable until the model is saved to a file.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Open Model Directory&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Open the directory of the current model in the file manager. The button is unavailable until the model is saved to a file.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Відкрити теку моделі&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Відкриває теку поточної моделі у файловому менеджері. Кнопка недоступна, доки модель не збережено у файл.&lt;/p&gt;</translation>
     </message>
 </context>
@@ -10588,7 +10588,7 @@ Export:
     </message>
     <message>
         <location filename="../../source/application/sw_application_command_line.cpp" line="661"/>
-        <source>  --export-pages [folder]: Save each instruction page as a PNG image at the page setup size, named after the model with its page number, beside the model or in the folder.
+        <source>  --export-pages [directory]: Save each instruction page as a PNG image at the page setup size, named after the model with its page number, beside the model or in the directory.
 </source>
         <translation type="unfinished"></translation>
     </message>
@@ -10631,13 +10631,13 @@ Information:
     </message>
     <message>
         <location filename="../../source/application/sw_application_command_line.cpp" line="730"/>
-        <source>The &apos;%1&apos; option needs a model or folder, or a turntable folder set in the preferences.
+        <source>The &apos;%1&apos; option needs a model or directory, or a turntable directory set in the preferences.
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/application/sw_application_command_line.cpp" line="735"/>
-        <source>The model or folder &apos;%1&apos; given to the &apos;%2&apos; option does not exist.
+        <source>The model or directory &apos;%1&apos; given to the &apos;%2&apos; option does not exist.
 </source>
         <translation type="unfinished"></translation>
     </message>
@@ -10776,9 +10776,9 @@ Information:
     </message>
     <message>
         <location filename="../../source/application/sw_application_command_line.cpp" line="659"/>
-        <source>  --export-html [folder]: Create HTML instructions in a folder named after the model inside the folder.
+        <source>  --export-html [directory]: Create HTML instructions in a directory named after the model inside the directory.
 </source>
-        <translation>  --export-html [folder]: створити інструкції HTML у теці з назвою моделі всередині цієї теки.
+        <translation>  --export-html [directory]: створити інструкції HTML у теці з назвою моделі всередині цієї теки.
 </translation>
     </message>
     <message>
@@ -11143,10 +11143,10 @@ Download one from %1 and set it under Preferences › Parts Library the next tim
         <translation type="obsolete">  -csv, --export-csv &lt;outfile.csv&gt;: Експортувати список фрагментів, що використовуються у форматі csv.</translation>
     </message>
     <message>
-        <source>  -html, --export-html &lt;folder&gt;: Create an HTML page for the model.
+        <source>  -html, --export-html &lt;directory&gt;: Create an HTML page for the model.
 </source>
         <translatorcomment>Machine-translated draft (Google Translate); requires human review.</translatorcomment>
-        <translation type="obsolete">  -html, --export-html &lt;folder&gt;: створити сторінку HTML для моделі.</translation>
+        <translation type="obsolete">  -html, --export-html &lt;directory&gt;: створити сторінку HTML для моделі.</translation>
     </message>
     <message>
         <location filename="../../source/application/sw_application_command_line.cpp" line="667"/>
@@ -11318,7 +11318,7 @@ Download one from %1 and pass it with --library.</source>
     </message>
     <message>
         <location filename="../../source/application/sw_application.cpp" line="752"/>
-        <source>Could not create a temporary folder for the POV-Ray scene.
+        <source>Could not create a temporary directory for the POV-Ray scene.
 </source>
         <translation>Не вдалося створити тимчасову теку для сцени POV-Ray.
 </translation>
@@ -11359,7 +11359,7 @@ Download one from %1 and pass it with --library.</source>
     </message>
     <message>
         <location filename="../../source/application/sw_application.cpp" line="1093"/>
-        <source>Failed to create folder &apos;%1&apos;.
+        <source>Failed to create directory &apos;%1&apos;.
 </source>
         <translation type="unfinished"></translation>
     </message>
@@ -11638,12 +11638,12 @@ Please visit https://github.com/nathaneltitane/studworx for information on how t
     </message>
     <message>
         <location filename="../../source/application/sw_turntable_properties.cpp" line="24"/>
-        <source>Read models from the folder only, or from its subfolders too.</source>
+        <source>Read models from the directory only, or from its subdirectories too.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/application/sw_turntable_properties.cpp" line="29"/>
-        <source>Show the models of a folder at random, every model once before any repeats, or by name.</source>
+        <source>Show the models of a directory at random, every model once before any repeats, or by name.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -11673,7 +11673,7 @@ Please visit https://github.com/nathaneltitane/studworx for information on how t
     </message>
     <message>
         <location filename="../../source/application/sw_turntable_properties.cpp" line="203"/>
-        <source>  %1 [path]: Show a model, or the models of a folder, turning full screen until any input, the turntable folder of the preferences without a path. The options below default to the turntable preferences.
+        <source>  %1 [path]: Show a model, or the models of a directory, turning full screen until any input, the turntable directory of the preferences without a path. The options below default to the turntable preferences.
 </source>
         <translation type="unfinished"></translation>
     </message>
@@ -12464,12 +12464,12 @@ Please visit https://github.com/nathaneltitane/studworx for information on how t
         <translation type="obsolete">LDraw Імпорт шляхів доповнення TN</translation>
     </message>
     <message>
-        <source>&lt;p&gt;&lt;b&gt;Add-on Paths&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Set the files and folders used by the selected importer. Use Browse to locate an entry. TN and MM use different optional paths. Configure Blender first to enable these controls.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Add-on Paths&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Set the files and directories used by the selected importer. Use Browse to locate an entry. TN and MM use different optional paths. Configure Blender first to enable these controls.&lt;/p&gt;</source>
         <translatorcomment>Machine-translated draft (Google Translate); requires human review.</translatorcomment>
         <translation type="obsolete">&lt;p&gt;&lt;b&gt;Шляхи додатків&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Установіть файли та папки, які використовуються вибраним імпортером. Використовуйте «Огляд», щоб знайти запис. TN і MM використовують різні додаткові шляхи. Спочатку налаштуйте Blender, щоб увімкнути ці елементи керування.&lt;/p&gt;</translation>
     </message>
     <message>
-        <source>Choose a file or folder for %1.</source>
+        <source>Choose a file or directory for %1.</source>
         <translatorcomment>Machine-translated draft (Google Translate); requires human review.</translatorcomment>
         <translation type="obsolete">Виберіть файл або папку для %1.</translation>
     </message>
@@ -13299,7 +13299,7 @@ Please visit https://github.com/nathaneltitane/studworx for information on how t
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_export_bricklink.cpp" line="96"/>
-        <source>The comma or tab separated file the part exceptions are kept in, the StudWorx data folder keeps it when empty.</source>
+        <source>The comma or tab separated file the part exceptions are kept in, the StudWorx data directory keeps it when empty.</source>
         <translation>Файл, розділений комами або табуляцією, у якому зберігаються винятки деталей; якщо порожньо, його зберігає тека даних StudWorx.</translation>
     </message>
     <message>
@@ -14188,7 +14188,7 @@ Choose where to save it and download the latest %3 now?</source>
     <name>swHTMLDialog</name>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_html.ui"/>
-        <source>&lt;p&gt;&lt;b&gt;Export HTML&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Create browser-viewable building instructions and PNG images in the output folder. Choose which models to include, how to organize the step pages, and where to show parts lists.&lt;/p&gt;&lt;p&gt;Keep the generated HTML and image files together when copying or sharing the instructions.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Export HTML&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Create browser-viewable building instructions and PNG images in the output directory. Choose which models to include, how to organize the step pages, and where to show parts lists.&lt;/p&gt;&lt;p&gt;Keep the generated HTML and image files together when copying or sharing the instructions.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Експорт HTML&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Створюйте інструкції зі складання, які можна переглядати у браузері, і зображення PNG у вихідній теці. Виберіть, які моделі включити, як упорядкувати сторінки кроків і де показувати списки деталей.&lt;/p&gt;&lt;p&gt;Зберігайте згенеровані файли HTML та файли зображень разом під час копіювання або надання спільного доступу до інструкцій.&lt;/p&gt;</translation>
     </message>
     <message>
@@ -14202,27 +14202,27 @@ Choose where to save it and download the latest %3 now?</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_html.ui"/>
-        <source>Folder for the generated HTML pages and images.</source>
+        <source>Directory for the generated HTML pages and images.</source>
         <translation>Тека для згенерованих сторінок HTML і зображень.</translation>
     </message>
     <message>
-        <source>&lt;p&gt;&lt;b&gt;Output Folder&lt;/b&gt;&lt;/p&gt;&lt;p&gt;The exporter creates this folder if needed and writes the instruction pages and their images into it. Use a separate folder for each export to keep the generated files together.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Output Directory&lt;/b&gt;&lt;/p&gt;&lt;p&gt;The exporter creates this directory if needed and writes the instruction pages and their images into it. Use a separate directory for each export to keep the generated files together.&lt;/p&gt;</source>
         <translatorcomment>Machine-translated draft (Google Translate); requires human review.</translatorcomment>
         <translation type="obsolete">&lt;p&gt;&lt;b&gt;Вихідна папка&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Програма експорту створює цю папку, якщо потрібно, і записує в неї сторінки з інструкціями та їхні зображення. Використовуйте окрему папку для кожного експорту, щоб зберігати згенеровані файли разом.&lt;/p&gt;</translation>
     </message>
     <message>
-        <source>Output Folder:</source>
-        <oldsource>Output folder:</oldsource>
+        <source>Output Directory:</source>
+        <oldsource>Output directory:</oldsource>
         <translation type="obsolete">Вихідна тека:</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_html.ui"/>
-        <source>Choose the folder for the exported instructions.</source>
+        <source>Choose the directory for the exported instructions.</source>
         <translation>Виберіть теку для експортованих інструкцій.</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_html.ui"/>
-        <source>Choose Output Folder</source>
+        <source>Choose Output Directory</source>
         <translation>Виберіть вихідну теку</translation>
     </message>
     <message>
@@ -14540,7 +14540,7 @@ Choose where to save it and download the latest %3 now?</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_html.cpp" line="199"/>
-        <source>Output folder cannot be empty.</source>
+        <source>Output directory cannot be empty.</source>
         <translation>Вихідна тека не може бути порожньою.</translation>
     </message>
     <message>
@@ -14560,7 +14560,7 @@ Choose where to save it and download the latest %3 now?</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_html.cpp" line="242"/>
-        <source>Select Output Folder</source>
+        <source>Select Output Directory</source>
         <translation>Виберіть вихідну теку</translation>
     </message>
     <message>
@@ -14585,7 +14585,7 @@ Choose where to save it and download the latest %3 now?</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_html.ui"/>
-        <source>Folder</source>
+        <source>Directory</source>
         <translation>Тека</translation>
     </message>
     <message>
@@ -14629,7 +14629,7 @@ Choose where to save it and download the latest %3 now?</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_html.ui"/>
-        <source>&lt;p&gt;&lt;b&gt;Output Folder&lt;/b&gt;&lt;/p&gt;&lt;p&gt;The exporter writes the instruction pages and their images into a folder named after the model inside this folder, starting at index.html, so nothing else in this folder is touched.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Output Directory&lt;/b&gt;&lt;/p&gt;&lt;p&gt;The exporter writes the instruction pages and their images into a directory named after the model inside this directory, starting at index.html, so nothing else in this directory is touched.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Вихідна тека&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Експортер записує сторінки інструкцій та їхні зображення в теку, названу за моделлю, усередині цієї теки, починаючи з index.html, тож нічого іншого в цій теці не чіпається.&lt;/p&gt;</translation>
     </message>
     <message>
@@ -14800,7 +14800,7 @@ Choose where to save it and download the latest %3 now?</source>
         <translation type="obsolete">Шлях і ім’я файлу для експортованого зображення.</translation>
     </message>
     <message>
-        <source>&lt;p&gt;&lt;b&gt;File Name&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Choose an output folder, file name, and image extension, such as .png, .jpg, or .bmp.&lt;/p&gt;&lt;p&gt;When saving several steps, the step number is added before the extension. For example, &apos;model.png&apos; becomes &apos;model01.png&apos;, &apos;model02.png&apos;, and so on.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;File Name&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Choose an output directory, file name, and image extension, such as .png, .jpg, or .bmp.&lt;/p&gt;&lt;p&gt;When saving several steps, the step number is added before the extension. For example, &apos;model.png&apos; becomes &apos;model01.png&apos;, &apos;model02.png&apos;, and so on.&lt;/p&gt;</source>
         <translatorcomment>Machine-translated draft (Google Translate); requires human review.</translatorcomment>
         <translation type="obsolete">&lt;p&gt;&lt;b&gt;Назва файлу&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Виберіть вихідну папку, назву файлу та розширення зображення, як-от .png, .jpg або .bmp.&lt;/p&gt;&lt;p&gt;Під час збереження кількох кроків номер кроку додається перед розширенням. Наприклад, &apos;model.png&apos; стає &apos;model01.png&apos;, &apos;model02.png&apos; і так далі.&lt;/p&gt;</translation>
     </message>
@@ -15094,7 +15094,7 @@ Choose where to save it and download the latest %3 now?</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_image.cpp" line="141"/>
-        <source>&lt;p&gt;&lt;b&gt;File&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Choose an output folder, file name, and image extension, such as .png, .jpg, .bmp, or .gif for an animation.&lt;/p&gt;&lt;p&gt;When saving several steps, the step number is added before the extension. For example, &apos;model.png&apos; becomes &apos;model01.png&apos;, &apos;model02.png&apos;, and so on.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;File&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Choose an output directory, file name, and image extension, such as .png, .jpg, .bmp, or .gif for an animation.&lt;/p&gt;&lt;p&gt;When saving several steps, the step number is added before the extension. For example, &apos;model.png&apos; becomes &apos;model01.png&apos;, &apos;model02.png&apos;, and so on.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Файл&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Виберіть вихідну теку, назву файлу та розширення зображення, як-от .png, .jpg, .bmp або .gif для анімації.&lt;/p&gt;&lt;p&gt;Під час збереження кількох кроків номер кроку додається перед розширенням. Наприклад, &apos;model.png&apos; стає &apos;model01.png&apos;, &apos;model02.png&apos; і так далі.&lt;/p&gt;</translation>
     </message>
     <message>
@@ -17297,7 +17297,7 @@ Choose where to save it and download the latest %3 now?</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_instructions_properties.cpp" line="332"/>
-        <source>Save Template turns the model&apos;s own title, author, web address and other details into codes like %title, and its image paths into paths from the model folder, so the template fits any model</source>
+        <source>Save Template turns the model&apos;s own title, author, web address and other details into codes like %title, and its image paths into paths from the model directory, so the template fits any model</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -20367,7 +20367,7 @@ Choose where to save it and download the latest %3 now?</source>
     </message>
     <message>
         <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="164"/>
-        <source>Open Model Folder</source>
+        <source>Open Model Directory</source>
         <translation>Відкрити теку моделі</translation>
     </message>
     <message>
@@ -20547,7 +20547,7 @@ Choose where to save it and download the latest %3 now?</source>
     </message>
     <message>
         <location filename="../../source/interface/window/sw_window_main.cpp" line="121"/>
-        <source>&lt;p&gt;&lt;b&gt;Terminal&lt;/b&gt;&lt;/p&gt;&lt;p&gt;An embedded Konsole terminal that starts in the folder of the current model.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Terminal&lt;/b&gt;&lt;/p&gt;&lt;p&gt;An embedded Konsole terminal that starts in the directory of the current model.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Термінал&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Вбудований термінал Konsole, що запускається в теці поточної моделі.&lt;/p&gt;</translation>
     </message>
     <message>
@@ -22809,7 +22809,7 @@ Choose where to save it and download the latest %3 now?</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_list_model.ui"/>
-        <source>&lt;p&gt;&lt;b&gt;Export Submodels&lt;/b&gt;&lt;/p&gt;&lt;p&gt;For one selected model, choose its output file. For several selected models, choose an output folder. Export writes files immediately, even if you later cancel this dialog.&lt;/p&gt;&lt;p&gt;A newly created empty model has nothing to export until the list changes have been applied.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Export Submodels&lt;/b&gt;&lt;/p&gt;&lt;p&gt;For one selected model, choose its output file. For several selected models, choose an output directory. Export writes files immediately, even if you later cancel this dialog.&lt;/p&gt;&lt;p&gt;A newly created empty model has nothing to export until the list changes have been applied.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Експорт підмоделей&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Для однієї вибраної моделі виберіть її вихідний файл. Для кількох вибраних моделей виберіть вихідну теку. Експорт записує файли негайно, навіть якщо ви пізніше скасуєте це діалогове вікно.&lt;/p&gt;&lt;p&gt;Новостворена порожня модель не має нічого для експорту, доки не буде застосовано зміни списку.&lt;/p&gt;</translation>
     </message>
     <message>
@@ -22920,7 +22920,7 @@ Choose where to save it and download the latest %3 now?</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_list_model.cpp" line="230"/>
-        <source>Select Export Folder</source>
+        <source>Select Export Directory</source>
         <translation>Виберіть теку експорту</translation>
     </message>
     <message>
@@ -24353,7 +24353,7 @@ Weight: %1</source>
         <translation>Відкривати останній використаний файл під час запуску StudWorx.</translation>
     </message>
     <message>
-        <source>Choose a part-library folder or supported archive to load after restarting StudWorx.</source>
+        <source>Choose a part-library directory or supported archive to load after restarting StudWorx.</source>
         <translatorcomment>Machine-translated draft (Google Translate); requires human review.</translatorcomment>
         <translation type="obsolete">Виберіть папку бібліотеки деталей або підтримуваний архів для завантаження після перезапуску StudWorx.</translation>
     </message>
@@ -24363,7 +24363,7 @@ Weight: %1</source>
         <translation>Бібліотека деталей</translation>
     </message>
     <message>
-        <source>Choose a part-library folder.</source>
+        <source>Choose a part-library directory.</source>
         <translatorcomment>Machine-translated draft (Google Translate); requires human review.</translatorcomment>
         <translation type="obsolete">Виберіть папку з бібліотекою деталей.</translation>
     </message>
@@ -24419,7 +24419,7 @@ Weight: %1</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Set the LGEO library folder used by POV-Ray exports.</source>
+        <source>Set the LGEO library directory used by POV-Ray exports.</source>
         <translation>Установіть теку бібліотеки LGEO, яка використовується для експорту POV-Ray.</translation>
     </message>
     <message>
@@ -24429,7 +24429,7 @@ Weight: %1</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Choose the LGEO library folder.</source>
+        <source>Choose the LGEO library directory.</source>
         <translation>Виберіть теку бібліотеки LGEO.</translation>
     </message>
     <message>
@@ -25481,7 +25481,7 @@ Unsupported video cards use face tint and colored edges.</source>
         <translation type="vanished">Розмір клітинок сітки має бути більше 0.</translation>
     </message>
     <message>
-        <source>Select Parts Library Folder</source>
+        <source>Select Parts Library Directory</source>
         <translation type="vanished">Оберіть теку з бібліотекою блоків</translation>
     </message>
     <message>
@@ -25525,7 +25525,7 @@ Unsupported video cards use face tint and colored edges.</source>
         <translation type="vanished">Показати розташування програми POV-Ray</translation>
     </message>
     <message>
-        <source>Open LGEO Folder</source>
+        <source>Open LGEO Directory</source>
         <translation type="vanished">Показати розташування теки LGEO</translation>
     </message>
     <message>
@@ -25574,7 +25574,7 @@ Unsupported video cards use face tint and colored edges.</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1159"/>
-        <source>Select Part Connections Folder</source>
+        <source>Select Part Connections Directory</source>
         <translation>Виберіть теку з’єднань деталей</translation>
     </message>
     <message>
@@ -25672,12 +25672,12 @@ Unsupported video cards use face tint and colored edges.</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1422"/>
-        <source>Select LGEO Folder</source>
+        <source>Select LGEO Directory</source>
         <translation>Оберіть теку LGEO</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1447"/>
-        <source>Select Turntable Folder</source>
+        <source>Select Turntable Directory</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -27276,17 +27276,17 @@ Unsupported video cards use face tint and colored edges.</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Choose a part-library folder or supported archive. Leave it empty to use the default library after restarting StudWorx.</source>
+        <source>Choose a part-library directory or supported archive. Leave it empty to use the default library after restarting StudWorx.</source>
         <translation>Виберіть теку бібліотеки деталей або підтримуваний архів. Залиште порожнім, щоб після перезапуску StudWorx використовувати типову бібліотеку.</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Choose a part-library ZIP or BIN archive, or the LDConfig.ldr file of a part-library folder.</source>
+        <source>Choose a part-library ZIP or BIN archive, or the LDConfig.ldr file of a part-library directory.</source>
         <translation>Виберіть архів ZIP або BIN бібліотеки деталей чи файл LDConfig.ldr теки бібліотеки деталей.</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Choose the LDraw unofficial parts archive, or leave empty to use ldrawunf.zip next to an archive library or inside a folder library.</source>
+        <source>Choose the LDraw unofficial parts archive, or leave empty to use ldrawunf.zip next to an archive library or inside a directory library.</source>
         <translation>Виберіть архів неофіційних деталей LDraw або залиште порожнім, щоб використати ldrawunf.zip поруч з архівом бібліотеки чи всередині теки бібліотеки.</translation>
     </message>
     <message>
@@ -27301,7 +27301,7 @@ Unsupported video cards use face tint and colored edges.</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Choose the LDCad shadow library folder that describes how parts connect, used to select connected parts.</source>
+        <source>Choose the LDCad shadow library directory that describes how parts connect, used to select connected parts.</source>
         <translation>Виберіть теку тіньової бібліотеки LDCad, що описує з’єднання деталей і використовується для виділення з’єднаних деталей.</translation>
     </message>
     <message>
@@ -27316,7 +27316,7 @@ Unsupported video cards use face tint and colored edges.</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Choose an LDCad shadow library folder.</source>
+        <source>Choose an LDCad shadow library directory.</source>
         <translation>Виберіть теку тіньової бібліотеки LDCad.</translation>
     </message>
     <message>
@@ -27426,12 +27426,12 @@ Unsupported video cards use face tint and colored edges.</source>
     </message>
     <message>
         <location filename="../../source/application/sw_turntable_properties.cpp" line="23"/>
-        <source>Top Folder</source>
+        <source>Top Directory</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/application/sw_turntable_properties.cpp" line="23"/>
-        <source>All Folders</source>
+        <source>All Directories</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -28327,7 +28327,7 @@ Unsupported video cards use face tint and colored edges.</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Download the latest LDCad shadow library by Roland Melkert from GitHub into the folder named here, or into the StudWorx data folder when none is named.</source>
+        <source>Download the latest LDCad shadow library by Roland Melkert from GitHub into the directory named here, or into the StudWorx data directory when none is named.</source>
         <translation>Завантажити найновішу бібліотеку тіней LDCad від Roland Melkert з GitHub у теку, названу тут, або в теку даних StudWorx, коли жодної не названо.</translation>
     </message>
     <message>
@@ -28343,7 +28343,7 @@ Unsupported video cards use face tint and colored edges.</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Download the LGEO part library by Lutz Uhlmann from GitHub into the folder named here, or into the StudWorx data folder when none is named.</source>
+        <source>Download the LGEO part library by Lutz Uhlmann from GitHub into the directory named here, or into the StudWorx data directory when none is named.</source>
         <translation>Завантажити бібліотеку деталей LGEO від Lutz Uhlmann з GitHub у теку, названу тут, або в теку даних StudWorx, коли жодної не названо.</translation>
     </message>
     <message>
@@ -28363,7 +28363,7 @@ Unsupported video cards use face tint and colored edges.</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Turn part connections from the LDCad shadow library on or off. The library folder is set under Reference Paths.</source>
+        <source>Turn part connections from the LDCad shadow library on or off. The library directory is set under Reference Paths.</source>
         <translation>Увімкнути або вимкнути з’єднання деталей з бібліотеки тіней LDCad. Тека бібліотеки задається в розділі «Шляхи до довідників».</translation>
     </message>
     <message>
@@ -28602,22 +28602,22 @@ Unsupported video cards use face tint and colored edges.</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>&lt;p&gt;&lt;b&gt;Turntable&lt;/b&gt;&lt;/p&gt;&lt;p&gt;After the idle duration without input the model turns full screen until any input. With a folder set, the turntable shows the models of that folder instead of the open model, at random or by name, changing to the next one after the change time, on the primary screen or on every screen with the same or a different model each.&lt;/p&gt;&lt;p&gt;The same settings apply to the studworx --turntable command line option, which shows the turntable on its own, for example as a screen saver.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Turntable&lt;/b&gt;&lt;/p&gt;&lt;p&gt;After the idle duration without input the model turns full screen until any input. With a directory set, the turntable shows the models of that directory instead of the open model, at random or by name, changing to the next one after the change time, on the primary screen or on every screen with the same or a different model each.&lt;/p&gt;&lt;p&gt;The same settings apply to the studworx --turntable command line option, which shows the turntable on its own, for example as a screen saver.&lt;/p&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Choose a folder of models the turntable shows instead of the open model, or leave it empty for the open model.</source>
+        <source>Choose a directory of models the turntable shows instead of the open model, or leave it empty for the open model.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Folder</source>
+        <source>Directory</source>
         <translation type="unfinished">Тека</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Turntable Folder</source>
+        <source>Turntable Directory</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -28627,22 +28627,22 @@ Unsupported video cards use face tint and colored edges.</source>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Choose the folder of models the turntable shows.</source>
+        <source>Choose the directory of models the turntable shows.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Choose whether the turntable reads the models of the folder only, or of its subfolders too.</source>
+        <source>Choose whether the turntable reads the models of the directory only, or of its subdirectories too.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Folders</source>
+        <source>Directories</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Turntable Folders</source>
+        <source>Turntable Directories</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -31646,17 +31646,17 @@ Download it (about 7 MB) from %1 into &apos;%2&apos;?</source>
         <translation>Не вдалося завантажити бібліотеку деталей LGEO з %1.</translation>
     </message>
     <message>
-        <source>Open LGEO Folder</source>
+        <source>Open LGEO Directory</source>
         <translation type="obsolete">Показати розташування теки LGEO</translation>
     </message>
     <message>
         <location filename="../../source/core/sw_renderer_povray.cpp" line="300"/>
-        <source>Select LGEO Folder</source>
+        <source>Select LGEO Directory</source>
         <translation>Оберіть теку LGEO</translation>
     </message>
     <message>
         <location filename="../../source/core/sw_renderer_povray.cpp" line="311"/>
-        <source>&apos;%1&apos; is not an LGEO part library. It has no lg_elements.lst and lg folder.</source>
+        <source>&apos;%1&apos; is not an LGEO part library. It has no lg_elements.lst and lg directory.</source>
         <translation>&apos;%1&apos; не є бібліотекою деталей LGEO. У ній немає lg_elements.lst і теки lg.</translation>
     </message>
     <message>
@@ -31719,7 +31719,7 @@ Install POV-Ray 3.7 or newer from %1 and set it under Preferences › General �
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_render.ui"/>
-        <source>&lt;p&gt;&lt;b&gt;Choose Render Output&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Pick the folder, name and format of the rendered image in a file dialog. The path appears in the output field beside it.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Choose Render Output&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Pick the directory, name and format of the rendered image in a file dialog. The path appears in the output field beside it.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Обрати вихід вимальовування&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Оберіть теку, назву й формат вималюваного зображення в діалозі файлу. Шлях з’явиться в полі виходу поруч.&lt;/p&gt;</translation>
     </message>
 </context>
@@ -32043,12 +32043,12 @@ Install POV-Ray 3.7 or newer from %1 and set it under Preferences › General �
     </message>
     <message>
         <location filename="../../source/interface/widgets/sw_widget_terminal.cpp" line="237"/>
-        <source>Follow Model Folder</source>
+        <source>Follow Model Directory</source>
         <translation>Стежити за текою моделі</translation>
     </message>
     <message>
         <location filename="../../source/interface/widgets/sw_widget_terminal.cpp" line="244"/>
-        <source>Go to Model Folder</source>
+        <source>Go to Model Directory</source>
         <translation>Перейти до теки моделі</translation>
     </message>
 </context>

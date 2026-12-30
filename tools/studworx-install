@@ -8,7 +8,7 @@
 
 set -e
 
-# script folder
+# script directory
 
 directory_script="${BASH_SOURCE[0]%/*}"
 
@@ -19,7 +19,7 @@ then
 	directory_script="."
 fi
 
-# source, prefix and build folders
+# source, prefix and build directories
 
 directory_source="$(cd "${directory_script}/.." && pwd)"
 directory_prefix="${1:-/usr/local}"
@@ -81,7 +81,7 @@ command_run "${directory_writable}" make install
 
 # kde thumbnail plugin
 
-# qt plugin folders
+# qt plugin directories
 
 directory_plugins="$("${tool_qmake}" -query QT_INSTALL_PLUGINS)"
 directory_archdata="$("${tool_qmake}" -query QT_INSTALL_ARCHDATA)"

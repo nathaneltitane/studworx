@@ -21,7 +21,7 @@ protected:
 	void showEvent(QShowEvent* Event) override;
 
 private slots:
-	void OutputFolderBrowseClicked();
+	void OutputDirectoryBrowseClicked();
 	void EditStyleSheetClicked();
 
 private:

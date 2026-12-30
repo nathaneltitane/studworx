@@ -67,7 +67,7 @@ void swPartsLibrary::ReadArchivePartDescription(swPartData* PartData, swMemoryFi
 }
 
 // use to describe unofficial archive parts
-void swPartsLibrary::ReadUnofficialArchiveDescriptions(const QFileInfoList (&FileLists)[static_cast<int>(swLibraryFolderType::Count)])
+void swPartsLibrary::ReadUnofficialArchiveDescriptions(const QFileInfoList (&FileLists)[static_cast<int>(swLibraryDirectoryType::Count)])
 {
 	swMemoryFile PartFile;
 
@@ -77,7 +77,7 @@ void swPartsLibrary::ReadUnofficialArchiveDescriptions(const QFileInfoList (&Fil
 			ReadArchivePartDescription(PartData, PartFile);
 	}
 
-	// folder aliases need their paths
+	// directory aliases need their paths
 	DirectoryFilePaths FilePaths;
 
 	for (const QFileInfoList& FileList : FileLists)
@@ -94,7 +94,7 @@ void swPartsLibrary::ReadUnofficialArchiveDescriptions(const QFileInfoList (&Fil
 	ClassifyParts(FilePaths);
 }
 
-void swPartsLibrary::ReadDirectoryDescriptions(const QFileInfoList (&FileLists)[static_cast<int>(swLibraryFolderType::Count)], bool ShowProgress)
+void swPartsLibrary::ReadDirectoryDescriptions(const QFileInfoList (&FileLists)[static_cast<int>(swLibraryDirectoryType::Count)], bool ShowProgress)
 {
 	QString IndexFileName = QFileInfo(QDir(mCachePath), QLatin1String("index")).absoluteFilePath();
 	swMemoryFile IndexFile;
@@ -102,7 +102,7 @@ void swPartsLibrary::ReadDirectoryDescriptions(const QFileInfoList (&FileLists)[
 	struct CachedDescription
 	{
 		swPartData::CacheData CacheData;
-		quint8 FolderType;
+		quint8 DirectoryType;
 		quint64 FileTime;
 	};
 
@@ -122,8 +122,8 @@ void swPartsLibrary::ReadDirectoryDescriptions(const QFileInfoList (&FileLists)[
 				if (!ReadIndexString(IndexFile, FileName) || FileName.empty() ||
 					!ReadIndexString(IndexFile, Entry.CacheData.Description) || !ReadIndexString(IndexFile, Entry.CacheData.PatternParentId) ||
 					IndexFile.ReadU8(&Entry.CacheData.Flags, 1) != 1 ||
-					IndexFile.ReadU8(&Entry.FolderType, 1) != 1 || IndexFile.ReadU64(&Entry.FileTime, 1) != 1 ||
-					Entry.FolderType >= static_cast<quint8>(swLibraryFolderType::Count) ||
+					IndexFile.ReadU8(&Entry.DirectoryType, 1) != 1 || IndexFile.ReadU64(&Entry.FileTime, 1) != 1 ||
+					Entry.DirectoryType >= static_cast<quint8>(swLibraryDirectoryType::Count) ||
 					!CachedDescriptions.emplace(std::move(FileName), std::move(Entry)).second)
 				{
 					CachedDescriptions.clear();
@@ -137,27 +137,27 @@ void swPartsLibrary::ReadDirectoryDescriptions(const QFileInfoList (&FileLists)[
 	{
 		swPartData* PartData;
 		QFileInfo FileInfo;
-		swLibraryFolderType FolderType;
+		swLibraryDirectoryType DirectoryType;
 		bool Modified = false;
 	};
 
 	std::vector<DescriptionJob> Jobs;
 
-	for (int FolderIdx = 0; FolderIdx < static_cast<int>(swLibraryFolderType::Count); FolderIdx++)
+	for (int DirectoryIdx = 0; DirectoryIdx < static_cast<int>(swLibraryDirectoryType::Count); DirectoryIdx++)
 	{
-		const QFileInfoList& FileList = FileLists[FolderIdx];
+		const QFileInfoList& FileList = FileLists[DirectoryIdx];
 
 		for (int FileIdx = 0; FileIdx < FileList.size(); FileIdx++)
 		{
 			QByteArray FileString = FileList[FileIdx].fileName().toLatin1();
 			const std::string Name = NormalizePartDataName(FileString.constData());
 
-			if (FolderIdx > 0 && mPartManager->FindPartData(Name, nullptr))
+			if (DirectoryIdx > 0 && mPartManager->FindPartData(Name, nullptr))
 				continue;
 
 			swPartData* PartData = mPartManager->CreateLibraryPartData(Name, FileString.constData());
 
-			Jobs.push_back({ PartData, FileList[FileIdx], static_cast<swLibraryFolderType>(FolderIdx) });
+			Jobs.push_back({ PartData, FileList[FileIdx], static_cast<swLibraryDirectoryType>(DirectoryIdx) });
 		}
 	}
 
@@ -180,7 +180,7 @@ void swPartsLibrary::ReadDirectoryDescriptions(const QFileInfoList (&FileLists)[
 		const auto CachedIt = CachedDescriptions.find(PartData->mFileName);
 		const quint64 FileTime = Job.FileInfo.lastModified().toMSecsSinceEpoch();
 
-		if (CachedIt != CachedDescriptions.end() && CachedIt->second.FileTime == FileTime && CachedIt->second.FolderType == static_cast<quint8>(Job.FolderType) &&
+		if (CachedIt != CachedDescriptions.end() && CachedIt->second.FileTime == FileTime && CachedIt->second.DirectoryType == static_cast<quint8>(Job.DirectoryType) &&
 			PartData->InitializeFromCache(CachedIt->second.CacheData))
 			return;
 
@@ -263,7 +263,7 @@ void swPartsLibrary::ReadDirectoryDescriptions(const QFileInfoList (&FileLists)[
 				return;
 
 			NewIndexFile.WriteU8(CacheData.Flags);
-			NewIndexFile.WriteU8(static_cast<quint8>(Job.FolderType));
+			NewIndexFile.WriteU8(static_cast<quint8>(Job.DirectoryType));
 			const quint64 FileTime = Job.FileInfo.lastModified().toMSecsSinceEpoch();
 			NewIndexFile.WriteU64(FileTime);
 		}

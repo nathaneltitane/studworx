@@ -118,7 +118,7 @@ void swMainWindow::CreateTerminalWidget()
 #ifdef SW_ENABLE_TERMINAL
 	mTerminalToolBar = new QDockWidget(tr("Terminal"), this);
 	mTerminalToolBar->setObjectName("TerminalToolBar");
-	mTerminalToolBar->setWhatsThis(tr("<p><b>Terminal</b></p><p>An embedded Konsole terminal that starts in the folder of the current model.</p>"));
+	mTerminalToolBar->setWhatsThis(tr("<p><b>Terminal</b></p><p>An embedded Konsole terminal that starts in the directory of the current model.</p>"));
 	swSetupWidgetHelp(mTerminalToolBar);
 	mTerminalToolBar->setWidget(new swTerminalWidget(mTerminalToolBar));
 	addDockWidget(Qt::BottomDockWidgetArea, mTerminalToolBar);
@@ -128,8 +128,8 @@ void swMainWindow::CreateTerminalWidget()
 	// no terminal without kde frameworks
 	mActions[SW_VIEW_TOOLBAR_TERMINAL]->setVisible(false);
 	mActions[SW_VIEW_TERMINAL_TOGGLE_FOLLOW_MODEL]->setVisible(false);
-	mActions[SW_VIEW_TERMINAL_GO_TO_MODEL_FOLDER]->setVisible(false);
-	mActions[SW_VIEW_TERMINAL_OPEN_MODEL_FOLDER]->setVisible(false);
+	mActions[SW_VIEW_TERMINAL_GO_TO_MODEL_DIRECTORY]->setVisible(false);
+	mActions[SW_VIEW_TERMINAL_OPEN_MODEL_DIRECTORY]->setVisible(false);
 #endif
 }
 

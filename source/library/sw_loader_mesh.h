@@ -204,7 +204,7 @@ enum class swMeshLoaderFlag
 {
 	None = 0,
 	Optimize = 1 << 0,
-	SearchProjectFolder = 1 << 1,
+	SearchProjectDirectory = 1 << 1,
 	RequireAllIncludes = 1 << 2
 };
 
@@ -220,7 +220,7 @@ public:
 	static std::vector<std::string> GetTextureReferences(const QByteArray& FileData);
 	const QString& GetError() const { return mError; }
 	void SetCancellationFlag(const std::atomic_bool* Cancelled) { mCancelled = Cancelled; }
-	bool SearchProjectFolder() const { return mFlags.testFlag(swMeshLoaderFlag::SearchProjectFolder); }
+	bool SearchProjectDirectory() const { return mFlags.testFlag(swMeshLoaderFlag::SearchProjectDirectory); }
 
 	Project* mCurrentProject;
 

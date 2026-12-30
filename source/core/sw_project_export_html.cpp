@@ -5,7 +5,7 @@
 #include "sw_colors.h"
 #include "sw_window_utilities.h"
 
-// inline so the export folder holds only pages and images, images stay on white since parts lists use black text
+// inline so the export directory holds only pages and images, images stay on white since parts lists use black text
 static const char swHTMLStyleSheet[] = R"(
 			/* colors and corner radius shared by every page */
 
@@ -440,11 +440,11 @@ swResult<void> Project::ExportHTML(const swHTMLExportOptions& Options)
 
 	const QString ProjectBaseName = MakeSafeFileName(QFileInfo(ProjectTitle).completeBaseName());
 
-	// keep every export in its own folder named after the model
+	// keep every export in its own directory named after the model
 	QDir Dir(QDir(Options.PathName).filePath(ProjectBaseName));
 
 	if (!Dir.mkpath(QLatin1String(".")))
-		return swUnexpected(tr("Could not create folder '%1'.").arg(QDir::toNativeSeparators(Dir.absolutePath())));
+		return swUnexpected(tr("Could not create directory '%1'.").arg(QDir::toNativeSeparators(Dir.absolutePath())));
 
 	// the entry page of the export
 	const QString IndexFileName = QLatin1String("index.html");

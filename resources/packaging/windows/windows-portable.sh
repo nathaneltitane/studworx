@@ -62,9 +62,9 @@ fi
 
 cp "${directory_runtime[0]}/"*.dll "${directory_package}/"
 
-# settings folder switches the program to ini settings
+# settings directory switches the program to ini settings
 mkdir -p "${directory_package}/settings"
-printf "%s\n" "StudWorx keeps its settings in this folder while it exists." > "${directory_package}/settings/readme.txt"
+printf "%s\n" "StudWorx keeps its settings in this directory while it exists." > "${directory_package}/settings/readme.txt"
 
 # write the self extractor script
 file_script="${directory_build}/studworx-portable.nsi"
@@ -82,7 +82,7 @@ SetCompressor /SOLID lzma
 
 !define MUI_ABORTWARNING
 !define MUI_ICON "setup.ico"
-!define MUI_DIRECTORYPAGE_TEXT_TOP "Choose a folder to extract StudWorx into, such as one on a USB drive. StudWorx keeps its settings in the settings folder inside it."
+!define MUI_DIRECTORYPAGE_TEXT_TOP "Choose a directory to extract StudWorx into, such as one on a USB drive. StudWorx keeps its settings in the settings directory inside it."
 !define MUI_FINISHPAGE_RUN "\$INSTDIR\\StudWorx.exe"
 
 !insertmacro MUI_PAGE_DIRECTORY

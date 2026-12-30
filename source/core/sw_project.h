@@ -256,7 +256,7 @@ public:
 		return mFileName;
 	}
 
-	QString GetImageFileName(bool AllowCurrentFolder) const;
+	QString GetImageFileName(bool AllowCurrentDirectory) const;
 	void UpdateFileWatcher();
 
 	swInstructions* GetInstructions();

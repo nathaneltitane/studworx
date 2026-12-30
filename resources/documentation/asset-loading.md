@@ -199,7 +199,7 @@ retries; terminal request handling explicitly discards them when required.
 `FindPartData(Name, Project)` returns a borrowed registered identity from
 the supplied project's name index or the shared library registry. It does no file
 I/O, creates no identities, and acquires no reference.
-`AcquirePartData(Name, Project, CreateMissing, SearchProjectFolder)` resolves
+`AcquirePartData(Name, Project, CreateMissing, SearchProjectDirectory)` resolves
 or creates an identity and returns one scoped `swPartDataReference`, without ensuring mesh
 readiness. It may load an external project beside the current project; creating a
 missing identity records `Failed`. `swPartDataReference(Part)` retains an
@@ -227,12 +227,12 @@ a project's name index.
 
 Source directories are also distinct from the project's current save filename.
 Models preserve asset search directories when moving between projects or saving
-to a new folder, so embedded geometry can still find its source textures. Save As
+to a new directory, so embedded geometry can still find its source textures. Save As
 uses `QSaveFile`; source state and the old filename are restored if writing or
-commit fails. After a successful folder change, local external references are
-remapped in place against the destination folder and direct model meshes are
+commit fails. After a successful directory change, local external references are
+remapped in place against the destination directory and direct model meshes are
 invalidated/requeued. Missing replacements become failed identities and retain
-their references. Saving in the same folder skips this remapping.
+their references. Saving in the same directory skips this remapping.
 
 Merge validates name/identity conflicts before mutating either project, renames
 conflicting submodels, transfers local registrations, and preserves source
@@ -522,7 +522,7 @@ use the same displayed geometry and keep the original instance identity. A
 model's unavailable direct geometry can display a local cube while its children
 remain independently visible/selectable. Failed containers retain their
 structure; deleting a model or external project detaches its pointers explicitly.
-Undo restores external references using project-folder lookup, not only the
+Undo restores external references using project-directory lookup, not only the
 library registry. Placeholder appearance must never change part type or asset
 ownership.
 
@@ -575,7 +575,7 @@ adds strict failure reporting. During shutdown, the loader's private
 | Need | API and lifetime contract |
 | --- | --- |
 | Find a registered identity | `FindPartData(Name, Project)`. Borrowed lookup only, with no I/O or creation. |
-| Resolve or create a part identity | `AcquirePartData(Name, Project, CreateMissing, SearchProjectFolder)` returns a scoped reference without ensuring mesh readiness. |
+| Resolve or create a part identity | `AcquirePartData(Name, Project, CreateMissing, SearchProjectDirectory)` returns a scoped reference without ensuring mesh readiness. |
 | Start ordinary asynchronous work | Retain the identity, then call `RequestPartDataLoad()` with `swLoadPriority::Low` for background work or `Normal` for model/view work. Existing owners need no extra reference for another request. |
 | Retain and synchronously load one identity | Keep an `swPartDataReference` from `AcquirePartData()`, then call `WaitForPartData(PartDataRef)` and check its return value. |
 | Retain without starting work | `swPartDataReference(Part)` or `swTextureReference(Texture)` returns a scoped reference to an existing identity. This does not make the asset ready. |

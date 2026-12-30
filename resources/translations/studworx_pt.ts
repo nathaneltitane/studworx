@@ -1154,12 +1154,12 @@
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2041"/>
-        <source>View.Terminal.GoToModelFolder</source>
+        <source>View.Terminal.GoToModelDirectory</source>
         <translation>Ver.Terminal.IrParaPastaDoModelo</translation>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2050"/>
-        <source>View.Terminal.OpenModelFolder</source>
+        <source>View.Terminal.OpenModelDirectory</source>
         <translation>Ver.Terminal.AbrirPastaDoModelo</translation>
     </message>
     <message>
@@ -3255,17 +3255,17 @@
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2033"/>
-        <source>Follow Model Folder</source>
+        <source>Follow Model Directory</source>
         <translation>Seguir a Pasta do Modelo</translation>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2042"/>
-        <source>Go to Model Folder</source>
+        <source>Go to Model Directory</source>
         <translation>Ir para a Pasta do Modelo</translation>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2051"/>
-        <source>Open Model Folder</source>
+        <source>Open Model Directory</source>
         <translation>Abrir a Pasta do Modelo</translation>
     </message>
     <message>
@@ -4852,7 +4852,7 @@ O formato do ficheiro não é reconhecido.</translation>
         <location filename="../../source/core/sw_project_file.cpp" line="389"/>
         <location filename="../../source/core/sw_project_file.cpp" line="399"/>
         <location filename="../../source/core/sw_project_file.cpp" line="408"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="498"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="500"/>
         <source>Load Model</source>
         <translation>Carregar modelo</translation>
     </message>
@@ -4866,15 +4866,15 @@ O formato do ficheiro não é reconhecido.</translation>
     </message>
     <message>
         <location filename="../../source/core/sw_project_file.cpp" line="389"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="498"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="500"/>
         <source>Could not open file &apos;%1&apos;:
 The file format is not recognized.</source>
         <translation>Não foi possível abrir o ficheiro &apos;%1&apos;:
 O formato do ficheiro não é reconhecido.</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_project_file.cpp" line="601"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="703"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="606"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="708"/>
         <source>Could not write all model data.</source>
         <translation>Não foi possível gravar todos os dados do modelo.</translation>
     </message>
@@ -4942,17 +4942,17 @@ O formato do ficheiro não é reconhecido.</translation>
         <translation>Não foi possível reservar o nome do submodelo &apos;%1&apos;.</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_project_file.cpp" line="822"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="827"/>
         <source>Cannot export different submodels named &apos;%1&apos;.</source>
         <translation>Não é possível exportar submodelos diferentes denominados &apos;%1&apos;.</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_project_file.cpp" line="872"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="877"/>
         <source>Could not serialize all model data.</source>
         <translation>Não foi possível serializar todos os dados do modelo.</translation>
     </message>
     <message>
-        <location filename="../../source/core/sw_project_file.cpp" line="910"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="915"/>
         <source>Cannot export different embedded data named &apos;%1&apos;.</source>
         <translation>Não é possível exportar dados incorporados diferentes denominados &apos;%1&apos;.</translation>
     </message>
@@ -5028,12 +5028,12 @@ O formato do ficheiro não é reconhecido.</translation>
         <location filename="../../source/core/sw_project_export_html.cpp" line="678"/>
         <location filename="../../source/core/sw_project_export_html.cpp" line="714"/>
         <location filename="../../source/core/sw_project_export_html.cpp" line="747"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="585"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="601"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="612"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="690"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="703"/>
-        <location filename="../../source/core/sw_project_file.cpp" line="707"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="590"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="606"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="617"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="695"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="708"/>
+        <location filename="../../source/core/sw_project_file.cpp" line="712"/>
         <source>Could not write file &apos;%1&apos;:
 %2</source>
         <translation>Não foi possível escrever o ficheiro &apos;%1&apos;:
@@ -5071,7 +5071,7 @@ O formato do ficheiro não é reconhecido.</translation>
     </message>
     <message>
         <location filename="../../source/core/sw_project_export_html.cpp" line="447"/>
-        <source>Could not create folder &apos;%1&apos;.</source>
+        <source>Could not create directory &apos;%1&apos;.</source>
         <translation>Não foi possível criar a pasta &apos;%1&apos;.</translation>
     </message>
     <message>
@@ -5177,7 +5177,7 @@ O formato do ficheiro não é reconhecido.</translation>
     </message>
     <message>
         <location filename="../../source/core/sw_project_export_povray.cpp" line="497"/>
-        <source>Could not find LGEO files in folder &apos;%1&apos;.</source>
+        <source>Could not find LGEO files in directory &apos;%1&apos;.</source>
         <translation>Não foi possível encontrar ficheiros LGEO na pasta &apos;%1&apos;.</translation>
     </message>
     <message>
@@ -7860,17 +7860,17 @@ O formato do ficheiro não é reconhecido.</translation>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2034"/>
-        <source>Toggle changing the terminal to the folder of each model that is opened</source>
+        <source>Toggle changing the terminal to the directory of each model that is opened</source>
         <translation>Alternar a mudança do terminal para a pasta de cada modelo que é aberto</translation>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2043"/>
-        <source>Change the terminal to the folder of the current model</source>
+        <source>Change the terminal to the directory of the current model</source>
         <translation>Mudar o terminal para a pasta do modelo atual</translation>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2052"/>
-        <source>Open the model folder</source>
+        <source>Open the model directory</source>
         <translation>Abrir a pasta do modelo</translation>
     </message>
     <message>
@@ -8591,7 +8591,7 @@ O formato do ficheiro não é reconhecido.</translation>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="83"/>
-        <source>&lt;p&gt;&lt;b&gt;Save As&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Save the current model under a new name or in a new folder. The extension is added when left out: .ldr for a single model, .mpd for a model with submodels or embedded data.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Save As&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Save the current model under a new name or in a new directory. The extension is added when left out: .ldr for a single model, .mpd for a model with submodels or embedded data.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Gravar Como&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Grava o modelo atual com um novo nome ou numa nova pasta. A extensão é acrescentada quando omitida: .ldr para um modelo único, .mpd para um modelo com submodelos ou dados incorporados.&lt;/p&gt;</translation>
     </message>
     <message>
@@ -8621,7 +8621,7 @@ O formato do ficheiro não é reconhecido.</translation>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="137"/>
-        <source>&lt;p&gt;&lt;b&gt;HTML&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Open the Instructions window to export the building instructions as styled HTML pages in a folder named after the model.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;HTML&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Open the Instructions window to export the building instructions as styled HTML pages in a directory named after the model.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;HTML&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Abre a janela Instruções para exportar as instruções de montagem como páginas HTML estilizadas numa pasta com o nome do modelo.&lt;/p&gt;</translation>
     </message>
     <message>
@@ -8774,7 +8774,7 @@ O formato do ficheiro não é reconhecido.</translation>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="434"/>
-        <source>&lt;p&gt;&lt;b&gt;Part Connections&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Use the connection shapes of the LDCad shadow library to find connected parts, for Select Connected Parts, joints and Explode. The shadow library folder is chosen in Preferences.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Part Connections&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Use the connection shapes of the LDCad shadow library to find connected parts, for Select Connected Parts, joints and Explode. The shadow library directory is chosen in Preferences.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Ligações das Peças&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Usa as formas de ligação da biblioteca de sombras do LDCad para encontrar peças ligadas, para Selecionar Peças Ligadas, juntas e Explodir. A pasta da biblioteca de sombras é escolhida nas Preferências.&lt;/p&gt;</translation>
     </message>
     <message>
@@ -9283,12 +9283,12 @@ O formato do ficheiro não é reconhecido.</translation>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2035"/>
-        <source>&lt;p&gt;&lt;b&gt;Follow Model Folder&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the terminal to the folder of each model you open.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Follow Model Directory&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the terminal to the directory of each model you open.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Seguir Pasta do Modelo&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Muda o terminal para a pasta de cada modelo que abre.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2044"/>
-        <source>&lt;p&gt;&lt;b&gt;Go to Model Folder&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the terminal to the folder of the current model.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Go to Model Directory&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Move the terminal to the directory of the current model.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Ir para a Pasta do Modelo&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Muda o terminal para a pasta do modelo atual.&lt;/p&gt;</translation>
     </message>
     <message>
@@ -10120,7 +10120,7 @@ O formato do ficheiro não é reconhecido.</translation>
     </message>
     <message>
         <location filename="../../source/application/sw_commands.cpp" line="2053"/>
-        <source>&lt;p&gt;&lt;b&gt;Open Model Folder&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Open the folder of the current model in the file manager. The button is unavailable until the model is saved to a file.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Open Model Directory&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Open the directory of the current model in the file manager. The button is unavailable until the model is saved to a file.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Abrir Pasta do Modelo&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Abre a pasta do modelo atual no gestor de ficheiros. O botão fica indisponível até o modelo ser gravado num ficheiro.&lt;/p&gt;</translation>
     </message>
 </context>
@@ -10553,9 +10553,9 @@ Exportação:
     </message>
     <message>
         <location filename="../../source/application/sw_application_command_line.cpp" line="659"/>
-        <source>  --export-html [folder]: Create HTML instructions in a folder named after the model inside the folder.
+        <source>  --export-html [directory]: Create HTML instructions in a directory named after the model inside the directory.
 </source>
-        <translation>  --export-html [folder]: Cria instruções HTML numa pasta com o nome do modelo dentro da pasta.
+        <translation>  --export-html [directory]: Cria instruções HTML numa pasta com o nome do modelo dentro da pasta.
 </translation>
     </message>
     <message>
@@ -10566,7 +10566,7 @@ Exportação:
     </message>
     <message>
         <location filename="../../source/application/sw_application_command_line.cpp" line="661"/>
-        <source>  --export-pages [folder]: Save each instruction page as a PNG image at the page setup size, named after the model with its page number, beside the model or in the folder.
+        <source>  --export-pages [directory]: Save each instruction page as a PNG image at the page setup size, named after the model with its page number, beside the model or in the directory.
 </source>
         <translation type="unfinished"></translation>
     </message>
@@ -10605,13 +10605,13 @@ Turntable:
     </message>
     <message>
         <location filename="../../source/application/sw_application_command_line.cpp" line="730"/>
-        <source>The &apos;%1&apos; option needs a model or folder, or a turntable folder set in the preferences.
+        <source>The &apos;%1&apos; option needs a model or directory, or a turntable directory set in the preferences.
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/application/sw_application_command_line.cpp" line="735"/>
-        <source>The model or folder &apos;%1&apos; given to the &apos;%2&apos; option does not exist.
+        <source>The model or directory &apos;%1&apos; given to the &apos;%2&apos; option does not exist.
 </source>
         <translation type="unfinished"></translation>
     </message>
@@ -11179,10 +11179,10 @@ Câmara:
         <translation type="obsolete">  -csv, --export-csv &lt;outfile.csv&gt;: Exporte a lista de peças utilizadas em formato csv.</translation>
     </message>
     <message>
-        <source>  -html, --export-html &lt;folder&gt;: Create an HTML page for the model.
+        <source>  -html, --export-html &lt;directory&gt;: Create an HTML page for the model.
 </source>
         <translatorcomment>Machine-translated draft (Google Translate); requires human review.</translatorcomment>
-        <translation type="obsolete">  -html, --export-html &lt;folder&gt;: Crie uma página HTML para o modelo.</translation>
+        <translation type="obsolete">  -html, --export-html &lt;directory&gt;: Crie uma página HTML para o modelo.</translation>
     </message>
     <message>
         <location filename="../../source/application/sw_application_command_line.cpp" line="667"/>
@@ -11340,7 +11340,7 @@ Câmara:
     </message>
     <message>
         <location filename="../../source/application/sw_application.cpp" line="752"/>
-        <source>Could not create a temporary folder for the POV-Ray scene.
+        <source>Could not create a temporary directory for the POV-Ray scene.
 </source>
         <translation>Não foi possível criar uma pasta temporária para a cena POV-Ray.
 </translation>
@@ -11584,7 +11584,7 @@ Veja https://github.com/nathaneltitane/studworx para saber como descarragar e in
     </message>
     <message>
         <location filename="../../source/application/sw_application.cpp" line="1093"/>
-        <source>Failed to create folder &apos;%1&apos;.
+        <source>Failed to create directory &apos;%1&apos;.
 </source>
         <translation type="unfinished"></translation>
     </message>
@@ -11645,12 +11645,12 @@ Veja https://github.com/nathaneltitane/studworx para saber como descarragar e in
     </message>
     <message>
         <location filename="../../source/application/sw_turntable_properties.cpp" line="24"/>
-        <source>Read models from the folder only, or from its subfolders too.</source>
+        <source>Read models from the directory only, or from its subdirectories too.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/application/sw_turntable_properties.cpp" line="29"/>
-        <source>Show the models of a folder at random, every model once before any repeats, or by name.</source>
+        <source>Show the models of a directory at random, every model once before any repeats, or by name.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -11680,7 +11680,7 @@ Veja https://github.com/nathaneltitane/studworx para saber como descarragar e in
     </message>
     <message>
         <location filename="../../source/application/sw_turntable_properties.cpp" line="203"/>
-        <source>  %1 [path]: Show a model, or the models of a folder, turning full screen until any input, the turntable folder of the preferences without a path. The options below default to the turntable preferences.
+        <source>  %1 [path]: Show a model, or the models of a directory, turning full screen until any input, the turntable directory of the preferences without a path. The options below default to the turntable preferences.
 </source>
         <translation type="unfinished"></translation>
     </message>
@@ -12471,12 +12471,12 @@ Veja https://github.com/nathaneltitane/studworx para saber como descarragar e in
         <translation type="obsolete">LDraw Importar caminhos complementares TN</translation>
     </message>
     <message>
-        <source>&lt;p&gt;&lt;b&gt;Add-on Paths&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Set the files and folders used by the selected importer. Use Browse to locate an entry. TN and MM use different optional paths. Configure Blender first to enable these controls.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Add-on Paths&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Set the files and directories used by the selected importer. Use Browse to locate an entry. TN and MM use different optional paths. Configure Blender first to enable these controls.&lt;/p&gt;</source>
         <translatorcomment>Machine-translated draft (Google Translate); requires human review.</translatorcomment>
         <translation type="obsolete">&lt;p&gt;&lt;b&gt;Caminhos de complemento&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Defina os arquivos e pastas usados pelo importador selecionado. Use Procurar para localizar uma entrada. TN e MM usam caminhos opcionais diferentes. Configure o Blender primeiro para ativar esses controles.&lt;/p&gt;</translation>
     </message>
     <message>
-        <source>Choose a file or folder for %1.</source>
+        <source>Choose a file or directory for %1.</source>
         <translatorcomment>Machine-translated draft (Google Translate); requires human review.</translatorcomment>
         <translation type="obsolete">Escolha um arquivo ou pasta para %1.</translation>
     </message>
@@ -13304,7 +13304,7 @@ Veja https://github.com/nathaneltitane/studworx para saber como descarragar e in
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_export_bricklink.cpp" line="96"/>
-        <source>The comma or tab separated file the part exceptions are kept in, the StudWorx data folder keeps it when empty.</source>
+        <source>The comma or tab separated file the part exceptions are kept in, the StudWorx data directory keeps it when empty.</source>
         <translation>O ficheiro separado por vírgulas ou tabulações onde ficam as exceções de peças. Se estiver vazio, é gravado na pasta de dados do StudWorx.</translation>
     </message>
     <message>
@@ -14199,8 +14199,8 @@ Escolher onde o gravar e transferir agora a última versão de %3?</translation>
         <translation type="vanished">Geral</translation>
     </message>
     <message>
-        <source>Output Folder:</source>
-        <oldsource>Output folder:</oldsource>
+        <source>Output Directory:</source>
+        <oldsource>Output directory:</oldsource>
         <translation type="obsolete">Pasta de saída:</translation>
     </message>
     <message>
@@ -14241,27 +14241,27 @@ Escolher onde o gravar e transferir agora a última versão de %3?</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_html.ui"/>
-        <source>&lt;p&gt;&lt;b&gt;Export HTML&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Create browser-viewable building instructions and PNG images in the output folder. Choose which models to include, how to organize the step pages, and where to show parts lists.&lt;/p&gt;&lt;p&gt;Keep the generated HTML and image files together when copying or sharing the instructions.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Export HTML&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Create browser-viewable building instructions and PNG images in the output directory. Choose which models to include, how to organize the step pages, and where to show parts lists.&lt;/p&gt;&lt;p&gt;Keep the generated HTML and image files together when copying or sharing the instructions.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Exportar HTML&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Crie instruções de construção que podem ser vistas num navegador e imagens PNG na pasta de saída. Escolha os modelos a incluir, como organizar as páginas dos passos e onde mostrar as listas de peças.&lt;/p&gt;&lt;p&gt;Mantenha os ficheiros HTML e de imagem gerados juntos ao copiar ou partilhar as instruções.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_html.ui"/>
-        <source>Folder for the generated HTML pages and images.</source>
+        <source>Directory for the generated HTML pages and images.</source>
         <translation>Pasta para as páginas e imagens HTML geradas.</translation>
     </message>
     <message>
-        <source>&lt;p&gt;&lt;b&gt;Output Folder&lt;/b&gt;&lt;/p&gt;&lt;p&gt;The exporter creates this folder if needed and writes the instruction pages and their images into it. Use a separate folder for each export to keep the generated files together.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Output Directory&lt;/b&gt;&lt;/p&gt;&lt;p&gt;The exporter creates this directory if needed and writes the instruction pages and their images into it. Use a separate directory for each export to keep the generated files together.&lt;/p&gt;</source>
         <translatorcomment>Machine-translated draft (Google Translate); requires human review.</translatorcomment>
         <translation type="obsolete">&lt;p&gt;&lt;b&gt;Pasta de saída&lt;/b&gt;&lt;/p&gt;&lt;p&gt;O exportador cria esta pasta se necessário e grava nela as páginas de instruções e suas imagens. Use uma pasta separada para cada exportação para manter os arquivos gerados juntos.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_html.ui"/>
-        <source>Choose the folder for the exported instructions.</source>
+        <source>Choose the directory for the exported instructions.</source>
         <translation>Escolha a pasta para as instruções exportadas.</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_html.ui"/>
-        <source>Choose Output Folder</source>
+        <source>Choose Output Directory</source>
         <translation>Escolha a pasta de saída</translation>
     </message>
     <message>
@@ -14543,7 +14543,7 @@ Escolher onde o gravar e transferir agora a última versão de %3?</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_html.cpp" line="199"/>
-        <source>Output folder cannot be empty.</source>
+        <source>Output directory cannot be empty.</source>
         <translation>Tem de indicar a pasta de saída.</translation>
     </message>
     <message>
@@ -14563,7 +14563,7 @@ Escolher onde o gravar e transferir agora a última versão de %3?</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_html.cpp" line="242"/>
-        <source>Select Output Folder</source>
+        <source>Select Output Directory</source>
         <translation>Selecionar a Pasta de Saída</translation>
     </message>
     <message>
@@ -14588,7 +14588,7 @@ Escolher onde o gravar e transferir agora a última versão de %3?</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_html.ui"/>
-        <source>Folder</source>
+        <source>Directory</source>
         <translation>Pasta</translation>
     </message>
     <message>
@@ -14632,7 +14632,7 @@ Escolher onde o gravar e transferir agora a última versão de %3?</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_html.ui"/>
-        <source>&lt;p&gt;&lt;b&gt;Output Folder&lt;/b&gt;&lt;/p&gt;&lt;p&gt;The exporter writes the instruction pages and their images into a folder named after the model inside this folder, starting at index.html, so nothing else in this folder is touched.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Output Directory&lt;/b&gt;&lt;/p&gt;&lt;p&gt;The exporter writes the instruction pages and their images into a directory named after the model inside this directory, starting at index.html, so nothing else in this directory is touched.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Pasta de Saída&lt;/b&gt;&lt;/p&gt;&lt;p&gt;O exportador escreve as páginas de instruções e as respetivas imagens numa pasta com o nome do modelo, dentro desta pasta, começando em index.html, pelo que nada mais nesta pasta é tocado.&lt;/p&gt;</translation>
     </message>
     <message>
@@ -14798,7 +14798,7 @@ Escolher onde o gravar e transferir agora a última versão de %3?</translation>
         <translation type="obsolete">Caminho e nome do arquivo da imagem exportada.</translation>
     </message>
     <message>
-        <source>&lt;p&gt;&lt;b&gt;File Name&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Choose an output folder, file name, and image extension, such as .png, .jpg, or .bmp.&lt;/p&gt;&lt;p&gt;When saving several steps, the step number is added before the extension. For example, &apos;model.png&apos; becomes &apos;model01.png&apos;, &apos;model02.png&apos;, and so on.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;File Name&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Choose an output directory, file name, and image extension, such as .png, .jpg, or .bmp.&lt;/p&gt;&lt;p&gt;When saving several steps, the step number is added before the extension. For example, &apos;model.png&apos; becomes &apos;model01.png&apos;, &apos;model02.png&apos;, and so on.&lt;/p&gt;</source>
         <translatorcomment>Machine-translated draft (Google Translate); requires human review.</translatorcomment>
         <translation type="obsolete">&lt;p&gt;&lt;b&gt;Nome do arquivo&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Escolha uma pasta de saída, um nome de arquivo e uma extensão de imagem, como .png, .jpg ou .bmp.&lt;/p&gt;&lt;p&gt;Ao salvar várias etapas, o número da etapa é adicionado antes da extensão. Por exemplo, &apos;model.png&apos; torna-se &apos;model01.png&apos;, &apos;model02.png&apos; e assim por diante.&lt;/p&gt;</translation>
     </message>
@@ -15087,7 +15087,7 @@ Escolher onde o gravar e transferir agora a última versão de %3?</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_image.cpp" line="141"/>
-        <source>&lt;p&gt;&lt;b&gt;File&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Choose an output folder, file name, and image extension, such as .png, .jpg, .bmp, or .gif for an animation.&lt;/p&gt;&lt;p&gt;When saving several steps, the step number is added before the extension. For example, &apos;model.png&apos; becomes &apos;model01.png&apos;, &apos;model02.png&apos;, and so on.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;File&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Choose an output directory, file name, and image extension, such as .png, .jpg, .bmp, or .gif for an animation.&lt;/p&gt;&lt;p&gt;When saving several steps, the step number is added before the extension. For example, &apos;model.png&apos; becomes &apos;model01.png&apos;, &apos;model02.png&apos;, and so on.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Ficheiro&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Escolha uma pasta de saída, um nome de ficheiro e uma extensão de imagem, como .png, .jpg, .bmp ou .gif para uma animação.&lt;/p&gt;&lt;p&gt;Ao gravar vários passos, o número do passo é acrescentado antes da extensão. Por exemplo, &apos;model.png&apos; passa a &apos;model01.png&apos;, &apos;model02.png&apos;, e assim por diante.&lt;/p&gt;</translation>
     </message>
     <message>
@@ -17299,7 +17299,7 @@ Escolher onde o gravar e transferir agora a última versão de %3?</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_instructions_properties.cpp" line="332"/>
-        <source>Save Template turns the model&apos;s own title, author, web address and other details into codes like %title, and its image paths into paths from the model folder, so the template fits any model</source>
+        <source>Save Template turns the model&apos;s own title, author, web address and other details into codes like %title, and its image paths into paths from the model directory, so the template fits any model</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -20340,7 +20340,7 @@ Escolher onde o gravar e transferir agora a última versão de %3?</translation>
     </message>
     <message>
         <location filename="../../source/interface/window/sw_window_main_interface.cpp" line="164"/>
-        <source>Open Model Folder</source>
+        <source>Open Model Directory</source>
         <translation>Abrir a Pasta do Modelo</translation>
     </message>
     <message>
@@ -20546,7 +20546,7 @@ Escolher onde o gravar e transferir agora a última versão de %3?</translation>
     </message>
     <message>
         <location filename="../../source/interface/window/sw_window_main.cpp" line="121"/>
-        <source>&lt;p&gt;&lt;b&gt;Terminal&lt;/b&gt;&lt;/p&gt;&lt;p&gt;An embedded Konsole terminal that starts in the folder of the current model.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Terminal&lt;/b&gt;&lt;/p&gt;&lt;p&gt;An embedded Konsole terminal that starts in the directory of the current model.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Terminal&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Um terminal Konsole incorporado que começa na pasta do modelo atual.&lt;/p&gt;</translation>
     </message>
     <message>
@@ -22880,7 +22880,7 @@ Escolher onde o gravar e transferir agora a última versão de %3?</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_list_model.ui"/>
-        <source>&lt;p&gt;&lt;b&gt;Export Submodels&lt;/b&gt;&lt;/p&gt;&lt;p&gt;For one selected model, choose its output file. For several selected models, choose an output folder. Export writes files immediately, even if you later cancel this dialog.&lt;/p&gt;&lt;p&gt;A newly created empty model has nothing to export until the list changes have been applied.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Export Submodels&lt;/b&gt;&lt;/p&gt;&lt;p&gt;For one selected model, choose its output file. For several selected models, choose an output directory. Export writes files immediately, even if you later cancel this dialog.&lt;/p&gt;&lt;p&gt;A newly created empty model has nothing to export until the list changes have been applied.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Exportar submodelos&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Para um modelo selecionado, escolha o respetivo ficheiro de saída. Para vários modelos selecionados, escolha uma pasta de saída. A exportação grava os ficheiros de imediato, mesmo que cancele este diálogo mais tarde.&lt;/p&gt;&lt;p&gt;Um modelo vazio acabado de criar não tem nada para exportar até que as alterações da lista sejam aplicadas.&lt;/p&gt;</translation>
     </message>
     <message>
@@ -22991,7 +22991,7 @@ Escolher onde o gravar e transferir agora a última versão de %3?</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_list_model.cpp" line="230"/>
-        <source>Select Export Folder</source>
+        <source>Select Export Directory</source>
         <translation>Selecionar a pasta de exportação</translation>
     </message>
     <message>
@@ -24374,7 +24374,7 @@ Peso: %1</translation>
         <translation>Abra o ficheiro usado mais recentemente quando o StudWorx iniciar.</translation>
     </message>
     <message>
-        <source>Choose a part-library folder or supported archive to load after restarting StudWorx.</source>
+        <source>Choose a part-library directory or supported archive to load after restarting StudWorx.</source>
         <translatorcomment>Machine-translated draft (Google Translate); requires human review.</translatorcomment>
         <translation type="obsolete">Escolha uma pasta de biblioteca de peças ou arquivo compatível para carregar após reiniciar o StudWorx.</translation>
     </message>
@@ -24384,7 +24384,7 @@ Peso: %1</translation>
         <translation>Biblioteca de Peças</translation>
     </message>
     <message>
-        <source>Choose a part-library folder.</source>
+        <source>Choose a part-library directory.</source>
         <translatorcomment>Machine-translated draft (Google Translate); requires human review.</translatorcomment>
         <translation type="obsolete">Escolha uma pasta de biblioteca de peças.</translation>
     </message>
@@ -24440,7 +24440,7 @@ Peso: %1</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Set the LGEO library folder used by POV-Ray exports.</source>
+        <source>Set the LGEO library directory used by POV-Ray exports.</source>
         <translation>Defina a pasta da biblioteca LGEO usada pelas exportações do POV-Ray.</translation>
     </message>
     <message>
@@ -24450,7 +24450,7 @@ Peso: %1</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Choose the LGEO library folder.</source>
+        <source>Choose the LGEO library directory.</source>
         <translation>Escolha a pasta da biblioteca LGEO.</translation>
     </message>
     <message>
@@ -25507,7 +25507,7 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
         <translation type="vanished">O espaço de grelha deve ser superior a 0.</translation>
     </message>
     <message>
-        <source>Select Parts Library Folder</source>
+        <source>Select Parts Library Directory</source>
         <translatorcomment>Machine-translated draft (Google Translate); requires human review.</translatorcomment>
         <translation type="obsolete">Selecione a pasta da biblioteca de peças</translation>
     </message>
@@ -25554,7 +25554,7 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
         <translation type="vanished">Escolher o programa POV-Ray</translation>
     </message>
     <message>
-        <source>Open LGEO Folder</source>
+        <source>Open LGEO Directory</source>
         <translation type="vanished">Escolher a Pasta LGEO</translation>
     </message>
     <message>
@@ -25603,7 +25603,7 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1159"/>
-        <source>Select Part Connections Folder</source>
+        <source>Select Part Connections Directory</source>
         <translation>Selecionar Pasta das Ligações das Peças</translation>
     </message>
     <message>
@@ -25700,12 +25700,12 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1422"/>
-        <source>Select LGEO Folder</source>
+        <source>Select LGEO Directory</source>
         <translation>Selecionar Pasta do LGEO</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.cpp" line="1447"/>
-        <source>Select Turntable Folder</source>
+        <source>Select Turntable Directory</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -27303,17 +27303,17 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Choose a part-library folder or supported archive. Leave it empty to use the default library after restarting StudWorx.</source>
+        <source>Choose a part-library directory or supported archive. Leave it empty to use the default library after restarting StudWorx.</source>
         <translation>Escolha uma pasta de biblioteca de peças ou um ficheiro suportado. Deixe vazio para usar a biblioteca predefinida após reiniciar o StudWorx.</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Choose a part-library ZIP or BIN archive, or the LDConfig.ldr file of a part-library folder.</source>
+        <source>Choose a part-library ZIP or BIN archive, or the LDConfig.ldr file of a part-library directory.</source>
         <translation>Escolha um ficheiro ZIP ou BIN de biblioteca de peças, ou o ficheiro LDConfig.ldr de uma pasta de biblioteca de peças.</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Choose the LDraw unofficial parts archive, or leave empty to use ldrawunf.zip next to an archive library or inside a folder library.</source>
+        <source>Choose the LDraw unofficial parts archive, or leave empty to use ldrawunf.zip next to an archive library or inside a directory library.</source>
         <translation>Escolha o ficheiro de peças não oficiais do LDraw, ou deixe vazio para usar ldrawunf.zip junto de uma biblioteca em arquivo ou dentro de uma biblioteca em pasta.</translation>
     </message>
     <message>
@@ -27328,7 +27328,7 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Choose the LDCad shadow library folder that describes how parts connect, used to select connected parts.</source>
+        <source>Choose the LDCad shadow library directory that describes how parts connect, used to select connected parts.</source>
         <translation>Escolha a pasta da biblioteca de sombras do LDCad que descreve como as peças se ligam, usada para selecionar peças ligadas.</translation>
     </message>
     <message>
@@ -27343,7 +27343,7 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Choose an LDCad shadow library folder.</source>
+        <source>Choose an LDCad shadow library directory.</source>
         <translation>Escolha uma pasta da biblioteca de sombras do LDCad.</translation>
     </message>
     <message>
@@ -27453,12 +27453,12 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
     </message>
     <message>
         <location filename="../../source/application/sw_turntable_properties.cpp" line="23"/>
-        <source>Top Folder</source>
+        <source>Top Directory</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/application/sw_turntable_properties.cpp" line="23"/>
-        <source>All Folders</source>
+        <source>All Directories</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -28354,7 +28354,7 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Download the latest LDCad shadow library by Roland Melkert from GitHub into the folder named here, or into the StudWorx data folder when none is named.</source>
+        <source>Download the latest LDCad shadow library by Roland Melkert from GitHub into the directory named here, or into the StudWorx data directory when none is named.</source>
         <translation>Transfira do GitHub a biblioteca de sombras LDCad de Roland Melkert para a pasta aqui indicada ou, se nenhuma for indicada, para a pasta de dados do StudWorx.</translation>
     </message>
     <message>
@@ -28370,7 +28370,7 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Download the LGEO part library by Lutz Uhlmann from GitHub into the folder named here, or into the StudWorx data folder when none is named.</source>
+        <source>Download the LGEO part library by Lutz Uhlmann from GitHub into the directory named here, or into the StudWorx data directory when none is named.</source>
         <translation>Transfira do GitHub a biblioteca de peças LGEO de Lutz Uhlmann para a pasta aqui indicada ou, se nenhuma for indicada, para a pasta de dados do StudWorx.</translation>
     </message>
     <message>
@@ -28390,7 +28390,7 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Turn part connections from the LDCad shadow library on or off. The library folder is set under Reference Paths.</source>
+        <source>Turn part connections from the LDCad shadow library on or off. The library directory is set under Reference Paths.</source>
         <translation>Ative ou desative as ligações de peças da biblioteca de sombras LDCad. A pasta da biblioteca é definida em Caminhos de Referência.</translation>
     </message>
     <message>
@@ -28629,22 +28629,22 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>&lt;p&gt;&lt;b&gt;Turntable&lt;/b&gt;&lt;/p&gt;&lt;p&gt;After the idle duration without input the model turns full screen until any input. With a folder set, the turntable shows the models of that folder instead of the open model, at random or by name, changing to the next one after the change time, on the primary screen or on every screen with the same or a different model each.&lt;/p&gt;&lt;p&gt;The same settings apply to the studworx --turntable command line option, which shows the turntable on its own, for example as a screen saver.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Turntable&lt;/b&gt;&lt;/p&gt;&lt;p&gt;After the idle duration without input the model turns full screen until any input. With a directory set, the turntable shows the models of that directory instead of the open model, at random or by name, changing to the next one after the change time, on the primary screen or on every screen with the same or a different model each.&lt;/p&gt;&lt;p&gt;The same settings apply to the studworx --turntable command line option, which shows the turntable on its own, for example as a screen saver.&lt;/p&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Choose a folder of models the turntable shows instead of the open model, or leave it empty for the open model.</source>
+        <source>Choose a directory of models the turntable shows instead of the open model, or leave it empty for the open model.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Folder</source>
+        <source>Directory</source>
         <translation type="unfinished">Pasta</translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Turntable Folder</source>
+        <source>Turntable Directory</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -28654,22 +28654,22 @@ As placas de vídeo não suportadas utilizam a tonalidade da face e bordas color
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Choose the folder of models the turntable shows.</source>
+        <source>Choose the directory of models the turntable shows.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Choose whether the turntable reads the models of the folder only, or of its subfolders too.</source>
+        <source>Choose whether the turntable reads the models of the directory only, or of its subdirectories too.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Folders</source>
+        <source>Directories</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_preferences.ui"/>
-        <source>Turntable Folders</source>
+        <source>Turntable Directories</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -31617,17 +31617,17 @@ Transferir a biblioteca (cerca de 7 MB) de %1 para &apos;%2&apos;?</translation>
         <translation>Não foi possível transferir a biblioteca de peças LGEO de %1.</translation>
     </message>
     <message>
-        <source>Open LGEO Folder</source>
+        <source>Open LGEO Directory</source>
         <translation type="obsolete">Escolher a Pasta LGEO</translation>
     </message>
     <message>
         <location filename="../../source/core/sw_renderer_povray.cpp" line="300"/>
-        <source>Select LGEO Folder</source>
+        <source>Select LGEO Directory</source>
         <translation>Selecionar Pasta do LGEO</translation>
     </message>
     <message>
         <location filename="../../source/core/sw_renderer_povray.cpp" line="311"/>
-        <source>&apos;%1&apos; is not an LGEO part library. It has no lg_elements.lst and lg folder.</source>
+        <source>&apos;%1&apos; is not an LGEO part library. It has no lg_elements.lst and lg directory.</source>
         <translation>&apos;%1&apos; não é uma biblioteca de peças LGEO. Não tem lg_elements.lst nem a pasta lg.</translation>
     </message>
     <message>
@@ -31690,7 +31690,7 @@ Instale o POV-Ray 3.7 ou mais recente a partir de %1 e defina-o em Preferências
     </message>
     <message>
         <location filename="../../source/interface/dialogs/sw_dialog_render.ui"/>
-        <source>&lt;p&gt;&lt;b&gt;Choose Render Output&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Pick the folder, name and format of the rendered image in a file dialog. The path appears in the output field beside it.&lt;/p&gt;</source>
+        <source>&lt;p&gt;&lt;b&gt;Choose Render Output&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Pick the directory, name and format of the rendered image in a file dialog. The path appears in the output field beside it.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Escolher a Saída da Renderização&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Escolha a pasta, o nome e o formato da imagem renderizada numa caixa de diálogo de ficheiros. O caminho aparece no campo de saída ao lado.&lt;/p&gt;</translation>
     </message>
 </context>
@@ -32018,12 +32018,12 @@ Instale o POV-Ray 3.7 ou mais recente a partir de %1 e defina-o em Preferências
     </message>
     <message>
         <location filename="../../source/interface/widgets/sw_widget_terminal.cpp" line="237"/>
-        <source>Follow Model Folder</source>
+        <source>Follow Model Directory</source>
         <translation>Seguir a Pasta do Modelo</translation>
     </message>
     <message>
         <location filename="../../source/interface/widgets/sw_widget_terminal.cpp" line="244"/>
-        <source>Go to Model Folder</source>
+        <source>Go to Model Directory</source>
         <translation>Ir para a Pasta do Modelo</translation>
     </message>
 </context>

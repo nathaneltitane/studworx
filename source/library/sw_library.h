@@ -35,7 +35,7 @@ enum class swZipFileType
 	Count
 };
 
-enum class swLibraryFolderType
+enum class swLibraryDirectoryType
 {
 	Official,
 	Unofficial,
@@ -175,7 +175,7 @@ public:
 	swPartsList ResolveMovedParts(const swPartsList& PartsList);
 
 	// Returns a scoped identity reference.
-	swPartDataReference AcquirePartData(const char* PartName, Project* Project, bool CreateMissing, bool SearchProjectFolder);
+	swPartDataReference AcquirePartData(const char* PartName, Project* Project, bool CreateMissing, bool SearchProjectDirectory);
 
 	// Returns a scoped local model identity.
 	swPartDataReference AcquireModelPartData(const char* PartName, Project* Project, bool& Reused);
@@ -217,7 +217,7 @@ public:
 	void ClearPartDataLoadError(const swPartData* PartData);
 
 	// Returns a scoped texture reference.
-	swTextureReference AcquireTexture(const char* TextureName, Project* CurrentProject, bool SearchProjectFolder);
+	swTextureReference AcquireTexture(const char* TextureName, Project* CurrentProject, bool SearchProjectDirectory);
 	swTextureReference AcquireTexture(const char* TextureName, const std::vector<QString>& SearchDirectories, const std::map<QString, std::shared_ptr<const swEmbeddedData>>& EmbeddedData, swFileSource& Source);
 
 	// Reads a texture image file.
@@ -352,8 +352,8 @@ protected:
 
 	// Initializes descriptions from source files and compatible description caches.
 	void ReadArchiveDescriptions(const QString& OfficialFileName, const QString& UnofficialFileName);
-	void ReadDirectoryDescriptions(const QFileInfoList (&FileLists)[static_cast<int>(swLibraryFolderType::Count)], bool ShowProgress);
-	void ReadUnofficialArchiveDescriptions(const QFileInfoList (&FileLists)[static_cast<int>(swLibraryFolderType::Count)]);
+	void ReadDirectoryDescriptions(const QFileInfoList (&FileLists)[static_cast<int>(swLibraryDirectoryType::Count)], bool ShowProgress);
+	void ReadUnofficialArchiveDescriptions(const QFileInfoList (&FileLists)[static_cast<int>(swLibraryDirectoryType::Count)]);
 	void ReadArchivePartDescription(swPartData* PartData, swMemoryFile& PartFile);
 
 	enum class CacheType : quint32

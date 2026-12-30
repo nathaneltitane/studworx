@@ -131,7 +131,7 @@ QString Project::GetTitle() const
 	return mModels.size() == 1 ? tr("New Model.ldr") : tr("New Model.mpd");
 }
 
-QString Project::GetImageFileName(bool AllowCurrentFolder) const
+QString Project::GetImageFileName(bool AllowCurrentDirectory) const
 {
 	QString FileName = GetFileName();
 
@@ -143,7 +143,7 @@ QString Project::GetImageFileName(bool AllowCurrentFolder) const
 	}
 	else
 	{
-		if (AllowCurrentFolder)
+		if (AllowCurrentDirectory)
 			FileName = QLatin1String("image");
 		else
 		{

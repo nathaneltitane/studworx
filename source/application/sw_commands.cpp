@@ -80,7 +80,7 @@ const swCommand gCommands[] =
 		QT_TRANSLATE_NOOP("Action", "File.SaveAs"),
 		QT_TRANSLATE_NOOP("Menu", "Save &As..."),
 		QT_TRANSLATE_NOOP("Status", "Save the current model with a new name"),
-		QT_TRANSLATE_NOOP("WhatsThis", "<p><b>Save As</b></p><p>Save the current model under a new name or in a new folder. The extension is added when left out: .ldr for a single model, .mpd for a model with submodels or embedded data.</p>"),
+		QT_TRANSLATE_NOOP("WhatsThis", "<p><b>Save As</b></p><p>Save the current model under a new name or in a new directory. The extension is added when left out: .ldr for a single model, .mpd for a model with submodels or embedded data.</p>"),
 		"Alt+S"
 	},
 
@@ -134,7 +134,7 @@ const swCommand gCommands[] =
 		QT_TRANSLATE_NOOP("Action", "File.Export.HTML"),
 		QT_TRANSLATE_NOOP("Menu", "&HTML..."),
 		QT_TRANSLATE_NOOP("Status", "Create an HTML page for the current model"),
-		QT_TRANSLATE_NOOP("WhatsThis", "<p><b>HTML</b></p><p>Open the Instructions window to export the building instructions as styled HTML pages in a folder named after the model.</p>"),
+		QT_TRANSLATE_NOOP("WhatsThis", "<p><b>HTML</b></p><p>Open the Instructions window to export the building instructions as styled HTML pages in a directory named after the model.</p>"),
 		""
 	},
 
@@ -431,7 +431,7 @@ const swCommand gCommands[] =
 		QT_TRANSLATE_NOOP("Action", "Edit.ToggleShadowLibrary"),
 		QT_TRANSLATE_NOOP("Menu", "Part Connections"),
 		QT_TRANSLATE_NOOP("Status", "Toggle finding connected parts with the LDCad shadow library"),
-		QT_TRANSLATE_NOOP("WhatsThis", "<p><b>Part Connections</b></p><p>Use the connection shapes of the LDCad shadow library to find connected parts, for Select Connected Parts, joints and Explode. The shadow library folder is chosen in Preferences.</p>"),
+		QT_TRANSLATE_NOOP("WhatsThis", "<p><b>Part Connections</b></p><p>Use the connection shapes of the LDCad shadow library to find connected parts, for Select Connected Parts, joints and Explode. The shadow library directory is chosen in Preferences.</p>"),
 		"Ctrl+Alt+Shift+C"
 	},
 
@@ -2030,27 +2030,27 @@ const swCommand gCommands[] =
 	// SW_VIEW_TERMINAL_TOGGLE_FOLLOW_MODEL
 	{
 		QT_TRANSLATE_NOOP("Action", "View.Terminal.ToggleFollowModel"),
-		QT_TRANSLATE_NOOP("Menu", "Follow Model Folder"),
-		QT_TRANSLATE_NOOP("Status", "Toggle changing the terminal to the folder of each model that is opened"),
-		QT_TRANSLATE_NOOP("WhatsThis", "<p><b>Follow Model Folder</b></p><p>Move the terminal to the folder of each model you open.</p>"),
+		QT_TRANSLATE_NOOP("Menu", "Follow Model Directory"),
+		QT_TRANSLATE_NOOP("Status", "Toggle changing the terminal to the directory of each model that is opened"),
+		QT_TRANSLATE_NOOP("WhatsThis", "<p><b>Follow Model Directory</b></p><p>Move the terminal to the directory of each model you open.</p>"),
 		""
 	},
 
-	// SW_VIEW_TERMINAL_GO_TO_MODEL_FOLDER
+	// SW_VIEW_TERMINAL_GO_TO_MODEL_DIRECTORY
 	{
-		QT_TRANSLATE_NOOP("Action", "View.Terminal.GoToModelFolder"),
-		QT_TRANSLATE_NOOP("Menu", "Go to Model Folder"),
-		QT_TRANSLATE_NOOP("Status", "Change the terminal to the folder of the current model"),
-		QT_TRANSLATE_NOOP("WhatsThis", "<p><b>Go to Model Folder</b></p><p>Move the terminal to the folder of the current model.</p>"),
+		QT_TRANSLATE_NOOP("Action", "View.Terminal.GoToModelDirectory"),
+		QT_TRANSLATE_NOOP("Menu", "Go to Model Directory"),
+		QT_TRANSLATE_NOOP("Status", "Change the terminal to the directory of the current model"),
+		QT_TRANSLATE_NOOP("WhatsThis", "<p><b>Go to Model Directory</b></p><p>Move the terminal to the directory of the current model.</p>"),
 		""
 	},
 
-	// SW_VIEW_TERMINAL_OPEN_MODEL_FOLDER
+	// SW_VIEW_TERMINAL_OPEN_MODEL_DIRECTORY
 	{
-		QT_TRANSLATE_NOOP("Action", "View.Terminal.OpenModelFolder"),
-		QT_TRANSLATE_NOOP("Menu", "Open Model Folder"),
-		QT_TRANSLATE_NOOP("Status", "Open the model folder"),
-		QT_TRANSLATE_NOOP("WhatsThis", "<p><b>Open Model Folder</b></p><p>Open the folder of the current model in the file manager. The button is unavailable until the model is saved to a file.</p>"),
+		QT_TRANSLATE_NOOP("Action", "View.Terminal.OpenModelDirectory"),
+		QT_TRANSLATE_NOOP("Menu", "Open Model Directory"),
+		QT_TRANSLATE_NOOP("Status", "Open the model directory"),
+		QT_TRANSLATE_NOOP("WhatsThis", "<p><b>Open Model Directory</b></p><p>Open the directory of the current model in the file manager. The button is unavailable until the model is saved to a file.</p>"),
 		""
 	},
 

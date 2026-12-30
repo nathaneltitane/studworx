@@ -11,13 +11,13 @@ void swTests::FlattenReplacesNestedSubModels()
 	if (Binary.isEmpty())
 		QSKIP("SW_TEST_BINARY is not set");
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
-	QVERIFY(QDir(Folder.path()).mkpath("library/parts"));
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
+	QVERIFY(QDir(Directory.path()).mkpath("library/parts"));
 
-	const auto WriteFile = [&Folder](const QString& Name, const QByteArray& Text)
+	const auto WriteFile = [&Directory](const QString& Name, const QByteArray& Text)
 	{
-		QFile File(Folder.filePath(Name));
+		QFile File(Directory.filePath(Name));
 
 		if (!File.open(QIODevice::WriteOnly))
 			return false;
@@ -40,18 +40,18 @@ void swTests::FlattenReplacesNestedSubModels()
 		"0 NOFILE\r\n"));
 
 	QProcessEnvironment FlattenEnvironment = Environment;
-	FlattenEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath("config"));
-	FlattenEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-	FlattenEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+	FlattenEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath("config"));
+	FlattenEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+	FlattenEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 	FlattenEnvironment.insert("QT_QPA_PLATFORM", "offscreen");
 
-	const QString FlatName = Folder.filePath("flat.mpd");
-	const QString UndoName = Folder.filePath("undo.mpd");
+	const QString FlatName = Directory.filePath("flat.mpd");
+	const QString UndoName = Directory.filePath("undo.mpd");
 
 	QProcess Flatten;
 	Flatten.setProcessEnvironment(FlattenEnvironment);
 	Flatten.setProcessChannelMode(QProcess::MergedChannels);
-	Flatten.start(Binary, { "--library", Folder.filePath("library"), Folder.filePath("model.mpd"), "--flatten", FlatName, "--undo", UndoName });
+	Flatten.start(Binary, { "--library", Directory.filePath("library"), Directory.filePath("model.mpd"), "--flatten", FlatName, "--undo", UndoName });
 	QVERIFY2(Flatten.waitForFinished(120000), "the flattened model was not saved");
 	QVERIFY2(Flatten.exitCode() == 0, Flatten.readAll().constData());
 

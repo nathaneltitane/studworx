@@ -2,31 +2,31 @@
 #include "sw_renderer_blender.h"
 
 #define SW_BLENDER_RESOURCE_PATH ":/resources/blender"
-#define SW_BLENDER_DATA_FOLDER "Blender"
-#define SW_BLENDER_ADDON_FOLDER "addons"
-#define SW_BLENDER_CONFIGURATION_FOLDER "configuration"
+#define SW_BLENDER_DATA_DIRECTORY "Blender"
+#define SW_BLENDER_ADDON_DIRECTORY "addons"
+#define SW_BLENDER_CONFIGURATION_DIRECTORY "configuration"
 #define SW_BLENDER_TEST_MARKER "###TEST_BLENDER###"
 #define SW_BLENDER_RENDER_MODULE "io_scene_render_ldraw"
 #define SW_BLENDER_IMPORT_MODULE "io_scene_import_ldraw"
 #define SW_BLENDER_SETTINGS_FILE "render_preferences.ini"
-#define SW_BLENDER_IMPORT_SETTINGS_FILE SW_BLENDER_IMPORT_MODULE "/" SW_BLENDER_CONFIGURATION_FOLDER "/import_preferences.ini"
+#define SW_BLENDER_IMPORT_SETTINGS_FILE SW_BLENDER_IMPORT_MODULE "/" SW_BLENDER_CONFIGURATION_DIRECTORY "/import_preferences.ini"
 #define SW_BLENDER_SETTINGS_GROUP "ImportLDraw/"
 
 static const char* const swBlenderAddonModules[] = { SW_BLENDER_IMPORT_MODULE, SW_BLENDER_RENDER_MODULE };
 
 QString swGetBlenderDataPath()
 {
-	return QDir(QStandardPaths::writableLocation(QStandardPaths::AppLocalDataLocation)).filePath(QLatin1String(SW_BLENDER_DATA_FOLDER));
+	return QDir(QStandardPaths::writableLocation(QStandardPaths::AppLocalDataLocation)).filePath(QLatin1String(SW_BLENDER_DATA_DIRECTORY));
 }
 
 QString swGetBlenderAddonPath()
 {
-	return QDir(swGetBlenderDataPath()).filePath(QLatin1String(SW_BLENDER_ADDON_FOLDER));
+	return QDir(swGetBlenderDataPath()).filePath(QLatin1String(SW_BLENDER_ADDON_DIRECTORY));
 }
 
 QString swGetBlenderConfigurationPath()
 {
-	return QDir(swGetBlenderAddonPath()).filePath(QLatin1String(SW_BLENDER_RENDER_MODULE "/" SW_BLENDER_CONFIGURATION_FOLDER));
+	return QDir(swGetBlenderAddonPath()).filePath(QLatin1String(SW_BLENDER_RENDER_MODULE "/" SW_BLENDER_CONFIGURATION_DIRECTORY));
 }
 
 // use to find the settings file, seeded with the import defaults
@@ -54,7 +54,7 @@ bool swSetupBlenderAddon(QString& Error)
 {
 	const QDir ResourceDir(QLatin1String(SW_BLENDER_RESOURCE_PATH));
 	const QDir AddonDir(swGetBlenderAddonPath());
-	const QString ConfigurationFolder = QLatin1String("/" SW_BLENDER_CONFIGURATION_FOLDER "/");
+	const QString ConfigurationDirectory = QLatin1String("/" SW_BLENDER_CONFIGURATION_DIRECTORY "/");
 
 	QDirIterator Iterator(ResourceDir.path(), QDir::Files, QDirIterator::Subdirectories);
 
@@ -66,7 +66,7 @@ bool swSetupBlenderAddon(QString& Error)
 		QFile Target(TargetFile);
 
 		// configuration files hold the settings studworx and the add-ons write
-		if (Target.exists() && ResourceFile.contains(ConfigurationFolder))
+		if (Target.exists() && ResourceFile.contains(ConfigurationDirectory))
 			continue;
 
 		QFile Resource(ResourceFile);

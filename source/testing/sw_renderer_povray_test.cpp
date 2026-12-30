@@ -17,19 +17,19 @@ void swTests::POVRayRendersExport()
 	if (POVRay.isEmpty())
 		QSKIP("POV-Ray is not installed");
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
 
-	QFile Model(Folder.filePath("model.ldr"));
+	QFile Model(Directory.filePath("model.ldr"));
 	QVERIFY(Model.open(QIODevice::WriteOnly));
 	Model.write("0 Test\r\n1 4 0 0 0 1 0 0 0 1 0 0 0 1 3001.dat\r\n");
 	Model.close();
 
 	// A throwaway config keeps the user's settings out of the export.
 	QProcessEnvironment ExportEnvironment = Environment;
-	ExportEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath("config"));
-	ExportEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-	ExportEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+	ExportEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath("config"));
+	ExportEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+	ExportEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 	ExportEnvironment.insert("QT_QPA_PLATFORM", "offscreen");
 
 	QStringList ExportArguments;
@@ -37,7 +37,7 @@ void swTests::POVRayRendersExport()
 	if (!Library.isEmpty())
 		ExportArguments << "-l" << Library;
 
-	ExportArguments << Model.fileName() << "--export-povray" << Folder.filePath("model.pov");
+	ExportArguments << Model.fileName() << "--export-povray" << Directory.filePath("model.pov");
 
 	QProcess Export;
 	Export.setProcessEnvironment(ExportEnvironment);
@@ -45,15 +45,15 @@ void swTests::POVRayRendersExport()
 	Export.start(Binary, ExportArguments);
 	QVERIFY2(Export.waitForFinished(120000), "the export did not finish");
 	QVERIFY2(Export.exitCode() == 0, Export.readAll().constData());
-	QVERIFY(QFileInfo::exists(Folder.filePath("model.pov")));
+	QVERIFY(QFileInfo::exists(Directory.filePath("model.pov")));
 
 	QProcess Render;
-	Render.setWorkingDirectory(Folder.path());
+	Render.setWorkingDirectory(Directory.path());
 	Render.setProcessChannelMode(QProcess::MergedChannels);
 	Render.start(POVRay, { "-D", "+W64", "+H64", "+FN", "+Imodel.pov", "+Omodel.png" });
 	QVERIFY2(Render.waitForFinished(120000), "POV-Ray did not finish");
 	QVERIFY2(Render.exitCode() == 0, Render.readAll().right(600).constData());
 
-	const QImage Image(Folder.filePath("model.png"));
+	const QImage Image(Directory.filePath("model.png"));
 	QCOMPARE(Image.size(), QSize(64, 64));
 }

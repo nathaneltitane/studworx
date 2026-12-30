@@ -113,10 +113,10 @@ static QStringList swGetPOVRayCandidates()
 	Candidates.append(QLatin1String("/snap/bin/povray"));
 
 	// one flatpak launcher per application
-	const QStringList FlatpakFolders = { QDir::homePath() + QLatin1String("/.local/share/flatpak/exports/bin"), QLatin1String("/var/lib/flatpak/exports/bin") };
+	const QStringList FlatpakDirectories = { QDir::homePath() + QLatin1String("/.local/share/flatpak/exports/bin"), QLatin1String("/var/lib/flatpak/exports/bin") };
 
-	for (const QString& Folder : FlatpakFolders)
-		for (const QFileInfo& Launcher : QDir(Folder).entryInfoList(QDir::Files | QDir::Executable))
+	for (const QString& Directory : FlatpakDirectories)
+		for (const QFileInfo& Launcher : QDir(Directory).entryInfoList(QDir::Files | QDir::Executable))
 			if (Launcher.fileName().contains(QLatin1String("povray"), Qt::CaseInsensitive))
 				Candidates.append(Launcher.absoluteFilePath());
 #endif
@@ -151,18 +151,18 @@ swPOVRayProgram swFindPOVRay()
 	return Unsupported;
 }
 
-// use to find the include folder
+// use to find the include directory
 static QString swGetPOVRayIncludePath(const swPOVRayProgram& Program)
 {
-	const QString ProgramFolder = QFileInfo(Program.Path).absolutePath();
-	const QString VersionFolder = QString::fromLatin1("povray-%1.%2").arg(Program.VersionMajor).arg(Program.VersionMinor);
+	const QString ProgramDirectory = QFileInfo(Program.Path).absolutePath();
+	const QString VersionDirectory = QString::fromLatin1("povray-%1.%2").arg(Program.VersionMajor).arg(Program.VersionMinor);
 
 	const QStringList Candidates =
 	{
-		ProgramFolder + QLatin1String("/include"),
-		ProgramFolder + QLatin1String("/../share/") + VersionFolder + QLatin1String("/include"),
-		QLatin1String("/usr/share/") + VersionFolder + QLatin1String("/include"),
-		QLatin1String("/usr/local/share/") + VersionFolder + QLatin1String("/include")
+		ProgramDirectory + QLatin1String("/include"),
+		ProgramDirectory + QLatin1String("/../share/") + VersionDirectory + QLatin1String("/include"),
+		QLatin1String("/usr/share/") + VersionDirectory + QLatin1String("/include"),
+		QLatin1String("/usr/local/share/") + VersionDirectory + QLatin1String("/include")
 	};
 
 	for (const QString& Candidate : Candidates)
@@ -182,12 +182,12 @@ bool swPOVRayHasIncludeFiles(const swPOVRayProgram& Program)
 	if (Cached != Results.end())
 		return Cached->second;
 
-	QTemporaryDir Folder;
+	QTemporaryDir Directory;
 
-	if (!Folder.isValid())
+	if (!Directory.isValid())
 		return true;
 
-	const QString FileName = Folder.filePath(QLatin1String("includes.pov"));
+	const QString FileName = Directory.filePath(QLatin1String("includes.pov"));
 	QFile File(FileName);
 
 	if (!File.open(QIODevice::WriteOnly))
@@ -212,13 +212,13 @@ bool swPOVRayHasIncludeFiles(const swPOVRayProgram& Program)
 	return HasIncludeFiles;
 }
 
-// use to tell an lgeo folder
+// use to tell an lgeo directory
 bool swIsLGEOPath(const QString& Path)
 {
 	return !Path.isEmpty() && QFileInfo::exists(QDir(Path).filePath(QLatin1String("lg_elements.lst"))) && QFileInfo::exists(QDir(Path).filePath(QLatin1String("lg/lg_defs.inc")));
 }
 
-// use to name the lgeo folder
+// use to name the lgeo directory
 QString swGetDownloadLGEOPath()
 {
 	return QDir::cleanPath(QStandardPaths::writableLocation(QStandardPaths::AppLocalDataLocation) + QLatin1String("/lgeo"));
@@ -232,29 +232,29 @@ QString swFindLGEOPath()
 	if (swIsLGEOPath(Path))
 		return Path;
 
-	QStringList Folders;
+	QStringList Directories;
 	const QString LibraryPath = swGetProfileString(SW_PROFILE_PARTS_LIBRARY);
 
 	if (!LibraryPath.isEmpty())
-		Folders.append(QFileInfo(LibraryPath).absolutePath());
+		Directories.append(QFileInfo(LibraryPath).absolutePath());
 
 	const QString LDrawPath = swApplication::GetEnvironmentLibraryPath();
 
 	if (!LDrawPath.isEmpty())
-		Folders.append(QFileInfo(LDrawPath).absolutePath());
+		Directories.append(QFileInfo(LDrawPath).absolutePath());
 
-	Folders.append(QDir::homePath());
-	Folders.append(QDir::homePath() + QLatin1String("/.local/share"));
-	Folders.append(QStandardPaths::writableLocation(QStandardPaths::AppLocalDataLocation));
-	Folders.append(QLatin1String("/usr/local/share"));
-	Folders.append(QLatin1String("/usr/share"));
-	Folders.append(QLatin1String("/opt"));
+	Directories.append(QDir::homePath());
+	Directories.append(QDir::homePath() + QLatin1String("/.local/share"));
+	Directories.append(QStandardPaths::writableLocation(QStandardPaths::AppLocalDataLocation));
+	Directories.append(QLatin1String("/usr/local/share"));
+	Directories.append(QLatin1String("/usr/share"));
+	Directories.append(QLatin1String("/opt"));
 
-	for (const QString& Folder : Folders)
+	for (const QString& Directory : Directories)
 	{
 		for (const QString& Name : { QStringLiteral("lgeo"), QStringLiteral("LGEO") })
 		{
-			const QString Candidate = QDir::cleanPath(Folder + QLatin1Char('/') + Name);
+			const QString Candidate = QDir::cleanPath(Directory + QLatin1Char('/') + Name);
 
 			if (swIsLGEOPath(Candidate))
 			{
@@ -267,7 +267,7 @@ QString swFindLGEOPath()
 	return QString();
 }
 
-// use to download lgeo into a folder
+// use to download lgeo into a directory
 bool swDownloadLGEO(QWidget* Parent, const QString& Path)
 {
 	const QString Title = QCoreApplication::translate("swRenderDialog", "LGEO Library");
@@ -297,7 +297,7 @@ QString swSetupLGEO(QWidget* Parent)
 
 	for (;;)
 	{
-		const QString Path = QFileDialog::getExistingDirectory(Parent, QCoreApplication::translate("swRenderDialog", "Select LGEO Folder"), QDir::homePath());
+		const QString Path = QFileDialog::getExistingDirectory(Parent, QCoreApplication::translate("swRenderDialog", "Select LGEO Directory"), QDir::homePath());
 
 		if (Path.isEmpty())
 			break;
@@ -308,7 +308,7 @@ QString swSetupLGEO(QWidget* Parent)
 			return QDir::cleanPath(Path);
 		}
 
-		QMessageBox::warning(Parent, Title, QCoreApplication::translate("swRenderDialog", "'%1' is not an LGEO part library. It has no lg_elements.lst and lg folder.").arg(QDir::toNativeSeparators(Path)));
+		QMessageBox::warning(Parent, Title, QCoreApplication::translate("swRenderDialog", "'%1' is not an LGEO part library. It has no lg_elements.lst and lg directory.").arg(QDir::toNativeSeparators(Path)));
 	}
 
 	QMessageBox::warning(Parent, Title, QCoreApplication::translate("swRenderDialog", "No LGEO part library was downloaded or set, the render uses LDraw parts.\n\nDownload it from %1 and set it under Preferences › General › LGEO Library.").arg(QLatin1String(SW_LGEO_PROJECT_URL)));
@@ -410,12 +410,12 @@ QStringList swGetPOVRayArguments(const swPOVRayProgram& Program, swPOVRayRenderQ
 	{
 		const QString LGEOPath = swFindLGEOPath();
 
-		for (const QString& Folder : { QStringLiteral("lg"), QStringLiteral("ar"), QStringLiteral("stl") })
+		for (const QString& Directory : { QStringLiteral("lg"), QStringLiteral("ar"), QStringLiteral("stl") })
 		{
-			const QString FolderPath = QDir::cleanPath(LGEOPath + QLatin1Char('/') + Folder);
+			const QString DirectoryPath = QDir::cleanPath(LGEOPath + QLatin1Char('/') + Directory);
 
-			if (!LGEOPath.isEmpty() && QFileInfo::exists(FolderPath))
-				Arguments.append(QString("+L\"%1\"").arg(FolderPath));
+			if (!LGEOPath.isEmpty() && QFileInfo::exists(DirectoryPath))
+				Arguments.append(QString("+L\"%1\"").arg(DirectoryPath));
 		}
 	}
 

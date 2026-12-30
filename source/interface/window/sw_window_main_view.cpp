@@ -51,15 +51,15 @@ void swMainWindow::RestartIdleTimer()
 		mIdleTimer.stop();
 }
 
-// use to show the turntable, the models of the turntable folder or the open model from the active view side
+// use to show the turntable, the models of the turntable directory or the open model from the active view side
 void swMainWindow::StartTurntable()
 {
 	swModel* Model = GetCurrentTabModel();
 	swView* ActiveView = GetActiveView();
 	swVector3 Min, Max;
-	const bool FolderSet = !swGetPreferences().mTurntableFolder.isEmpty();
+	const bool Directorieset = !swGetPreferences().mTurntableDirectory.isEmpty();
 
-	if (mTurntable->IsActive() || (!FolderSet && (!Model || !ActiveView || !Model->GetVisiblePartsBoundingBox(Min, Max))) || QApplication::activeModalWidget() || QApplication::activePopupWidget() || QApplication::mouseButtons() != Qt::NoButton)
+	if (mTurntable->IsActive() || (!Directorieset && (!Model || !ActiveView || !Model->GetVisiblePartsBoundingBox(Min, Max))) || QApplication::activeModalWidget() || QApplication::activePopupWidget() || QApplication::mouseButtons() != Qt::NoButton)
 	{
 		RestartIdleTimer();
 		return;

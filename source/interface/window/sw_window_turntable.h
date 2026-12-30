@@ -16,7 +16,7 @@ class swCamera;
 class swViewWidget;
 class swPreferences;
 
-// Shows models turning full screen, the open model after idle time in the main window or the models of a folder on its own.
+// Shows models turning full screen, the open model after idle time in the main window or the models of a directory on its own.
 class swTurntable : public QObject
 {
 	Q_OBJECT

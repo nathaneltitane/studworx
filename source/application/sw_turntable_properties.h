@@ -13,7 +13,7 @@ enum class swTurntableProperty
 	IdleDuration,
 	TurnTime,
 	Axis,
-	Folders,
+	Directories,
 	Order,
 	Change,
 	Screens,

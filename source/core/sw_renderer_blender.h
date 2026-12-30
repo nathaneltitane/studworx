@@ -1,17 +1,17 @@
 #pragma once
 
-// The bundled LDraw import and render add-ons Blender loads from the data folder.
+// The bundled LDraw import and render add-ons Blender loads from the data directory.
 QString swGetBlenderDataPath();
 QString swGetBlenderAddonPath();
 
-// The render add-on configuration folder holding the settings StudWorx writes.
+// The render add-on configuration directory holding the settings StudWorx writes.
 QString swGetBlenderConfigurationPath();
 
 // Reads and writes the import settings the render add-on loads, keys as the add-on names them.
 QString swGetBlenderSetting(const QString& Key);
 void swSetBlenderSetting(const QString& Key, const QString& Value);
 
-// Copies the bundled add-ons into the data folder, keeping the config files already there.
+// Copies the bundled add-ons into the data directory, keeping the config files already there.
 bool swSetupBlenderAddon(QString& Error);
 
 // Runs Blender to read its version, empty with an error when it is not a working Blender.

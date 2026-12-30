@@ -20,9 +20,9 @@ swTerminalWidget::swTerminalWidget(QWidget* Parent)
 	swAddPanelRowStretch(OptionsRow);
 	mLayout->addWidget(OptionsRow);
 
-	QAction* OpenFolderAction = gMainWindow->mActions[SW_VIEW_TERMINAL_OPEN_MODEL_FOLDER];
-	QToolButton* OpenFolderButton = swAddPanelActionButton(OptionsRow, OpenFolderAction);
-	OpenFolderButton->setWhatsThis(OpenFolderAction->whatsThis());
+	QAction* OpenDirectoryAction = gMainWindow->mActions[SW_VIEW_TERMINAL_OPEN_MODEL_DIRECTORY];
+	QToolButton* OpenDirectoryButton = swAddPanelActionButton(OptionsRow, OpenDirectoryAction);
+	OpenDirectoryButton->setWhatsThis(OpenDirectoryAction->whatsThis());
 
 	QMenu* OptionsMenu = new QMenu(OptionsRow);
 	swAddPanelOptionsButton(OptionsRow, OptionsMenu, tr("Configure the terminal."), tr("Terminal Options"));
@@ -234,16 +234,16 @@ void swTerminalWidget::OptionsMenuAboutToShow()
 	QMenu* Menu = qobject_cast<QMenu*>(sender());
 	Menu->clear();
 
-	QAction* FollowModel = Menu->addAction(tr("Follow Model Folder"), this, []()
+	QAction* FollowModel = Menu->addAction(tr("Follow Model Directory"), this, []()
 	{
 		gMainWindow->HandleCommand(SW_VIEW_TERMINAL_TOGGLE_FOLLOW_MODEL);
 	});
 	FollowModel->setCheckable(true);
 	FollowModel->setChecked(swGetPreferences().mTerminalFollowModel);
 
-	Menu->addAction(tr("Go to Model Folder"), this, []()
+	Menu->addAction(tr("Go to Model Directory"), this, []()
 	{
-		gMainWindow->HandleCommand(SW_VIEW_TERMINAL_GO_TO_MODEL_FOLDER);
+		gMainWindow->HandleCommand(SW_VIEW_TERMINAL_GO_TO_MODEL_DIRECTORY);
 	});
 }
 

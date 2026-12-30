@@ -361,7 +361,7 @@ swPreferencesDialog::swPreferencesDialog(QWidget* Parent, swPreferencesDialogOpt
 	connect(ui->povrayExecutableBrowse, &QPushButton::clicked, this, &swPreferencesDialog::PovrayExecutableBrowseClicked);
 	connect(ui->lgeoPathBrowse, &QPushButton::clicked, this, &swPreferencesDialog::LgeoPathBrowseClicked);
 	connect(ui->DefaultTemplateBrowseButton, &QToolButton::clicked, this, &swPreferencesDialog::DefaultTemplateBrowseClicked);
-	connect(ui->TurntableFolderBrowseButton, &QToolButton::clicked, this, &swPreferencesDialog::TurntableFolderBrowseClicked);
+	connect(ui->TurntableDirectoryBrowseButton, &QToolButton::clicked, this, &swPreferencesDialog::TurntableDirectoryBrowseClicked);
 	connect(ui->RebrickableApiKeyButton, &QToolButton::clicked, this, &swPreferencesDialog::RebrickableApiKeyButtonClicked);
 
 	// path fields end where the update buttons begin
@@ -657,7 +657,7 @@ swPreferencesDialog::swPreferencesDialog(QWidget* Parent, swPreferencesDialogOpt
 	ui->CutawaySizeSpinBox->setValue(mOptions->Preferences.mCutawaySize);
 	UpdateStudSuffix(ui->CutawaySizeSpinBox);
 	ui->CutawayEdgesCheckBox->setChecked(mOptions->Preferences.mCutawayEdges);
-	ui->TurntableFolderEdit->setText(QDir::toNativeSeparators(mOptions->Preferences.mTurntableFolder));
+	ui->TurntableDirectoryEdit->setText(QDir::toNativeSeparators(mOptions->Preferences.mTurntableDirectory));
 
 	// turntable rows take their choices, ranges and units from the turntable settings
 
@@ -1071,7 +1071,7 @@ void swPreferencesDialog::accept()
 	mOptions->Preferences.mProjectionScope = static_cast<swProjectionScope>(ui->ProjectionScopeCombo->currentIndex());
 	mOptions->Preferences.mCutawaySize = ui->CutawaySizeSpinBox->value();
 	mOptions->Preferences.mCutawayEdges = ui->CutawayEdgesCheckBox->isChecked();
-	mOptions->Preferences.mTurntableFolder = QDir::fromNativeSeparators(ui->TurntableFolderEdit->text().trimmed());
+	mOptions->Preferences.mTurntableDirectory = QDir::fromNativeSeparators(ui->TurntableDirectoryEdit->text().trimmed());
 
 	for (const auto& [Property, Control] : GetTurntableControls())
 	{
@@ -1137,7 +1137,7 @@ void swPreferencesDialog::PartsLibraryBrowseClicked()
 	if (Result.isEmpty())
 		return;
 
-	// ldconfig stands for its folder
+	// ldconfig stands for its directory
 	const QFileInfo ResultInfo(Result);
 
 	if (ResultInfo.fileName().compare(QLatin1String("ldconfig.ldr"), Qt::CaseInsensitive) == 0)
@@ -1156,7 +1156,7 @@ void swPreferencesDialog::UnofficialLibraryBrowseButtonClicked()
 
 void swPreferencesDialog::ShadowLibraryBrowseButtonClicked()
 {
-	QString Result = QFileDialog::getExistingDirectory(this, tr("Select Part Connections Folder"), ui->ShadowLibraryEdit->text());
+	QString Result = QFileDialog::getExistingDirectory(this, tr("Select Part Connections Directory"), ui->ShadowLibraryEdit->text());
 
 	if (!Result.isEmpty())
 		ui->ShadowLibraryEdit->setText(QDir::toNativeSeparators(Result));
@@ -1173,7 +1173,7 @@ void swPreferencesDialog::ShadowLibraryDownloadButtonClicked()
 	if (!Data)
 		return;
 
-	if (Data->isEmpty() || !swExtractArchive(*Data, QDir::cleanPath(Path), [](const QString& Folder) { return QFileInfo(Folder + QLatin1String("/parts")).isDir(); }))
+	if (Data->isEmpty() || !swExtractArchive(*Data, QDir::cleanPath(Path), [](const QString& Directory) { return QFileInfo(Directory + QLatin1String("/parts")).isDir(); }))
 	{
 		QMessageBox::warning(this, Title, tr("Could not download the LDCad shadow library from %1.").arg(Url));
 		return;
@@ -1314,9 +1314,9 @@ QString swPreferencesDialog::GetMinifigureBuilderSettingsStartPath() const
 
 	const QString LibraryPath = ui->partsLibrary->text().trimmed();
 	const QFileInfo LibraryInfo(LibraryPath);
-	const QString LibraryFolder = LibraryInfo.isFile() ? LibraryInfo.absolutePath() : LibraryPath;
+	const QString LibraryDirectory = LibraryInfo.isFile() ? LibraryInfo.absolutePath() : LibraryPath;
 
-	return QDir(LibraryFolder).absoluteFilePath(swGetMinifigureConfigurationName());
+	return QDir(LibraryDirectory).absoluteFilePath(swGetMinifigureConfigurationName());
 }
 
 void swPreferencesDialog::MinifigureBuilderSettingsBrowseButtonClicked()
@@ -1419,7 +1419,7 @@ void swPreferencesDialog::BlenderExecutableBrowseClicked()
 
 void swPreferencesDialog::LgeoPathBrowseClicked()
 {
-	QString Result = QFileDialog::getExistingDirectory(this, tr("Select LGEO Folder"), ui->lgeoPath->text());
+	QString Result = QFileDialog::getExistingDirectory(this, tr("Select LGEO Directory"), ui->lgeoPath->text());
 
 	if (!Result.isEmpty())
 		ui->lgeoPath->setText(QDir::toNativeSeparators(Result));
@@ -1433,7 +1433,7 @@ std::vector<std::pair<swTurntableProperty, QWidget*>> swPreferencesDialog::GetTu
 		{ swTurntableProperty::IdleDuration, ui->TurntableIdleDurationSpinBox },
 		{ swTurntableProperty::TurnTime, ui->TurntableTurnTimeSpinBox },
 		{ swTurntableProperty::Axis, ui->TurntableAxisCombo },
-		{ swTurntableProperty::Folders, ui->TurntableFoldersCombo },
+		{ swTurntableProperty::Directories, ui->TurntableDirectoriesCombo },
 		{ swTurntableProperty::Order, ui->TurntableOrderCombo },
 		{ swTurntableProperty::Change, ui->TurntableChangeSpinBox },
 		{ swTurntableProperty::Screens, ui->TurntableScreensCombo },
@@ -1442,12 +1442,12 @@ std::vector<std::pair<swTurntableProperty, QWidget*>> swPreferencesDialog::GetTu
 	};
 }
 
-void swPreferencesDialog::TurntableFolderBrowseClicked()
+void swPreferencesDialog::TurntableDirectoryBrowseClicked()
 {
-	const QString Result = QFileDialog::getExistingDirectory(this, tr("Select Turntable Folder"), ui->TurntableFolderEdit->text());
+	const QString Result = QFileDialog::getExistingDirectory(this, tr("Select Turntable Directory"), ui->TurntableDirectoryEdit->text());
 
 	if (!Result.isEmpty())
-		ui->TurntableFolderEdit->setText(QDir::toNativeSeparators(Result));
+		ui->TurntableDirectoryEdit->setText(QDir::toNativeSeparators(Result));
 }
 
 void swPreferencesDialog::DefaultTemplateBrowseClicked()

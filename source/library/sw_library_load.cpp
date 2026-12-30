@@ -463,9 +463,9 @@ swResult<std::unique_ptr<swFile>> swPartsLibrary::OpenPartDataFile(const char* P
 
 			const QString Prefix = Type == swZipFileType::Official ? QStringLiteral("ldraw/") : QString();
 
-			for (const QString& Folder : { QStringLiteral("parts/"), QStringLiteral("p/") })
+			for (const QString& Directory : { QStringLiteral("parts/"), QStringLiteral("p/") })
 			{
-				const QByteArray FileName = (Prefix + Folder + QString::fromLatin1(PartName)).toLatin1();
+				const QByteArray FileName = (Prefix + Directory + QString::fromLatin1(PartName)).toLatin1();
 				const std::optional<quint32> FileIndex = Archive->FindFileIndex(FileName.constData());
 
 				if (!FileIndex)
@@ -487,22 +487,22 @@ swResult<std::unique_ptr<swFile>> swPartsLibrary::OpenPartDataFile(const char* P
 		return OpenArchiveFile();
 
 	const QString Name = QString::fromLatin1(FileInfo ? FileInfo->FileName.c_str() : PartName);
-	std::vector<QString> Folders(1, QStringLiteral("parts/"));
+	std::vector<QString> Directories(1, QStringLiteral("parts/"));
 
 	if (!FileInfo)
-		Folders.emplace_back(QStringLiteral("p/"));
+		Directories.emplace_back(QStringLiteral("p/"));
 
 	if (mHasUnofficial)
 	{
-		Folders.emplace_back(QStringLiteral("unofficial/parts/"));
+		Directories.emplace_back(QStringLiteral("unofficial/parts/"));
 
 		if (!FileInfo)
-			Folders.emplace_back(QStringLiteral("unofficial/p/"));
+			Directories.emplace_back(QStringLiteral("unofficial/p/"));
 	}
 
-	for (const QString& Folder : Folders)
+	for (const QString& Directory : Directories)
 	{
-		const QString FileName = Folder + Name;
+		const QString FileName = Directory + Name;
 		swFileSource Source;
 		Source.FilePath = mLibraryDir.absoluteFilePath(FileName);
 
@@ -520,7 +520,7 @@ swResult<std::unique_ptr<swFile>> swPartsLibrary::OpenPartDataFile(const char* P
 #endif
 	}
 
-	// folders fall back to the unofficial archive
+	// directories fall back to the unofficial archive
 	if (!FileInfo)
 		return OpenArchiveFile();
 

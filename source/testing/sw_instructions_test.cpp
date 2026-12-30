@@ -54,16 +54,16 @@ void swTests::InstructionsPartCountsRoundTrip()
 	if (Binary.isEmpty())
 		QSKIP("SW_TEST_BINARY is not set");
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
-	QVERIFY(QDir(Folder.path()).mkpath("library/parts"));
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
+	QVERIFY(QDir(Directory.path()).mkpath("library/parts"));
 
-	QFile Part(Folder.filePath("library/parts/3001.dat"));
+	QFile Part(Directory.filePath("library/parts/3001.dat"));
 	QVERIFY(Part.open(QIODevice::WriteOnly));
 	Part.write("0 Brick  2 x  4\r\n0 Name: 3001.dat\r\n4 16 -40 0 -20 40 0 -20 40 0 20 -40 0 20\r\n");
 	Part.close();
 
-	QFile Model(Folder.filePath("model.mpd"));
+	QFile Model(Directory.filePath("model.mpd"));
 	QVERIFY(Model.open(QIODevice::WriteOnly));
 	Model.write("0 FILE main.ldr\r\n0 main\r\n"
 		"0 !SW PROPERTY INSTRUCTION COVER FRONT SHOW_PIECES TRUE\r\n"
@@ -87,18 +87,18 @@ void swTests::InstructionsPartCountsRoundTrip()
 	Model.close();
 
 	QProcessEnvironment SaveEnvironment = Environment;
-	SaveEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath("config"));
-	SaveEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-	SaveEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+	SaveEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath("config"));
+	SaveEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+	SaveEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 	SaveEnvironment.insert("QT_QPA_PLATFORM", "offscreen");
 
 	QProcess Save;
 	Save.setProcessEnvironment(SaveEnvironment);
 	Save.setProcessChannelMode(QProcess::MergedChannels);
-	Save.start(Binary, { "--library", Folder.filePath("library"), Model.fileName(), "--flatten", Folder.filePath("saved.mpd") });
+	Save.start(Binary, { "--library", Directory.filePath("library"), Model.fileName(), "--flatten", Directory.filePath("saved.mpd") });
 	QVERIFY(Save.waitForFinished(120000));
 
-	QFile Saved(Folder.filePath("saved.mpd"));
+	QFile Saved(Directory.filePath("saved.mpd"));
 	QVERIFY(Saved.open(QIODevice::ReadOnly));
 
 	const QStringList Lines = QString::fromUtf8(Saved.readAll()).split("\r\n").filter("INSTRUCTION");
@@ -126,16 +126,16 @@ void swTests::InstructionsBillOfMaterialsCopiesSteps()
 	if (Binary.isEmpty())
 		QSKIP("SW_TEST_BINARY is not set");
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
-	QVERIFY(QDir(Folder.path()).mkpath("library/parts"));
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
+	QVERIFY(QDir(Directory.path()).mkpath("library/parts"));
 
-	QFile Part(Folder.filePath("library/parts/3001.dat"));
+	QFile Part(Directory.filePath("library/parts/3001.dat"));
 	QVERIFY(Part.open(QIODevice::WriteOnly));
 	Part.write("0 Brick  2 x  4\r\n0 Name: 3001.dat\r\n4 16 -40 0 -20 40 0 -20 40 0 20 -40 0 20\r\n");
 	Part.close();
 
-	QFile Model(Folder.filePath("model.ldr"));
+	QFile Model(Directory.filePath("model.ldr"));
 	QVERIFY(Model.open(QIODevice::WriteOnly));
 	Model.write("0 main\r\n"
 		"0 !SW PROPERTY INSTRUCTION STEP PARTS_LIST_QUANTITY_PADDING 3\r\n"
@@ -146,18 +146,18 @@ void swTests::InstructionsBillOfMaterialsCopiesSteps()
 	Model.close();
 
 	QProcessEnvironment SaveEnvironment = Environment;
-	SaveEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath("config"));
-	SaveEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-	SaveEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+	SaveEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath("config"));
+	SaveEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+	SaveEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 	SaveEnvironment.insert("QT_QPA_PLATFORM", "offscreen");
 
 	QProcess Save;
 	Save.setProcessEnvironment(SaveEnvironment);
 	Save.setProcessChannelMode(QProcess::MergedChannels);
-	Save.start(Binary, { "--library", Folder.filePath("library"), Model.fileName(), "--resave", Folder.filePath("saved.ldr") });
+	Save.start(Binary, { "--library", Directory.filePath("library"), Model.fileName(), "--resave", Directory.filePath("saved.ldr") });
 	QVERIFY(Save.waitForFinished(120000));
 
-	QFile Saved(Folder.filePath("saved.ldr"));
+	QFile Saved(Directory.filePath("saved.ldr"));
 	QVERIFY2(Saved.open(QIODevice::ReadOnly), Save.readAll().constData());
 
 	const QStringList Lines = QString::fromUtf8(Saved.readAll()).split("\r\n").filter("INSTRUCTION");
@@ -181,26 +181,26 @@ void swTests::InstructionsLayoutIsAlwaysWritten()
 	if (Binary.isEmpty())
 		QSKIP("SW_TEST_BINARY is not set");
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
-	QVERIFY(QDir(Folder.path()).mkpath("library/parts"));
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
+	QVERIFY(QDir(Directory.path()).mkpath("library/parts"));
 
-	QFile Part(Folder.filePath("library/parts/3001.dat"));
+	QFile Part(Directory.filePath("library/parts/3001.dat"));
 	QVERIFY(Part.open(QIODevice::WriteOnly));
 	Part.write("0 Brick  2 x  4\r\n0 Name: 3001.dat\r\n4 16 -40 0 -20 40 0 -20 40 0 20 -40 0 20\r\n");
 	Part.close();
 
 	QProcessEnvironment SaveEnvironment = Environment;
-	SaveEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath("config"));
-	SaveEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-	SaveEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+	SaveEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath("config"));
+	SaveEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+	SaveEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 	SaveEnvironment.insert("QT_QPA_PLATFORM", "offscreen");
 
 	// saved instruction lines of a model
 
 	const auto SaveText = [&](const QString& Name, const QByteArray& Text)
 	{
-		QFile Model(Folder.filePath(Name + ".ldr"));
+		QFile Model(Directory.filePath(Name + ".ldr"));
 		Model.open(QIODevice::WriteOnly);
 		Model.write(Text);
 		Model.close();
@@ -208,10 +208,10 @@ void swTests::InstructionsLayoutIsAlwaysWritten()
 		QProcess Save;
 		Save.setProcessEnvironment(SaveEnvironment);
 		Save.setProcessChannelMode(QProcess::MergedChannels);
-		Save.start(Binary, { "--library", Folder.filePath("library"), Model.fileName(), "--resave", Folder.filePath(Name + "saved.ldr") });
+		Save.start(Binary, { "--library", Directory.filePath("library"), Model.fileName(), "--resave", Directory.filePath(Name + "saved.ldr") });
 		Save.waitForFinished(120000);
 
-		QFile Saved(Folder.filePath(Name + "saved.ldr"));
+		QFile Saved(Directory.filePath(Name + "saved.ldr"));
 
 		return Saved.open(QIODevice::ReadOnly) ? Saved.readAll() : QByteArray();
 	};
@@ -284,11 +284,11 @@ void swTests::InstructionsPointersRoundTrip()
 	if (Binary.isEmpty())
 		QSKIP("SW_TEST_BINARY is not set");
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
-	QVERIFY(QDir(Folder.path()).mkpath("library/parts"));
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
+	QVERIFY(QDir(Directory.path()).mkpath("library/parts"));
 
-	QFile Part(Folder.filePath("library/parts/3001.dat"));
+	QFile Part(Directory.filePath("library/parts/3001.dat"));
 	QVERIFY(Part.open(QIODevice::WriteOnly));
 	Part.write("0 Brick  2 x  4\r\n0 Name: 3001.dat\r\n4 16 -40 0 -20 40 0 -20 40 0 20 -40 0 20\r\n");
 	Part.close();
@@ -301,7 +301,7 @@ void swTests::InstructionsPointersRoundTrip()
 		"0 !SW POINTER INSTRUCTION 3 PAGE STEPS \"main.ldr\" 1 0 SOURCE STEP_NUMBER \"main.ldr\" 1 ANCHOR 1 STYLE U_SHAPE TIP ARROW TARGET POINT NONE - 0 PART -1 POSITION 140 20 REACH 42.5"
 	};
 
-	QFile Model(Folder.filePath("model.mpd"));
+	QFile Model(Directory.filePath("model.mpd"));
 	QVERIFY(Model.open(QIODevice::WriteOnly));
 	Model.write("0 FILE main.ldr\r\n0 main\r\n");
 	Model.write((Pointers.join("\r\n") + "\r\n").toUtf8());
@@ -309,18 +309,18 @@ void swTests::InstructionsPointersRoundTrip()
 	Model.close();
 
 	QProcessEnvironment SaveEnvironment = Environment;
-	SaveEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath("config"));
-	SaveEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-	SaveEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+	SaveEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath("config"));
+	SaveEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+	SaveEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 	SaveEnvironment.insert("QT_QPA_PLATFORM", "offscreen");
 
 	QProcess Save;
 	Save.setProcessEnvironment(SaveEnvironment);
 	Save.setProcessChannelMode(QProcess::MergedChannels);
-	Save.start(Binary, { "--library", Folder.filePath("library"), Model.fileName(), "--flatten", Folder.filePath("saved.mpd") });
+	Save.start(Binary, { "--library", Directory.filePath("library"), Model.fileName(), "--flatten", Directory.filePath("saved.mpd") });
 	QVERIFY(Save.waitForFinished(120000));
 
-	QFile Saved(Folder.filePath("saved.mpd"));
+	QFile Saved(Directory.filePath("saved.mpd"));
 	QVERIFY(Saved.open(QIODevice::ReadOnly));
 
 	const QStringList Lines = QString::fromUtf8(Saved.readAll()).split("\r\n").filter("INSTRUCTION");
@@ -341,11 +341,11 @@ void swTests::InstructionsPublicationUrlRoundTrip()
 	const QString FileSource = ReadInstructionsSource(QStringLiteral("source/transput/sw_instructions_file.cpp"));
 	QVERIFY(FileSource.contains(QStringLiteral("([A-Z_]+)\\\\s+INSTRUCTION")));
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
-	QVERIFY(QDir(Folder.path()).mkpath("library/parts"));
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
+	QVERIFY(QDir(Directory.path()).mkpath("library/parts"));
 
-	QFile Part(Folder.filePath("library/parts/3001.dat"));
+	QFile Part(Directory.filePath("library/parts/3001.dat"));
 	QVERIFY(Part.open(QIODevice::WriteOnly));
 	Part.write("0 Brick  2 x  4\r\n0 Name: 3001.dat\r\n4 16 -40 0 -20 40 0 -20 40 0 20 -40 0 20\r\n");
 	Part.close();
@@ -361,7 +361,7 @@ void swTests::InstructionsPublicationUrlRoundTrip()
 			Properties << QString("0 !SW PROPERTY INSTRUCTION COVER %1 SHOW_%2 %3").arg(Cover, Name, Default ? "FALSE" : "TRUE") << QString("0 !SW PROPERTY INSTRUCTION COVER %1 %2_TEXT %1 // %2").arg(Cover, Name);
 		}
 
-	QFile Model(Folder.filePath("model.mpd"));
+	QFile Model(Directory.filePath("model.mpd"));
 	QVERIFY(Model.open(QIODevice::WriteOnly));
 	Model.write("0 FILE main.ldr\r\n0 main\r\n");
 	Model.write((Properties.join("\r\n") + "\r\n").toUtf8());
@@ -369,18 +369,18 @@ void swTests::InstructionsPublicationUrlRoundTrip()
 	Model.close();
 
 	QProcessEnvironment SaveEnvironment = Environment;
-	SaveEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath("config"));
-	SaveEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-	SaveEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+	SaveEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath("config"));
+	SaveEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+	SaveEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 	SaveEnvironment.insert("QT_QPA_PLATFORM", "offscreen");
 
 	QProcess Save;
 	Save.setProcessEnvironment(SaveEnvironment);
 	Save.setProcessChannelMode(QProcess::MergedChannels);
-	Save.start(Binary, { "--library", Folder.filePath("library"), Model.fileName(), "--flatten", Folder.filePath("saved.mpd") });
+	Save.start(Binary, { "--library", Directory.filePath("library"), Model.fileName(), "--flatten", Directory.filePath("saved.mpd") });
 	QVERIFY(Save.waitForFinished(120000));
 
-	QFile Saved(Folder.filePath("saved.mpd"));
+	QFile Saved(Directory.filePath("saved.mpd"));
 	QVERIFY(Saved.open(QIODevice::ReadOnly));
 
 	const QStringList Lines = QString::fromUtf8(Saved.readAll()).split("\r\n").filter("INSTRUCTION");
@@ -398,8 +398,8 @@ void swTests::ModelPublicationRoundTrip()
 	if (Binary.isEmpty())
 		QSKIP("SW_TEST_BINARY is not set");
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
 
 	const QStringList Lines =
 	{
@@ -413,7 +413,7 @@ void swTests::ModelPublicationRoundTrip()
 		"0 !SW NOTICE MODEL Sample Notice"
 	};
 
-	QFile Model(Folder.filePath("model.ldr"));
+	QFile Model(Directory.filePath("model.ldr"));
 	QVERIFY(Model.open(QIODevice::WriteOnly));
 	Model.write("0 Test\r\n0 Name: model.ldr\r\n0 Author: Sample Author\r\n");
 	Model.write((Lines.join("\r\n") + "\r\n").toUtf8());
@@ -421,18 +421,18 @@ void swTests::ModelPublicationRoundTrip()
 	Model.close();
 
 	QProcessEnvironment SaveEnvironment = Environment;
-	SaveEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath("config"));
-	SaveEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-	SaveEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+	SaveEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath("config"));
+	SaveEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+	SaveEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 	SaveEnvironment.insert("QT_QPA_PLATFORM", "offscreen");
 
 	QProcess Save;
 	Save.setProcessEnvironment(SaveEnvironment);
 	Save.setProcessChannelMode(QProcess::MergedChannels);
-	Save.start(Binary, { Model.fileName(), "--flatten", Folder.filePath("saved.mpd") });
+	Save.start(Binary, { Model.fileName(), "--flatten", Directory.filePath("saved.mpd") });
 	QVERIFY(Save.waitForFinished(120000));
 
-	QFile Saved(Folder.filePath("saved.mpd"));
+	QFile Saved(Directory.filePath("saved.mpd"));
 	QVERIFY(Saved.open(QIODevice::ReadOnly));
 
 	const QStringList SavedLines = QString::fromUtf8(Saved.readAll()).split("\r\n");
@@ -463,10 +463,10 @@ void swTests::InstructionsTemplateKeepsNotices()
 	QVERIFY(FileSource.contains(QStringLiteral("PageType == swInstructionsPageType::Cover ? swInstructionsImagePages::Front : swInstructionsImagePages::Back")));
 	QVERIFY(FileSource.contains(QStringLiteral("([A-Z_]+)\\\\s+INSTRUCTION")));
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
-	QVERIFY(QDir(Folder.path()).mkpath("config/StudWorx"));
-	QVERIFY(QDir(Folder.path()).mkpath("plain/StudWorx"));
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
+	QVERIFY(QDir(Directory.path()).mkpath("config/StudWorx"));
+	QVERIFY(QDir(Directory.path()).mkpath("plain/StudWorx"));
 
 	const QStringList Notices =
 	{
@@ -475,7 +475,7 @@ void swTests::InstructionsTemplateKeepsNotices()
 		"0 !SW NOTICE INSTRUCTION 3 SHOW FOOTER POSITION 10 5 TEXT FOOTER NOTICE"
 	};
 
-	QFile Template(Folder.filePath("template.ldr"));
+	QFile Template(Directory.filePath("template.ldr"));
 	QVERIFY(Template.open(QIODevice::WriteOnly));
 	Template.write("0 Instructions Template\n0 Name: template.ldr\n");
 	Template.write("0\n0 // PUBLICATION VARIABLES - FILLED FROM EACH MODEL'S PROPERTIES:\n0\n0 // %title      MODEL TITLE\n0\n");
@@ -486,25 +486,25 @@ void swTests::InstructionsTemplateKeepsNotices()
 	Template.write("0 !SW OFFSET INSTRUCTION COVER_FRONT_COMMENTS - 0 40 -30\n0 !SW OFFSET INSTRUCTION COVER_FRONT_PRODUCT_ID \"other.ldr\" 0 -20.5 10\n");
 	Template.close();
 
-	QFile Settings(Folder.filePath("config/StudWorx/StudWorx.conf"));
+	QFile Settings(Directory.filePath("config/StudWorx/StudWorx.conf"));
 	QVERIFY(Settings.open(QIODevice::WriteOnly));
 	Settings.write(QString("[Defaults]\nTemplate=%1\n").arg(Template.fileName()).toUtf8());
 	Settings.close();
 
-	QFile Model(Folder.filePath("brick.ldr"));
+	QFile Model(Directory.filePath("brick.ldr"));
 	QVERIFY(Model.open(QIODevice::WriteOnly));
 	Model.write("0 Test\r\n0 !SW PAGE_SETUP INSTRUCTION 480 240 16 16 16 16 UNITS 0 0\r\n0 !SW PROPERTY INSTRUCTION COVER SHOW_BACK TRUE\r\n1 4 0 0 0 1 0 0 0 1 0 0 0 1 3001.dat\r\n");
 	Model.close();
 
-	QStringList ConfigFolders = { "config", "plain" };
+	QStringList ConfigDirectories = { "config", "plain" };
 	QImage Pages[2][2];
 
 	for (int Run = 0; Run < 2; Run++)
 	{
 		QProcessEnvironment RunEnvironment = Environment;
-		RunEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath(ConfigFolders[Run]));
-		RunEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-		RunEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+		RunEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath(ConfigDirectories[Run]));
+		RunEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+		RunEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 
 		if (Environment.value("SW_TEST_NATIVE_DISPLAY") != QLatin1String("1"))
 			RunEnvironment.insert("QT_QPA_PLATFORM", "offscreen");
@@ -512,17 +512,17 @@ void swTests::InstructionsTemplateKeepsNotices()
 		QProcess Export;
 		Export.setProcessEnvironment(RunEnvironment);
 		Export.setProcessChannelMode(QProcess::MergedChannels);
-		Export.start(Binary, { Model.fileName(), "--resave", Folder.filePath(QString("saved%1.ldr").arg(Run)), "--export-pages", Folder.filePath(QString("pages%1").arg(Run)) });
+		Export.start(Binary, { Model.fileName(), "--resave", Directory.filePath(QString("saved%1.ldr").arg(Run)), "--export-pages", Directory.filePath(QString("pages%1").arg(Run)) });
 		QVERIFY2(Export.waitForFinished(120000), "the model was not saved");
 		QVERIFY2(Export.exitCode() == 0, Export.readAll().constData());
 
-		const QStringList Names = QDir(Folder.filePath(QString("pages%1").arg(Run))).entryList({ "*.png" }, QDir::Files, QDir::Name);
+		const QStringList Names = QDir(Directory.filePath(QString("pages%1").arg(Run))).entryList({ "*.png" }, QDir::Files, QDir::Name);
 		QVERIFY(Names.size() > 1);
-		Pages[Run][0] = QImage(Folder.filePath(QString("pages%1/").arg(Run) + Names.first()));
-		Pages[Run][1] = QImage(Folder.filePath(QString("pages%1/").arg(Run) + Names.last()));
+		Pages[Run][0] = QImage(Directory.filePath(QString("pages%1/").arg(Run) + Names.first()));
+		Pages[Run][1] = QImage(Directory.filePath(QString("pages%1/").arg(Run) + Names.last()));
 	}
 
-	QFile Saved(Folder.filePath("saved0.ldr"));
+	QFile Saved(Directory.filePath("saved0.ldr"));
 	QVERIFY(Saved.open(QIODevice::ReadOnly));
 	const QStringList Lines = QString::fromUtf8(Saved.readAll()).split(QRegularExpression("\r?\n"));
 

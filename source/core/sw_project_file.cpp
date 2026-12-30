@@ -686,7 +686,7 @@ swResult<void> Project::Save(const QString& FileName)
 }
 
 // use to write the project to another file without taking that file over
-// shortcut: relative asset paths stay as they are, rebase them like Save if copies go to other folders
+// shortcut: relative asset paths stay as they are, rebase them like Save if copies go to other directories
 swResult<void> Project::SaveCopy(const QString& FileName, bool RewriteModels) const
 {
 	QSaveFile File(FileName);

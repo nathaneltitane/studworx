@@ -329,7 +329,7 @@ swInstructionsPropertiesWidget::swInstructionsPropertiesWidget(QWidget* Parent, 
 
 	// templates carry the look to other models
 	QAction* TemplateCodesAction = OptionsMenu->addAction(tr("Save Template with Codes"));
-	TemplateCodesAction->setToolTip(tr("Save Template turns the model's own title, author, web address and other details into codes like %title, and its image paths into paths from the model folder, so the template fits any model"));
+	TemplateCodesAction->setToolTip(tr("Save Template turns the model's own title, author, web address and other details into codes like %title, and its image paths into paths from the model directory, so the template fits any model"));
 	TemplateCodesAction->setCheckable(true);
 	TemplateCodesAction->setChecked(swGetProfileInteger(SW_PROFILE_INSTRUCTIONS_TEMPLATE_CODES));
 	connect(TemplateCodesAction, &QAction::toggled, this, [](bool Checked) { swSetProfileInteger(SW_PROFILE_INSTRUCTIONS_TEMPLATE_CODES, Checked); });

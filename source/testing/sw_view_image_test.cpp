@@ -21,10 +21,10 @@ void swTests::TranslucentImagesKeepColor()
 
 	QFETCH(int, Samples);
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
 
-	QFile Model(Folder.filePath("model.ldr"));
+	QFile Model(Directory.filePath("model.ldr"));
 	QVERIFY(Model.open(QIODevice::WriteOnly));
 	Model.write("0 Test\r\n"
 		"4 47 -20 0 -20 20 0 -20 20 0 20 -20 0 20\r\n"
@@ -32,23 +32,23 @@ void swTests::TranslucentImagesKeepColor()
 	Model.close();
 
 	// A throwaway config sets the samples and keeps the user's settings out of the images.
-	QVERIFY(QDir().mkpath(Folder.filePath("config/StudWorx")));
-	QFile Config(Folder.filePath("config/StudWorx/StudWorx.conf"));
+	QVERIFY(QDir().mkpath(Directory.filePath("config/StudWorx")));
+	QFile Config(Directory.filePath("config/StudWorx/StudWorx.conf"));
 	QVERIFY(Config.open(QIODevice::WriteOnly));
 	Config.write(QString("[Settings]\nAASamples=%1\n").arg(Samples).toLatin1());
 	Config.close();
 
 	QProcessEnvironment ImageEnvironment = Environment;
-	ImageEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath("config"));
-	ImageEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-	ImageEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+	ImageEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath("config"));
+	ImageEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+	ImageEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 
 	if (Environment.value("SW_TEST_NATIVE_DISPLAY") != QLatin1String("1"))
 		ImageEnvironment.insert("QT_QPA_PLATFORM", "offscreen");
 
 	for (const bool Transparent : { true, false })
 	{
-		const QString FileName = Folder.filePath(Transparent ? "transparent.png" : "opaque.png");
+		const QString FileName = Directory.filePath(Transparent ? "transparent.png" : "opaque.png");
 		QStringList Arguments = { Model.fileName(), "--shading", "flat", "--line-width", "0", "--camera-angles", "30", "45", "-w", "64", "--height", "64", "-i", FileName };
 
 		if (Transparent)
@@ -116,11 +116,11 @@ void swTests::CameraOrbitKeepsModelInPlace()
 	if (Binary.isEmpty())
 		QSKIP("SW_TEST_BINARY is not set");
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
 
 	// a bar 160 long, 16 high and 16 deep
-	QFile Model(Folder.filePath("bar.ldr"));
+	QFile Model(Directory.filePath("bar.ldr"));
 	QVERIFY(Model.open(QIODevice::WriteOnly));
 	Model.write("0 Bar\r\n"
 		"4 4 -80 -8 -8 80 -8 -8 80 -8 8 -80 -8 8\r\n"
@@ -132,9 +132,9 @@ void swTests::CameraOrbitKeepsModelInPlace()
 	Model.close();
 
 	QProcessEnvironment ImageEnvironment = Environment;
-	ImageEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath("config"));
-	ImageEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-	ImageEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+	ImageEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath("config"));
+	ImageEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+	ImageEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 
 	if (Environment.value("SW_TEST_NATIVE_DISPLAY") != QLatin1String("1"))
 		ImageEnvironment.insert("QT_QPA_PLATFORM", "offscreen");
@@ -142,7 +142,7 @@ void swTests::CameraOrbitKeepsModelInPlace()
 	// use to save the bar from one longitude
 	auto SaveBounds = [&](const QString& Option, int Longitude)
 	{
-		const QString FileName = Folder.filePath(QString("%1-%2.png").arg(Option.mid(2)).arg(Longitude));
+		const QString FileName = Directory.filePath(QString("%1-%2.png").arg(Option.mid(2)).arg(Longitude));
 		QProcess Render;
 		Render.setProcessEnvironment(ImageEnvironment);
 		Render.setProcessChannelMode(QProcess::MergedChannels);

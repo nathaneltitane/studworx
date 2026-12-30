@@ -8,7 +8,7 @@
 
 set -e
 
-# script folder
+# script directory
 
 directory_script="${BASH_SOURCE[0]%/*}"
 
@@ -19,7 +19,7 @@ then
 	directory_script="."
 fi
 
-# source and catalog folders
+# source and catalog directories
 
 directory_source="$(cd "${directory_script}/.." && pwd)"
 directory_translations="${directory_source}/resources/translations"

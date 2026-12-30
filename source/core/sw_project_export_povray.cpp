@@ -494,7 +494,7 @@ swResult<void> Project::ExportPOVRay(const QString& FileName, const swCamera* Ex
 		swDiskFile TableFile(QFileInfo(QDir(LGEOPath), QLatin1String("lg_elements.lst")).absoluteFilePath());
 
 		if (!TableFile.Open(QIODevice::ReadOnly))
-			return swUnexpected(tr("Could not find LGEO files in folder '%1'.").arg(LGEOPath));
+			return swUnexpected(tr("Could not find LGEO files in directory '%1'.").arg(LGEOPath));
 
 		char TableLine[1024];
 

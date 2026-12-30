@@ -27,8 +27,8 @@ void swTests::KMZKeepsVisibleSurfaces()
 	QFETCH(QString, ArchiveName);
 	QFETCH(QString, ModelName);
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
 
 	const auto WriteBox = [](QFile& File, int ColorIndex, int HalfSize)
 	{
@@ -45,7 +45,7 @@ void swTests::KMZKeepsVisibleSurfaces()
 		}
 	};
 
-	QFile Model(Folder.filePath("model.ldr"));
+	QFile Model(Directory.filePath("model.ldr"));
 	QVERIFY(Model.open(QIODevice::WriteOnly));
 	Model.write("0 Test\r\n");
 	WriteBox(Model, 4, 20);
@@ -53,13 +53,13 @@ void swTests::KMZKeepsVisibleSurfaces()
 	Model.close();
 
 	QProcessEnvironment ExportEnvironment = Environment;
-	ExportEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath("config"));
-	ExportEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-	ExportEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+	ExportEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath("config"));
+	ExportEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+	ExportEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 
 	// a landscape display at a small size keeps the export quick
-	QVERIFY(QDir(Folder.path()).mkpath("config/StudWorx"));
-	QFile Settings(Folder.filePath("config/StudWorx/StudWorx.conf"));
+	QVERIFY(QDir(Directory.path()).mkpath("config/StudWorx"));
+	QFile Settings(Directory.filePath("config/StudWorx/StudWorx.conf"));
 	QVERIFY(Settings.open(QIODevice::WriteOnly));
 	Settings.write("[HTML]\nDisplay=1\nImageWidth=320\nImageHeight=180\n");
 	Settings.close();
@@ -67,7 +67,7 @@ void swTests::KMZKeepsVisibleSurfaces()
 	if (Environment.value("SW_TEST_NATIVE_DISPLAY") != QLatin1String("1"))
 		ExportEnvironment.insert("QT_QPA_PLATFORM", "offscreen");
 
-	const QString FileName = Folder.filePath(ArchiveName);
+	const QString FileName = Directory.filePath(ArchiveName);
 	const QStringList Arguments = { Model.fileName(), "--export-kmz", FileName, "--kmz-geometry", AllParts ? "all" : "visible" };
 
 	QProcess Export;
@@ -148,21 +148,21 @@ void swTests::BrickLinkUsesBundledMapping()
 	if (Binary.isEmpty())
 		QSKIP("SW_TEST_BINARY is not set");
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
 
-	QFile Model(Folder.filePath("model.ldr"));
+	QFile Model(Directory.filePath("model.ldr"));
 	QVERIFY(Model.open(QIODevice::WriteOnly));
 	Model.write("0 Test\r\n1 4 0 0 0 1 0 0 0 1 0 0 0 1 2431pzu.dat\r\n1 72 40 0 0 1 0 0 0 1 0 0 0 1 92709c01.dat\r\n");
 	Model.close();
 
 	QProcessEnvironment ExportEnvironment = Environment;
-	ExportEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath("config"));
-	ExportEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-	ExportEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+	ExportEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath("config"));
+	ExportEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+	ExportEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 	ExportEnvironment.insert("QT_QPA_PLATFORM", "offscreen");
 
-	const QString FileName = Folder.filePath("model.xml");
+	const QString FileName = Directory.filePath("model.xml");
 
 	QProcess Export;
 	Export.setProcessEnvironment(ExportEnvironment);
@@ -180,7 +180,7 @@ void swTests::BrickLinkUsesBundledMapping()
 }
 
 // A part whose description reads ~Moved to lists as the part it moved to, merged with that part, in
-// the BrickLink and CSV exports. A folder library holds the alias and its target.
+// the BrickLink and CSV exports. A directory library holds the alias and its target.
 void swTests::ExportsResolveMovedParts()
 {
 	const QProcessEnvironment Environment = QProcessEnvironment::systemEnvironment();
@@ -189,13 +189,13 @@ void swTests::ExportsResolveMovedParts()
 	if (Binary.isEmpty())
 		QSKIP("SW_TEST_BINARY is not set");
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
-	QVERIFY(QDir(Folder.path()).mkpath("library/parts"));
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
+	QVERIFY(QDir(Directory.path()).mkpath("library/parts"));
 
-	const auto WriteFile = [&Folder](const QString& Name, const QByteArray& Text)
+	const auto WriteFile = [&Directory](const QString& Name, const QByteArray& Text)
 	{
-		QFile File(Folder.filePath(Name));
+		QFile File(Directory.filePath(Name));
 
 		if (!File.open(QIODevice::WriteOnly))
 			return false;
@@ -208,18 +208,18 @@ void swTests::ExportsResolveMovedParts()
 	QVERIFY(WriteFile("model.ldr", "0 Test\r\n1 4 0 0 0 1 0 0 0 1 0 0 0 1 3001.dat\r\n1 4 0 -24 0 1 0 0 0 1 0 0 0 1 3001old.dat\r\n"));
 
 	QProcessEnvironment ExportEnvironment = Environment;
-	ExportEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath("config"));
-	ExportEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-	ExportEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+	ExportEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath("config"));
+	ExportEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+	ExportEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 	ExportEnvironment.insert("QT_QPA_PLATFORM", "offscreen");
 
-	const QString WantedListName = Folder.filePath("model.xml");
-	const QString CSVName = Folder.filePath("model.csv");
+	const QString WantedListName = Directory.filePath("model.xml");
+	const QString CSVName = Directory.filePath("model.csv");
 
 	QProcess Export;
 	Export.setProcessEnvironment(ExportEnvironment);
 	Export.setProcessChannelMode(QProcess::MergedChannels);
-	Export.start(Binary, { "--library", Folder.filePath("library"), Folder.filePath("model.ldr"), "--export-bricklink", WantedListName, "--export-csv", CSVName });
+	Export.start(Binary, { "--library", Directory.filePath("library"), Directory.filePath("model.ldr"), "--export-bricklink", WantedListName, "--export-csv", CSVName });
 	QVERIFY2(Export.waitForFinished(120000), "the exports were not saved");
 	QVERIFY2(Export.exitCode() == 0, Export.readAll().constData());
 
@@ -248,13 +248,13 @@ void swTests::BrickLinkUsesExceptions()
 	if (Binary.isEmpty())
 		QSKIP("SW_TEST_BINARY is not set");
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
-	QVERIFY(QDir(Folder.path()).mkpath("library/parts"));
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
+	QVERIFY(QDir(Directory.path()).mkpath("library/parts"));
 
-	const auto WriteFile = [&Folder](const QString& Name, const QByteArray& Text)
+	const auto WriteFile = [&Directory](const QString& Name, const QByteArray& Text)
 	{
-		QFile File(Folder.filePath(Name));
+		QFile File(Directory.filePath(Name));
 
 		if (!File.open(QIODevice::WriteOnly))
 			return false;
@@ -269,17 +269,17 @@ void swTests::BrickLinkUsesExceptions()
 	QVERIFY(WriteFile("exceptions.csv", "# kept by hand\n3001OLD.dat\t3001x\n\"3002\", \"3002y\"\n"));
 
 	QProcessEnvironment ExportEnvironment = Environment;
-	ExportEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath("config"));
-	ExportEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-	ExportEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+	ExportEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath("config"));
+	ExportEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+	ExportEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 	ExportEnvironment.insert("QT_QPA_PLATFORM", "offscreen");
 
-	const QString FileName = Folder.filePath("model.xml");
+	const QString FileName = Directory.filePath("model.xml");
 
 	QProcess Export;
 	Export.setProcessEnvironment(ExportEnvironment);
 	Export.setProcessChannelMode(QProcess::MergedChannels);
-	Export.start(Binary, { "--library", Folder.filePath("library"), Folder.filePath("model.ldr"), "--export-bricklink", FileName, "--bricklink-exceptions", Folder.filePath("exceptions.csv") });
+	Export.start(Binary, { "--library", Directory.filePath("library"), Directory.filePath("model.ldr"), "--export-bricklink", FileName, "--bricklink-exceptions", Directory.filePath("exceptions.csv") });
 	QVERIFY2(Export.waitForFinished(120000), "the wanted list was not saved");
 	QVERIFY2(Export.exitCode() == 0, Export.readAll().constData());
 
@@ -293,12 +293,12 @@ void swTests::BrickLinkUsesExceptions()
 }
 
 
-// Exports a one brick model to HTML with the StudWorx binary into a folder that already holds a file.
-// The pages must land in a folder named after the model with index.html as the styled entry page,
-// and the chosen folder must keep only its own file and that folder. A display shape must save the pages
+// Exports a one brick model to HTML with the StudWorx binary into a directory that already holds a file.
+// The pages must land in a directory named after the model with index.html as the styled entry page,
+// and the chosen directory must keep only its own file and that directory. A display shape must save the pages
 // at twice their shown size, use the style sheet of the profile in place of the built-in one, and round
 // the page cards like the step model box. SW_TEST_BINARY is the studworx program.
-void swTests::HTMLExportUsesModelFolder()
+void swTests::HTMLExportUsesModelDirectory()
 {
 	const QProcessEnvironment Environment = QProcessEnvironment::systemEnvironment();
 	const QString Binary = Environment.value("SW_TEST_BINARY");
@@ -306,28 +306,28 @@ void swTests::HTMLExportUsesModelFolder()
 	if (Binary.isEmpty())
 		QSKIP("SW_TEST_BINARY is not set");
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
 
-	QFile Model(Folder.filePath("brick.ldr"));
+	QFile Model(Directory.filePath("brick.ldr"));
 	QVERIFY(Model.open(QIODevice::WriteOnly));
 	Model.write("0 Test\r\n0 !SW PROPERTY INSTRUCTION STEP IMAGE_CORNER_RADIUS 24\r\n1 4 0 0 0 1 0 0 0 1 0 0 0 1 3001.dat\r\n");
 	Model.close();
 
-	QDir Output(Folder.filePath("output"));
+	QDir Output(Directory.filePath("output"));
 	QVERIFY(Output.mkpath(QLatin1String(".")));
 	QFile Kept(Output.filePath("keep.txt"));
 	QVERIFY(Kept.open(QIODevice::WriteOnly));
 	Kept.close();
 
 	QProcessEnvironment ExportEnvironment = Environment;
-	ExportEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath("config"));
-	ExportEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-	ExportEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+	ExportEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath("config"));
+	ExportEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+	ExportEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 
 	// a landscape display at a small size keeps the export quick
-	QVERIFY(QDir(Folder.path()).mkpath("config/StudWorx"));
-	QFile Settings(Folder.filePath("config/StudWorx/StudWorx.conf"));
+	QVERIFY(QDir(Directory.path()).mkpath("config/StudWorx"));
+	QFile Settings(Directory.filePath("config/StudWorx/StudWorx.conf"));
 	QVERIFY(Settings.open(QIODevice::WriteOnly));
 	Settings.write("[HTML]\nDisplay=1\nImageWidth=320\nImageHeight=180\nStyleSheet=\"body {\\n\\tcolor: #400000;\\n}\\n\"\n");
 	Settings.close();
@@ -360,7 +360,7 @@ void swTests::HTMLExportUsesModelFolder()
 	Settings.write("[HTML]\nDisplay=1\nImageWidth=320\nImageHeight=180\n");
 	Settings.close();
 
-	QDir BuiltInOutput(Folder.filePath("built-in"));
+	QDir BuiltInOutput(Directory.filePath("built-in"));
 	QVERIFY(BuiltInOutput.mkpath(QLatin1String(".")));
 	Export.start(Binary, { Model.fileName(), "--export-html", BuiltInOutput.path() });
 	QVERIFY2(Export.waitForFinished(120000), "the html was not saved");
@@ -381,18 +381,18 @@ void swTests::InstructionsExportPDF()
 	if (Binary.isEmpty())
 		QSKIP("SW_TEST_BINARY is not set");
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
 
-	QFile Model(Folder.filePath("brick.ldr"));
+	QFile Model(Directory.filePath("brick.ldr"));
 	QVERIFY(Model.open(QIODevice::WriteOnly));
 	Model.write("0 Test\r\n1 4 0 0 0 1 0 0 0 1 0 0 0 1 3001.dat\r\n");
 	Model.close();
 
 	QProcessEnvironment ExportEnvironment = Environment;
-	ExportEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath("config"));
-	ExportEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-	ExportEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+	ExportEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath("config"));
+	ExportEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+	ExportEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 
 	if (Environment.value("SW_TEST_NATIVE_DISPLAY") != QLatin1String("1"))
 		ExportEnvironment.insert("QT_QPA_PLATFORM", "offscreen");
@@ -406,7 +406,7 @@ void swTests::InstructionsExportPDF()
 	QVERIFY2(Export.waitForFinished(120000), "the pdf was not saved");
 	QVERIFY2(Export.exitCode() == 0, Export.readAll().constData());
 
-	QFile Document(Folder.filePath("brick.pdf"));
+	QFile Document(Directory.filePath("brick.pdf"));
 	QVERIFY(Document.open(QIODevice::ReadOnly));
 	const QByteArray Content = Document.readAll();
 	QVERIFY(Content.startsWith("%PDF"));
@@ -425,40 +425,40 @@ void swTests::InstructionsExportPages()
 	if (Binary.isEmpty())
 		QSKIP("SW_TEST_BINARY is not set");
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
 
-	QFile Model(Folder.filePath("brick.ldr"));
+	QFile Model(Directory.filePath("brick.ldr"));
 	QVERIFY(Model.open(QIODevice::WriteOnly));
 	Model.write("0 Test\r\n0 !SW PAGE_SETUP INSTRUCTION 480 240 16 16 16 16 UNITS 0 0\r\n1 4 0 0 0 1 0 0 0 1 0 0 0 1 3001.dat\r\n");
 	Model.close();
 
 	QProcessEnvironment ExportEnvironment = Environment;
-	ExportEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath("config"));
-	ExportEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-	ExportEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+	ExportEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath("config"));
+	ExportEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+	ExportEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 
 	if (Environment.value("SW_TEST_NATIVE_DISPLAY") != QLatin1String("1"))
 		ExportEnvironment.insert("QT_QPA_PLATFORM", "offscreen");
 
-	// a missing folder is made
+	// a missing directory is made
 
 	QProcess Export;
 	Export.setProcessEnvironment(ExportEnvironment);
 	Export.setProcessChannelMode(QProcess::MergedChannels);
-	Export.start(Binary, { Model.fileName(), "--export-pages", Folder.filePath("pages") });
+	Export.start(Binary, { Model.fileName(), "--export-pages", Directory.filePath("pages") });
 	QVERIFY2(Export.waitForFinished(120000), "the pages were not saved");
 	QVERIFY2(Export.exitCode() == 0, Export.readAll().constData());
 
 	// one image per page at the page setup size
 
-	const QStringList Pages = QDir(Folder.filePath("pages")).entryList({ "brick-page-*.png" }, QDir::Files, QDir::Name);
+	const QStringList Pages = QDir(Directory.filePath("pages")).entryList({ "brick-page-*.png" }, QDir::Files, QDir::Name);
 	QVERIFY2(Pages.size() > 1, qPrintable(Pages.join(' ')));
 	QCOMPARE(Pages.first(), QString("brick-page-01.png"));
-	QCOMPARE(QImage(Folder.filePath("pages/" + Pages.first())).size(), QSize(480, 240));
+	QCOMPARE(QImage(Directory.filePath("pages/" + Pages.first())).size(), QSize(480, 240));
 }
 
-// Exports the front cover of a model kept in a subfolder whose image is linked from the folder the export runs in, like a generated instructions copy.
+// Exports the front cover of a model kept in a subdirectory whose image is linked from the directory the export runs in, like a generated instructions copy.
 void swTests::InstructionsImageFallsBackToWorkingDirectory()
 {
 	const QProcessEnvironment Environment = QProcessEnvironment::systemEnvironment();
@@ -467,41 +467,41 @@ void swTests::InstructionsImageFallsBackToWorkingDirectory()
 	if (Binary.isEmpty())
 		QSKIP("SW_TEST_BINARY is not set");
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
-	QVERIFY(QDir(Folder.path()).mkpath("renders"));
-	QVERIFY(QDir(Folder.path()).mkpath("instructions"));
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
+	QVERIFY(QDir(Directory.path()).mkpath("renders"));
+	QVERIFY(QDir(Directory.path()).mkpath("instructions"));
 
 	QImage Red(64, 64, QImage::Format_RGB32);
 	Red.fill(Qt::red);
-	QVERIFY(Red.save(Folder.filePath("renders/red.png")));
+	QVERIFY(Red.save(Directory.filePath("renders/red.png")));
 
-	QFile Model(Folder.filePath("instructions/brick.ldr"));
+	QFile Model(Directory.filePath("instructions/brick.ldr"));
 	QVERIFY(Model.open(QIODevice::WriteOnly));
 	Model.write("0 Test\r\n0 !SW PAGE_SETUP INSTRUCTION 480 240 16 16 16 16 UNITS 0 0\r\n0 !SW IMAGE INSTRUCTION 2 FRONT PLACEMENT 14 SIZE 100 FILE \"./renders/red.png\"\r\n1 4 0 0 0 1 0 0 0 1 0 0 0 1 3001.dat\r\n");
 	Model.close();
 
 	QProcessEnvironment ExportEnvironment = Environment;
-	ExportEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath("config"));
-	ExportEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-	ExportEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+	ExportEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath("config"));
+	ExportEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+	ExportEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 
 	if (Environment.value("SW_TEST_NATIVE_DISPLAY") != QLatin1String("1"))
 		ExportEnvironment.insert("QT_QPA_PLATFORM", "offscreen");
 
-	// export from the parent folder
+	// export from the parent directory
 
 	QProcess Export;
 	Export.setProcessEnvironment(ExportEnvironment);
 	Export.setProcessChannelMode(QProcess::MergedChannels);
-	Export.setWorkingDirectory(Folder.path());
-	Export.start(Binary, { Model.fileName(), "--export-pages", Folder.filePath("pages") });
+	Export.setWorkingDirectory(Directory.path());
+	Export.start(Binary, { Model.fileName(), "--export-pages", Directory.filePath("pages") });
 	QVERIFY2(Export.waitForFinished(120000), "the pages were not saved");
 	QVERIFY2(Export.exitCode() == 0, Export.readAll().constData());
 
 	// the cover shows the image
 
-	const QImage Cover(Folder.filePath("pages/brick-page-01.png"));
+	const QImage Cover(Directory.filePath("pages/brick-page-01.png"));
 	QVERIFY(!Cover.isNull());
 	int RedPixels = 0;
 
@@ -522,13 +522,13 @@ void swTests::InstructionsFillsPublicationCodes()
 	if (Binary.isEmpty())
 		QSKIP("SW_TEST_BINARY is not set");
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
 
 	QProcessEnvironment ExportEnvironment = Environment;
-	ExportEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath("config"));
-	ExportEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-	ExportEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+	ExportEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath("config"));
+	ExportEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+	ExportEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 
 	if (Environment.value("SW_TEST_NATIVE_DISPLAY") != QLatin1String("1"))
 		ExportEnvironment.insert("QT_QPA_PLATFORM", "offscreen");
@@ -538,7 +538,7 @@ void swTests::InstructionsFillsPublicationCodes()
 	for (int Index = 0; Index < 2; Index++)
 	{
 		const QString Name = QString("model%1").arg(Index);
-		QFile Model(Folder.filePath(Name + ".ldr"));
+		QFile Model(Directory.filePath(Name + ".ldr"));
 		QVERIFY(Model.open(QIODevice::WriteOnly));
 		Model.write("0 Test\r\n0 !SW PAGE_SETUP INSTRUCTION 480 240 16 16 16 16 UNITS 0 0\r\n0 !SW PROPERTY INSTRUCTION COVER SHOW_BACK TRUE\r\n0 !SW PROPERTY INSTRUCTION COVER BACK SHOW_URL TRUE\r\n");
 		Model.write("0 !SW PROPERTY INSTRUCTION COVER BACK URL_TEXT WEB // %id\r\n");
@@ -549,13 +549,13 @@ void swTests::InstructionsFillsPublicationCodes()
 		QProcess Export;
 		Export.setProcessEnvironment(ExportEnvironment);
 		Export.setProcessChannelMode(QProcess::MergedChannels);
-		Export.start(Binary, { Model.fileName(), "--export-pages", Folder.filePath(Name + "pages") });
+		Export.start(Binary, { Model.fileName(), "--export-pages", Directory.filePath(Name + "pages") });
 		QVERIFY2(Export.waitForFinished(120000), "the pages were not saved");
 		QVERIFY2(Export.exitCode() == 0, Export.readAll().constData());
 
-		const QStringList Pages = QDir(Folder.filePath(Name + "pages")).entryList({ "*.png" }, QDir::Files, QDir::Name);
+		const QStringList Pages = QDir(Directory.filePath(Name + "pages")).entryList({ "*.png" }, QDir::Files, QDir::Name);
 		QVERIFY(!Pages.isEmpty());
-		Backs[Index] = QImage(Folder.filePath(Name + "pages/" + Pages.last()));
+		Backs[Index] = QImage(Directory.filePath(Name + "pages/" + Pages.last()));
 		QVERIFY(!Backs[Index].isNull());
 	}
 
@@ -571,13 +571,13 @@ void swTests::InstructionsPublicationPagesFollowChoice()
 	if (Binary.isEmpty())
 		QSKIP("SW_TEST_BINARY is not set");
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
 
 	QProcessEnvironment ExportEnvironment = Environment;
-	ExportEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath("config"));
-	ExportEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-	ExportEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+	ExportEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath("config"));
+	ExportEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+	ExportEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 
 	if (Environment.value("SW_TEST_NATIVE_DISPLAY") != QLatin1String("1"))
 		ExportEnvironment.insert("QT_QPA_PLATFORM", "offscreen");
@@ -599,7 +599,7 @@ void swTests::InstructionsPublicationPagesFollowChoice()
 	for (int Index = 0; Index < Extras.size(); Index++)
 	{
 		const QString Name = QString("model%1").arg(Index);
-		QFile Model(Folder.filePath(Name + ".ldr"));
+		QFile Model(Directory.filePath(Name + ".ldr"));
 		QVERIFY(Model.open(QIODevice::WriteOnly));
 		Model.write("0 Test\r\n0 !SW PAGE_SETUP INSTRUCTION 480 240 16 16 16 16 UNITS 0 0\r\n0 !SW PROPERTY INSTRUCTION COVER SHOW_BACK TRUE\r\n");
 		Model.write(Extras[Index].toUtf8());
@@ -609,14 +609,14 @@ void swTests::InstructionsPublicationPagesFollowChoice()
 		QProcess Export;
 		Export.setProcessEnvironment(ExportEnvironment);
 		Export.setProcessChannelMode(QProcess::MergedChannels);
-		Export.start(Binary, { Model.fileName(), "--export-pages", Folder.filePath(Name + "pages") });
+		Export.start(Binary, { Model.fileName(), "--export-pages", Directory.filePath(Name + "pages") });
 		QVERIFY2(Export.waitForFinished(120000), "the pages were not saved");
 		QVERIFY2(Export.exitCode() == 0, Export.readAll().constData());
 
-		const QStringList Pages = QDir(Folder.filePath(Name + "pages")).entryList({ "*.png" }, QDir::Files, QDir::Name);
+		const QStringList Pages = QDir(Directory.filePath(Name + "pages")).entryList({ "*.png" }, QDir::Files, QDir::Name);
 		QVERIFY(Pages.size() > 1);
-		Firsts[Index] = QImage(Folder.filePath(Name + "pages/" + Pages.first()));
-		Lasts[Index] = QImage(Folder.filePath(Name + "pages/" + Pages.last()));
+		Firsts[Index] = QImage(Directory.filePath(Name + "pages/" + Pages.first()));
+		Lasts[Index] = QImage(Directory.filePath(Name + "pages/" + Pages.last()));
 		QVERIFY(!Firsts[Index].isNull() && !Lasts[Index].isNull());
 	}
 
@@ -637,19 +637,19 @@ void swTests::InstructionsFillsSummaryCodes()
 	if (Binary.isEmpty())
 		QSKIP("SW_TEST_BINARY is not set");
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
-	QVERIFY(QDir(Folder.path()).mkpath("library/parts"));
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
+	QVERIFY(QDir(Directory.path()).mkpath("library/parts"));
 
-	QFile Brick(Folder.filePath("library/parts/3001.dat"));
+	QFile Brick(Directory.filePath("library/parts/3001.dat"));
 	QVERIFY(Brick.open(QIODevice::WriteOnly));
 	Brick.write("0 Brick  2 x  4\r\n0 Name: 3001.dat\r\n4 16 -40 0 -20 40 0 -20 40 0 20 -40 0 20\r\n");
 	Brick.close();
 
 	QProcessEnvironment ExportEnvironment = Environment;
-	ExportEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath("config"));
-	ExportEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-	ExportEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+	ExportEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath("config"));
+	ExportEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+	ExportEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 
 	if (Environment.value("SW_TEST_NATIVE_DISPLAY") != QLatin1String("1"))
 		ExportEnvironment.insert("QT_QPA_PLATFORM", "offscreen");
@@ -657,7 +657,7 @@ void swTests::InstructionsFillsSummaryCodes()
 	// the cover or back cover of a model with extra lines and parts
 	const auto Export = [&](const QString& Name, const QString& Lines, const QString& Parts, bool Last) -> QImage
 	{
-		QFile Model(Folder.filePath(Name + ".ldr"));
+		QFile Model(Directory.filePath(Name + ".ldr"));
 		Model.open(QIODevice::WriteOnly);
 		Model.write("0 Test\r\n0 !SW PAGE_SETUP INSTRUCTION 480 240 16 16 16 16 UNITS 0 0\r\n0 !SW PROPERTY INSTRUCTION COVER SHOW_BACK TRUE\r\n");
 		Model.write((Lines + Parts).toUtf8());
@@ -666,12 +666,12 @@ void swTests::InstructionsFillsSummaryCodes()
 		QProcess Process;
 		Process.setProcessEnvironment(ExportEnvironment);
 		Process.setProcessChannelMode(QProcess::MergedChannels);
-		Process.start(Binary, { "--library", Folder.filePath("library"), Model.fileName(), "--export-pages", Folder.filePath(Name + "pages") });
+		Process.start(Binary, { "--library", Directory.filePath("library"), Model.fileName(), "--export-pages", Directory.filePath(Name + "pages") });
 		Process.waitForFinished(120000);
 
-		const QStringList Pages = QDir(Folder.filePath(Name + "pages")).entryList({ "*.png" }, QDir::Files, QDir::Name);
+		const QStringList Pages = QDir(Directory.filePath(Name + "pages")).entryList({ "*.png" }, QDir::Files, QDir::Name);
 
-		return Pages.isEmpty() ? QImage() : QImage(Folder.filePath(Name + "pages/" + (Last ? Pages.last() : Pages.first())));
+		return Pages.isEmpty() ? QImage() : QImage(Directory.filePath(Name + "pages/" + (Last ? Pages.last() : Pages.first())));
 	};
 
 	const QString Part = "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3001.dat\r\n";
@@ -710,13 +710,13 @@ void swTests::InstructionsCoverElementsPerCover()
 	if (Binary.isEmpty())
 		QSKIP("SW_TEST_BINARY is not set");
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
 
 	QProcessEnvironment ExportEnvironment = Environment;
-	ExportEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath("config"));
-	ExportEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-	ExportEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+	ExportEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath("config"));
+	ExportEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+	ExportEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 
 	if (Environment.value("SW_TEST_NATIVE_DISPLAY") != QLatin1String("1"))
 		ExportEnvironment.insert("QT_QPA_PLATFORM", "offscreen");
@@ -724,7 +724,7 @@ void swTests::InstructionsCoverElementsPerCover()
 	// first and last page of a model with a title on each cover
 	const auto Export = [&](const QString& Name, const QString& Front, const QString& Back, QImage Pages[2])
 	{
-		QFile Model(Folder.filePath(Name + ".ldr"));
+		QFile Model(Directory.filePath(Name + ".ldr"));
 		Model.open(QIODevice::WriteOnly);
 		Model.write("0 Test\r\n0 !SW PAGE_SETUP INSTRUCTION 480 240 16 16 16 16 UNITS 0 0\r\n0 !SW PROPERTY INSTRUCTION COVER SHOW_BACK TRUE\r\n0 !SW PROPERTY INSTRUCTION COVER BACK SHOW_TITLE TRUE\r\n");
 		Model.write(("0 !SW PROPERTY INSTRUCTION COVER FRONT TITLE_TEXT " + Front + "\r\n0 !SW PROPERTY INSTRUCTION COVER BACK TITLE_TEXT " + Back + "\r\n1 4 0 0 0 1 0 0 0 1 0 0 0 1 3001.dat\r\n").toUtf8());
@@ -733,15 +733,15 @@ void swTests::InstructionsCoverElementsPerCover()
 		QProcess Process;
 		Process.setProcessEnvironment(ExportEnvironment);
 		Process.setProcessChannelMode(QProcess::MergedChannels);
-		Process.start(Binary, { Model.fileName(), "--export-pages", Folder.filePath(Name + "pages") });
+		Process.start(Binary, { Model.fileName(), "--export-pages", Directory.filePath(Name + "pages") });
 		Process.waitForFinished(120000);
 
-		const QStringList Files = QDir(Folder.filePath(Name + "pages")).entryList({ "*.png" }, QDir::Files, QDir::Name);
+		const QStringList Files = QDir(Directory.filePath(Name + "pages")).entryList({ "*.png" }, QDir::Files, QDir::Name);
 
 		if (!Files.isEmpty())
 		{
-			Pages[0] = QImage(Folder.filePath(Name + "pages/" + Files.first()));
-			Pages[1] = QImage(Folder.filePath(Name + "pages/" + Files.last()));
+			Pages[0] = QImage(Directory.filePath(Name + "pages/" + Files.first()));
+			Pages[1] = QImage(Directory.filePath(Name + "pages/" + Files.last()));
 		}
 	};
 
@@ -766,13 +766,13 @@ void swTests::InstructionsCoverPlacedElementStays()
 	if (Binary.isEmpty())
 		QSKIP("SW_TEST_BINARY is not set");
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
 
 	QProcessEnvironment ExportEnvironment = Environment;
-	ExportEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath("config"));
-	ExportEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-	ExportEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+	ExportEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath("config"));
+	ExportEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+	ExportEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 
 	if (Environment.value("SW_TEST_NATIVE_DISPLAY") != QLatin1String("1"))
 		ExportEnvironment.insert("QT_QPA_PLATFORM", "offscreen");
@@ -780,7 +780,7 @@ void swTests::InstructionsCoverPlacedElementStays()
 	// front cover with the placed product id
 	const auto Export = [&](const QString& Name, const QString& Extra)
 	{
-		QFile Model(Folder.filePath(Name + ".ldr"));
+		QFile Model(Directory.filePath(Name + ".ldr"));
 		Model.open(QIODevice::WriteOnly);
 		Model.write("0 Test\r\n0 !SW PAGE_SETUP INSTRUCTION 480 240 16 16 16 16 UNITS 0 0\r\n0 !SW PROPERTY INSTRUCTION COVER FRONT SHOW_TITLE FALSE\r\n0 !SW PROPERTY INSTRUCTION COVER FRONT SHOW_IMAGE FALSE\r\n");
 		Model.write(("0 !SW PROPERTY INSTRUCTION COVER FRONT SHOW_PRODUCT_ID TRUE\r\n0 !SW PROPERTY INSTRUCTION COVER FRONT PRODUCT_ID_TEXT AAAA\r\n0 !SW OFFSET INSTRUCTION COVER_FRONT_PRODUCT_ID \"" + Name + ".ldr\" 0 0 -40\r\n" + Extra + "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3001.dat\r\n").toUtf8());
@@ -789,12 +789,12 @@ void swTests::InstructionsCoverPlacedElementStays()
 		QProcess Process;
 		Process.setProcessEnvironment(ExportEnvironment);
 		Process.setProcessChannelMode(QProcess::MergedChannels);
-		Process.start(Binary, { Model.fileName(), "--export-pages", Folder.filePath(Name + "pages") });
+		Process.start(Binary, { Model.fileName(), "--export-pages", Directory.filePath(Name + "pages") });
 		Process.waitForFinished(120000);
 
-		const QStringList Files = QDir(Folder.filePath(Name + "pages")).entryList({ "*.png" }, QDir::Files, QDir::Name);
+		const QStringList Files = QDir(Directory.filePath(Name + "pages")).entryList({ "*.png" }, QDir::Files, QDir::Name);
 
-		return Files.isEmpty() ? QImage() : QImage(Folder.filePath(Name + "pages/" + Files.first()));
+		return Files.isEmpty() ? QImage() : QImage(Directory.filePath(Name + "pages/" + Files.first()));
 	};
 
 	const QImage Alone = Export("alone", QString());

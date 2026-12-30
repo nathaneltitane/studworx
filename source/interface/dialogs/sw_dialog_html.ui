@@ -3,7 +3,7 @@
  <class>swHTMLDialog</class>
  <widget class="QDialog" name="swHTMLDialog">
   <property name="whatsThis">
-   <string>&lt;p&gt;&lt;b&gt;Export HTML&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Create browser-viewable building instructions and PNG images in the output folder. Choose which models to include, how to organize the step pages, and where to show parts lists.&lt;/p&gt;&lt;p&gt;Keep the generated HTML and image files together when copying or sharing the instructions.&lt;/p&gt;</string>
+   <string>&lt;p&gt;&lt;b&gt;Export HTML&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Create browser-viewable building instructions and PNG images in the output directory. Choose which models to include, how to organize the step pages, and where to show parts lists.&lt;/p&gt;&lt;p&gt;Keep the generated HTML and image files together when copying or sharing the instructions.&lt;/p&gt;</string>
   </property>
   <property name="windowTitle">
    <string>HTML Options</string>
@@ -12,45 +12,45 @@
    <item>
     <widget class="QGroupBox" name="OutputGroup">
      <property name="whatsThis">
-      <string>&lt;p&gt;&lt;b&gt;Output Folder&lt;/b&gt;&lt;/p&gt;&lt;p&gt;The exporter writes the instruction pages and their images into a folder named after the model inside this folder, starting at index.html, so nothing else in this folder is touched.&lt;/p&gt;</string>
+      <string>&lt;p&gt;&lt;b&gt;Output Directory&lt;/b&gt;&lt;/p&gt;&lt;p&gt;The exporter writes the instruction pages and their images into a directory named after the model inside this directory, starting at index.html, so nothing else in this directory is touched.&lt;/p&gt;</string>
      </property>
      <property name="title">
       <string>Output</string>
      </property>
      <layout class="QGridLayout" name="OutputLayout">
       <item row="0" column="0">
-       <widget class="QLabel" name="OutputFolderLabel">
+       <widget class="QLabel" name="OutputDirectoryLabel">
         <property name="toolTip">
-         <string>Folder for the generated HTML pages and images.</string>
+         <string>Directory for the generated HTML pages and images.</string>
         </property>
         <property name="whatsThis">
-         <string>&lt;p&gt;&lt;b&gt;Output Folder&lt;/b&gt;&lt;/p&gt;&lt;p&gt;The exporter writes the instruction pages and their images into a folder named after the model inside this folder, starting at index.html, so nothing else in this folder is touched.&lt;/p&gt;</string>
+         <string>&lt;p&gt;&lt;b&gt;Output Directory&lt;/b&gt;&lt;/p&gt;&lt;p&gt;The exporter writes the instruction pages and their images into a directory named after the model inside this directory, starting at index.html, so nothing else in this directory is touched.&lt;/p&gt;</string>
         </property>
         <property name="text">
-         <string>Folder</string>
+         <string>Directory</string>
         </property>
         <property name="buddy">
-         <cstring>outputFolder</cstring>
+         <cstring>outputDirectory</cstring>
         </property>
        </widget>
       </item>
       <item row="0" column="1">
-       <widget class="QLineEdit" name="outputFolder">
+       <widget class="QLineEdit" name="outputDirectory">
         <property name="toolTip">
-         <string>Folder for the generated HTML pages and images.</string>
+         <string>Directory for the generated HTML pages and images.</string>
         </property>
         <property name="whatsThis">
-         <string>&lt;p&gt;&lt;b&gt;Output Folder&lt;/b&gt;&lt;/p&gt;&lt;p&gt;The exporter writes the instruction pages and their images into a folder named after the model inside this folder, starting at index.html, so nothing else in this folder is touched.&lt;/p&gt;</string>
+         <string>&lt;p&gt;&lt;b&gt;Output Directory&lt;/b&gt;&lt;/p&gt;&lt;p&gt;The exporter writes the instruction pages and their images into a directory named after the model inside this directory, starting at index.html, so nothing else in this directory is touched.&lt;/p&gt;</string>
         </property>
        </widget>
       </item>
       <item row="0" column="2">
-       <widget class="QToolButton" name="outputFolderBrowse">
+       <widget class="QToolButton" name="outputDirectoryBrowse">
         <property name="toolTip">
-         <string>Choose the folder for the exported instructions.</string>
+         <string>Choose the directory for the exported instructions.</string>
         </property>
         <property name="accessibleName">
-         <string>Choose Output Folder</string>
+         <string>Choose Output Directory</string>
         </property>
         <property name="text">
          <string>...</string>
@@ -410,8 +410,8 @@
   </layout>
  </widget>
  <tabstops>
-  <tabstop>outputFolder</tabstop>
-  <tabstop>outputFolderBrowse</tabstop>
+  <tabstop>outputDirectory</tabstop>
+  <tabstop>outputDirectoryBrowse</tabstop>
   <tabstop>allModels</tabstop>
   <tabstop>currentModelSubmodels</tabstop>
   <tabstop>currentModelOnly</tabstop>

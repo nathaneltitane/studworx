@@ -251,7 +251,7 @@ swPartsList swPartsLibrary::ResolveMovedParts(const swPartsList& PartsList)
 	return MovedList;
 }
 
-swPartDataReference swPartsLibrary::AcquirePartData(const char* PartName, Project* CurrentProject, bool CreateMissing, bool SearchProjectFolder)
+swPartDataReference swPartsLibrary::AcquirePartData(const char* PartName, Project* CurrentProject, bool CreateMissing, bool SearchProjectDirectory)
 {
 	Q_ASSERT(QThread::currentThread() == thread());
 
@@ -261,7 +261,7 @@ swPartDataReference swPartsLibrary::AcquirePartData(const char* PartName, Projec
 	if (swPartData* PartData = FindPartData(PartName, CurrentProject))
 		return swPartDataReference(PartData, this);
 
-	if (CurrentProject && SearchProjectFolder && !CurrentProject->GetFileName().isEmpty())
+	if (CurrentProject && SearchProjectDirectory && !CurrentProject->GetFileName().isEmpty())
 		ProjectPath = QFileInfo(CurrentProject->GetFileName()).absolutePath();
 
 	if (!ProjectPath.isEmpty())
@@ -334,11 +334,11 @@ bool swPartsLibrary::RemapProjectPartData(swPartData* PartData, const QString& P
 	return true;
 }
 
-swTextureReference swPartsLibrary::AcquireTexture(const char* TextureName, Project* CurrentProject, bool SearchProjectFolder)
+swTextureReference swPartsLibrary::AcquireTexture(const char* TextureName, Project* CurrentProject, bool SearchProjectDirectory)
 {
 	QString ProjectPath;
 
-	if (SearchProjectFolder && CurrentProject)
+	if (SearchProjectDirectory && CurrentProject)
 	{
 		QString FileName = CurrentProject->GetFileName();
 
@@ -419,7 +419,7 @@ swFileSource swPartsLibrary::ResolveTextureSource(const char* TextureName, const
 	swFileSource Source;
 	const QString Name = QString::fromLatin1(TextureName);
 	const QString Candidates[] = { QLatin1String("textures/") + Name, Name };
-	const QString Folders[] = { QStringLiteral("p/"), QStringLiteral("parts/"), QStringLiteral("models/"), QStringLiteral("unofficial/p/"), QStringLiteral("unofficial/parts/") };
+	const QString Directories[] = { QStringLiteral("p/"), QStringLiteral("parts/"), QStringLiteral("models/"), QStringLiteral("unofficial/p/"), QStringLiteral("unofficial/parts/") };
 
 	// finish prefixed paths first
 	for (const QString& Candidate : Candidates)
@@ -451,13 +451,13 @@ swFileSource swPartsLibrary::ResolveTextureSource(const char* TextureName, const
 		if (!Source.FilePath.isEmpty())
 			break;
 
-		for (const QString& Folder : Folders)
+		for (const QString& Directory : Directories)
 		{
-			const bool Unofficial = Folder.startsWith(QLatin1String("unofficial/"));
+			const bool Unofficial = Directory.startsWith(QLatin1String("unofficial/"));
 
 			if (!ArchiveLibrary)
 			{
-				const QString EntryName = QDir::cleanPath(Folder + Candidate + QLatin1String(".png")).toUpper();
+				const QString EntryName = QDir::cleanPath(Directory + Candidate + QLatin1String(".png")).toUpper();
 				const auto Entry = mTextureDiskEntries.find(EntryName);
 
 				if (Entry != mTextureDiskEntries.end())
@@ -467,16 +467,16 @@ swFileSource swPartsLibrary::ResolveTextureSource(const char* TextureName, const
 				}
 			}
 
-			// folders also read the unofficial archive
+			// directories also read the unofficial archive
 			if (ArchiveLibrary || (Unofficial && mZipFiles[static_cast<int>(swZipFileType::Unofficial)]))
 			{
 				const int Type = static_cast<int>(Unofficial ? swZipFileType::Unofficial : swZipFileType::Official);
 				QString EntryName;
 
 				if (Unofficial)
-					EntryName = Folder.mid(11) + Candidate + QLatin1String(".png");
+					EntryName = Directory.mid(11) + Candidate + QLatin1String(".png");
 				else
-					EntryName = QLatin1String("ldraw/") + Folder + Candidate + QLatin1String(".png");
+					EntryName = QLatin1String("ldraw/") + Directory + Candidate + QLatin1String(".png");
 
 				const std::map<QString, int>& Entries = mTextureArchiveEntries[Type];
 				const auto Entry = Entries.find(QDir::cleanPath(EntryName).toUpper());
@@ -1059,22 +1059,22 @@ bool swPartsLibrary::OpenDirectory(const QDir& LibraryDir, bool ShowProgress)
 {
 	mTextureDiskEntries.clear();
 
-	const QLatin1String BaseFolders[] = { QLatin1String(""), QLatin1String("unofficial/") };
-	constexpr int NumBaseFolders = SW_ARRAY_COUNT(BaseFolders);
+	const QLatin1String BaseDirectories[] = { QLatin1String(""), QLatin1String("unofficial/") };
+	constexpr int NumBaseDirectories = SW_ARRAY_COUNT(BaseDirectories);
 
-	QFileInfoList FileLists[NumBaseFolders];
+	QFileInfoList FileLists[NumBaseDirectories];
 
-	for (unsigned int BaseFolderIdx = 0; BaseFolderIdx < NumBaseFolders; BaseFolderIdx++)
+	for (unsigned int BaseDirectoryIdx = 0; BaseDirectoryIdx < NumBaseDirectories; BaseDirectoryIdx++)
 	{
-		QString ParstPath = QDir(LibraryDir.absoluteFilePath(BaseFolders[BaseFolderIdx])).absoluteFilePath(QLatin1String("parts/"));
+		QString ParstPath = QDir(LibraryDir.absoluteFilePath(BaseDirectories[BaseDirectoryIdx])).absoluteFilePath(QLatin1String("parts/"));
 		QDir Dir = QDir(ParstPath, QLatin1String("*.dat"), QDir::SortFlags(QDir::Name | QDir::IgnoreCase), QDir::Files | QDir::Hidden | QDir::Readable);
-		FileLists[BaseFolderIdx] = Dir.entryInfoList();
+		FileLists[BaseDirectoryIdx] = Dir.entryInfoList();
 	}
 
-	if (FileLists[static_cast<int>(swLibraryFolderType::Official)].isEmpty())
+	if (FileLists[static_cast<int>(swLibraryDirectoryType::Official)].isEmpty())
 		return false;
 
-	mHasUnofficial = !FileLists[static_cast<int>(swLibraryFolderType::Unofficial)].isEmpty();
+	mHasUnofficial = !FileLists[static_cast<int>(swLibraryDirectoryType::Unofficial)].isEmpty();
 	ReadDirectoryDescriptions(FileLists, ShowProgress);
 
 	constexpr std::pair<const char*, bool> PrimitiveDirectories[] =
@@ -1083,12 +1083,12 @@ bool swPartsLibrary::OpenDirectory(const QDir& LibraryDir, bool ShowProgress)
 		{ "parts/s/", true }
 	};
 
-	for (unsigned int BaseFolderIdx = 0; BaseFolderIdx < SW_ARRAY_COUNT(BaseFolders); BaseFolderIdx++)
+	for (unsigned int BaseDirectoryIdx = 0; BaseDirectoryIdx < SW_ARRAY_COUNT(BaseDirectories); BaseDirectoryIdx++)
 	{
 		std::unique_ptr<swLibrarySource> Source(new swLibrarySource);
 		Source->Type = swLibrarySourceType::Library;
 
-		QDir BaseDir(LibraryDir.absoluteFilePath(QLatin1String(BaseFolders[BaseFolderIdx])));
+		QDir BaseDir(LibraryDir.absoluteFilePath(QLatin1String(BaseDirectories[BaseDirectoryIdx])));
 
 		for (const auto& [Path, SubFile] : PrimitiveDirectories)
 		{
@@ -1105,10 +1105,10 @@ bool swPartsLibrary::OpenDirectory(const QDir& LibraryDir, bool ShowProgress)
 				if (Name.size() <= 4 || Name.compare(Name.size() - 4, 4, ".DAT"))
 					continue;
 
-				if (BaseFolderIdx > 0 && FindPrimitive(Name.c_str()))
+				if (BaseDirectoryIdx > 0 && FindPrimitive(Name.c_str()))
 					continue;
 
-				if (BaseFolderIdx == static_cast<int>(swLibraryFolderType::Unofficial))
+				if (BaseDirectoryIdx == static_cast<int>(swLibraryDirectoryType::Unofficial))
 					mHasUnofficial = true;
 
 				Source->Primitives[Name] = std::make_unique<swLibraryPrimitive>(std::move(FileName), RelativeName, swZipFileType::Count, 0, !SubFile && IsStudPrimitive(Name.c_str()), IsStudStylePrimitive(Name.c_str()), SubFile);
@@ -1496,7 +1496,7 @@ swResult<void> swPartsLibrary::LoadPrimitiveData(swLibraryPrimitive* Primitive)
 
 	if (mZipFiles[static_cast<int>(swZipFileType::Official)] && Primitive->mStud && !Primitive->mStudStyle)
 	{
-		// todo low lod for folder libraries
+		// todo low lod for directory libraries
 		if (strncmp(Primitive->mName, "8/", 2))
 		{
 			char Name[SW_PART_NAME_LENGTH];

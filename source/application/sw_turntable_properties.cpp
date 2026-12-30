@@ -19,14 +19,14 @@ static const std::vector<swTurntablePropertyInformation> gTurntableProperties =
 		QT_TRANSLATE_NOOP("swApplication", "Set the axis the model turns around, z turns it upright.")
 	},
 	{
-		swTurntableProperty::Folders, SW_PROFILE_TURNTABLE_FOLDERS, "--turntable-folders", { "top", "all" },
-		{ QT_TRANSLATE_NOOP("swPreferencesDialog", "Top Folder"), QT_TRANSLATE_NOOP("swPreferencesDialog", "All Folders") }, 0, 0, nullptr, nullptr,
-		QT_TRANSLATE_NOOP("swApplication", "Read models from the folder only, or from its subfolders too.")
+		swTurntableProperty::Directories, SW_PROFILE_TURNTABLE_DIRECTORIES, "--turntable-directories", { "top", "all" },
+		{ QT_TRANSLATE_NOOP("swPreferencesDialog", "Top Directory"), QT_TRANSLATE_NOOP("swPreferencesDialog", "All Directories") }, 0, 0, nullptr, nullptr,
+		QT_TRANSLATE_NOOP("swApplication", "Read models from the directory only, or from its subdirectories too.")
 	},
 	{
 		swTurntableProperty::Order, SW_PROFILE_TURNTABLE_ORDER, "--turntable-order", { "random", "name" },
 		{ QT_TRANSLATE_NOOP("swPreferencesDialog", "Random"), QT_TRANSLATE_NOOP("swPreferencesDialog", "Name") }, 0, 0, nullptr, nullptr,
-		QT_TRANSLATE_NOOP("swApplication", "Show the models of a folder at random, every model once before any repeats, or by name.")
+		QT_TRANSLATE_NOOP("swApplication", "Show the models of a directory at random, every model once before any repeats, or by name.")
 	},
 	{
 		swTurntableProperty::Change, SW_PROFILE_TURNTABLE_CHANGE, "--turntable-change", {}, {}, 0, 3600, QT_TRANSLATE_NOOP("swApplication", "<seconds>"), QT_TRANSLATE_NOOP("swPreferencesDialog", "s"),
@@ -72,8 +72,8 @@ int swGetTurntableValue(const swPreferences& Preferences, swTurntableProperty Pr
 	case swTurntableProperty::Axis:
 		return static_cast<int>(Preferences.mTurntableAxis);
 
-	case swTurntableProperty::Folders:
-		return static_cast<int>(Preferences.mTurntableFolders);
+	case swTurntableProperty::Directories:
+		return static_cast<int>(Preferences.mTurntableDirectories);
 
 	case swTurntableProperty::Order:
 		return static_cast<int>(Preferences.mTurntableOrder);
@@ -126,8 +126,8 @@ void swSetTurntableValue(swPreferences& Preferences, swTurntableProperty Propert
 		Preferences.mTurntableAxis = static_cast<swTurntableAxis>(Value);
 		break;
 
-	case swTurntableProperty::Folders:
-		Preferences.mTurntableFolders = static_cast<swTurntableFolders>(Value);
+	case swTurntableProperty::Directories:
+		Preferences.mTurntableDirectories = static_cast<swTurntableDirectories>(Value);
 		break;
 
 	case swTurntableProperty::Order:
@@ -200,7 +200,7 @@ std::optional<int> swParseTurntableValue(swTurntableProperty Property, const QSt
 // use to write the command line help of the turntable options
 QString swGetTurntableHelp()
 {
-	QString Help = QCoreApplication::translate("swApplication", "  %1 [path]: Show a model, or the models of a folder, turning full screen until any input, the turntable folder of the preferences without a path. The options below default to the turntable preferences.\n").arg(QLatin1String(SW_TURNTABLE_OPTION));
+	QString Help = QCoreApplication::translate("swApplication", "  %1 [path]: Show a model, or the models of a directory, turning full screen until any input, the turntable directory of the preferences without a path. The options below default to the turntable preferences.\n").arg(QLatin1String(SW_TURNTABLE_OPTION));
 
 	for (const swTurntablePropertyInformation& Information : gTurntableProperties)
 	{
@@ -229,7 +229,7 @@ QString swGetTurntableHelp()
 
 void swLoadTurntablePreferences(swPreferences& Preferences)
 {
-	Preferences.mTurntableFolder = swGetProfileString(SW_PROFILE_TURNTABLE_FOLDER);
+	Preferences.mTurntableDirectory = swGetProfileString(SW_PROFILE_TURNTABLE_DIRECTORY);
 
 	for (const swTurntablePropertyInformation& Information : gTurntableProperties)
 		swSetTurntableValue(Preferences, Information.mProperty, swGetProfileInteger(Information.mProfileKey));
@@ -237,7 +237,7 @@ void swLoadTurntablePreferences(swPreferences& Preferences)
 
 void swSaveTurntablePreferences(const swPreferences& Preferences)
 {
-	swSetProfileString(SW_PROFILE_TURNTABLE_FOLDER, Preferences.mTurntableFolder);
+	swSetProfileString(SW_PROFILE_TURNTABLE_DIRECTORY, Preferences.mTurntableDirectory);
 
 	for (const swTurntablePropertyInformation& Information : gTurntableProperties)
 		swSetProfileInteger(Information.mProfileKey, swGetTurntableValue(Preferences, Information.mProperty));
@@ -247,7 +247,7 @@ void swSaveTurntablePreferences(const swPreferences& Preferences)
 void swApplyTurntableOptions(swPreferences& Preferences, const swTurntableOptions& Options)
 {
 	if (!Options.mPath.isEmpty())
-		Preferences.mTurntableFolder = Options.mPath;
+		Preferences.mTurntableDirectory = Options.mPath;
 
 	for (const swTurntablePropertyInformation& Information : gTurntableProperties)
 	{

@@ -161,7 +161,7 @@ QToolButton* swAddPanelOptionsButton(QWidget* Row, QMenu* Menu, const QString& T
 enum class swPaintedIcon
 {
 	Gear,
-	Folder,
+	Directory,
 	FileNew,
 	FileSave,
 	EditUndo,
@@ -254,7 +254,7 @@ QPoint swGetPopupPosition(const QPoint& Position, const QSize& Size, const QPoin
 #include <windows.h>
 
 int swTerminateChildProcess(QWidget* Parent, const qint64 Pid, const qint64 Ppid);
-bool swRunElevatedProcess(const LPCWSTR ExeName, const LPCWSTR Arguments, const LPCWSTR WorkingFolder);
+bool swRunElevatedProcess(const LPCWSTR ExeName, const LPCWSTR Arguments, const LPCWSTR WorkingDirectory);
 
 #endif
 

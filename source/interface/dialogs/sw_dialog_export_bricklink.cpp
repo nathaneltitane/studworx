@@ -93,7 +93,7 @@ swBrickLinkExportDialog::swBrickLinkExportDialog(QWidget* Parent)
 
 	ExceptionsGroup->setWhatsThis(tr("<p><b>Part Exceptions</b></p><p>Each row replaces the BrickLink number of a library part, for parts the mapping gets wrong or BrickLink does not know. Exceptions come before the mapping and the moved part numbers.</p><p>The rows are saved to the exceptions file when exporting, one part and its BrickLink number a line. The file can also be edited as comma or tab separated text.</p>"));
 
-	const QString ExceptionsHelp = tr("The comma or tab separated file the part exceptions are kept in, the StudWorx data folder keeps it when empty.");
+	const QString ExceptionsHelp = tr("The comma or tab separated file the part exceptions are kept in, the StudWorx data directory keeps it when empty.");
 	QLabel* ExceptionsLabel = new QLabel(tr("Exceptions"), ExceptionsGroup);
 	mExceptionsEdit = new QLineEdit(Options.ExceptionsPath, ExceptionsGroup);
 	mExceptionsEdit->setPlaceholderText(swGetBrickLinkExceptionsPath(QString()));

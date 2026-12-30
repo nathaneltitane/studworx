@@ -78,8 +78,8 @@ static int swTurntableNameCompare(const QString& First, const QString& Second)
 	return First.compare(Second);
 }
 
-// use to read one model file or every model of a folder, sorted by name so both orders start from the same list
-void swTurntableSelection::SetSource(const QString& Path, swTurntableFolders Folders, swTurntableOrder Order)
+// use to read one model file or every model of a directory, sorted by name so both orders start from the same list
+void swTurntableSelection::SetSource(const QString& Path, swTurntableDirectories Directories, swTurntableOrder Order)
 {
 	mFiles.clear();
 	mQueue.clear();
@@ -97,7 +97,7 @@ void swTurntableSelection::SetSource(const QString& Path, swTurntableFolders Fol
 		for (const QString& Suffix : gTurntableModelSuffixes)
 			Patterns.append(QLatin1String("*.") + Suffix);
 
-		const QDirIterator::IteratorFlags Flags = Folders == swTurntableFolders::All ? QDirIterator::Subdirectories | QDirIterator::FollowSymlinks : QDirIterator::NoIteratorFlags;
+		const QDirIterator::IteratorFlags Flags = Directories == swTurntableDirectories::All ? QDirIterator::Subdirectories | QDirIterator::FollowSymlinks : QDirIterator::NoIteratorFlags;
 		QDirIterator FileIterator(SourceInfo.absoluteFilePath(), Patterns, QDir::Files | QDir::Readable, Flags);
 
 		while (FileIterator.hasNext())

@@ -115,7 +115,7 @@ bool swBrickLinkMappingExists()
 	return MappingPath.isEmpty() || QFileInfo(MappingPath).isFile();
 }
 
-// use to name the exceptions file, the data folder keeps it until one is set
+// use to name the exceptions file, the data directory keeps it until one is set
 QString swGetBrickLinkExceptionsPath(const QString& FileName)
 {
 	if (!FileName.trimmed().isEmpty())

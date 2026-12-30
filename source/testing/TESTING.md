@@ -29,14 +29,14 @@ that translucent pixels keep their color and opaque images keep the background
 (rendered offscreen, or on the running display with `SW_TEST_NATIVE_DISPLAY=1`).
 A long bar saved with `--camera-orbit` from the side and from the end must stay
 centered and keep its height, where `--camera-angles` zooms in on the end.
-The turntable folder source must list every model type the open dialog lists in
-natural name order under the C locale too, read subfolders only with all folders, wrap around in name
+The turntable directory source must list every model type the open dialog lists in
+natural name order under the C locale too, read subdirectories only with all directories, wrap around in name
 order, show every model once before any repeats in random order without starting
 a round with the model just shown, and never pick a skipped file again. With
 `SW_TEST_BINARY` set, the turntable options must refuse unknown and out of range
 values, settings without `--turntable`, a missing path and exports in the same run,
-the help must list every turntable option, and `--turntable` on a folder must show
-its models in name order every second, skipping an empty file, and fail on a folder
+the help must list every turntable option, and `--turntable` on a directory must show
+its models in name order every second, skipping an empty file, and fail on a directory
 with no model to show.
 Keyboard shortcuts imported for the Poses and Joints panels must export again on
 the same panels.
@@ -51,13 +51,13 @@ A part whose description reads `~Moved to` must leave the BrickLink and CSV
 exports as the part it moved to, merged into one lot with it.
 Part exceptions given with `--bricklink-exceptions` must replace the mapping
 and come before moved part numbers, read from comma, quoted and tab separated lines.
-An HTML export into a folder that already holds a file must add only a folder
+An HTML export into a directory that already holds a file must add only a directory
 named after the model, with a styled `index.html` as its entry page that holds
 the first instructions page image and a `step-1` anchor, and with a Landscape
 Display the page image must be saved at twice the size `index.html` shows it. A style sheet in the profile must replace the built-in one, the built-in one must name the feature of each block in a comment set apart by blank lines,
 and a step model box Corner Radius must round the page cards.
 `--export-pdf` without a file name must save a PDF beside the model holding
-one sheet per instructions page, and `--export-pages` into a missing folder must make it
+one sheet per instructions page, and `--export-pages` into a missing directory must make it
 and save one PNG per page at the page setup size, named after the model with its page number.
 `--flatten` must replace a submodel inside a moved and turned submodel with its
 parts at their world positions, with color 16 parts taking the color of the submodel above,
@@ -80,7 +80,7 @@ leave the grid alone.
 A step view test turns the camera to absolute and relative angles and reads
 them back, so a saved step view never comes back mirrored, and checks that
 absolute zero looks at the front and relative zero is the home view.
-A profile test writes settings inside a batch, in a temporary settings folder,
+A profile test writes settings inside a batch, in a temporary settings directory,
 and checks that they read back at once, that a nested batch and a removed key
 behave, and that the file is written only when the batch ends. A first start
 must give every setting a line in the settings file and keep a value already set.

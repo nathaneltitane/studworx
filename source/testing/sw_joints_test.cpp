@@ -72,11 +72,11 @@ void swTests::PoseSavesAndLoads()
 	if (Binary.isEmpty())
 		QSKIP("SW_TEST_BINARY is not set");
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
-	QVERIFY(QDir(Folder.path()).mkpath("library/parts"));
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
+	QVERIFY(QDir(Directory.path()).mkpath("library/parts"));
 
-	QFile Part(Folder.filePath("library/parts/3001.dat"));
+	QFile Part(Directory.filePath("library/parts/3001.dat"));
 	QVERIFY(Part.open(QIODevice::WriteOnly));
 	Part.write("0 Brick  2 x  4\r\n0 Name: 3001.dat\r\n4 16 -40 0 -20 40 0 -20 40 0 20 -40 0 20\r\n");
 	Part.close();
@@ -89,25 +89,25 @@ void swTests::PoseSavesAndLoads()
 	const QByteArray SecondJoint = "0 !SW JOINT PART HINGE 5 6 7 1 0 0 15 0 0";
 	const QByteArray SecondPose = "0 !SW JOINT MODEL \"Open\" \"main.ldr\" 0 15 0 0 1";
 
-	QFile Model(Folder.filePath("model.mpd"));
+	QFile Model(Directory.filePath("model.mpd"));
 	QVERIFY(Model.open(QIODevice::WriteOnly));
 	Model.write("0 FILE main.ldr\r\n0 main\r\n" + Pose + "\r\n" + SecondPose + "\r\n" + OldPose + "\r\n" + Joint + "\r\n" + SecondJoint + "\r\n1 4 0 0 0 1 0 0 0 1 0 0 0 1 sub.ldr\r\n0 NOFILE\r\n0 FILE sub.ldr\r\n1 1 0 0 0 1 0 0 0 1 0 0 0 1 3001.dat\r\n0 NOFILE\r\n");
 	Model.close();
 
 	QProcessEnvironment SaveEnvironment = Environment;
-	SaveEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath("config"));
-	SaveEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-	SaveEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+	SaveEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath("config"));
+	SaveEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+	SaveEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 	SaveEnvironment.insert("QT_QPA_PLATFORM", "offscreen");
 
 	QProcess Save;
 	Save.setProcessEnvironment(SaveEnvironment);
 	Save.setProcessChannelMode(QProcess::MergedChannels);
-	Save.start(Binary, { "--library", Folder.filePath("library"), Model.fileName(), "--undo", Folder.filePath("saved.mpd") });
+	Save.start(Binary, { "--library", Directory.filePath("library"), Model.fileName(), "--undo", Directory.filePath("saved.mpd") });
 	QVERIFY(Save.waitForFinished(120000));
 	QVERIFY2(Save.exitCode() == 0, Save.readAll().constData());
 
-	QFile Saved(Folder.filePath("saved.mpd"));
+	QFile Saved(Directory.filePath("saved.mpd"));
 	QVERIFY(Saved.open(QIODevice::ReadOnly));
 	const QStringList Lines = QString::fromUtf8(Saved.readAll()).split("\r\n");
 
@@ -131,11 +131,11 @@ void swTests::LockedJointSavesAndLoads()
 	if (Binary.isEmpty())
 		QSKIP("SW_TEST_BINARY is not set");
 
-	QTemporaryDir Folder;
-	QVERIFY(Folder.isValid());
-	QVERIFY(QDir(Folder.path()).mkpath("library/parts"));
+	QTemporaryDir Directory;
+	QVERIFY(Directory.isValid());
+	QVERIFY(QDir(Directory.path()).mkpath("library/parts"));
 
-	QFile Part(Folder.filePath("library/parts/3001.dat"));
+	QFile Part(Directory.filePath("library/parts/3001.dat"));
 	QVERIFY(Part.open(QIODevice::WriteOnly));
 	Part.write("0 Brick  2 x  4\r\n0 Name: 3001.dat\r\n4 16 -40 0 -20 40 0 -20 40 0 20 -40 0 20\r\n");
 	Part.close();
@@ -143,25 +143,25 @@ void swTests::LockedJointSavesAndLoads()
 	const QByteArray Locked = "0 !SW JOINT PART HINGE 1 2 3 0 0 1 0 0 30 LOCK";
 	const QByteArray Plain = "0 !SW JOINT PART HINGE 5 6 7 1 0 0 15 0 0";
 
-	QFile Model(Folder.filePath("model.mpd"));
+	QFile Model(Directory.filePath("model.mpd"));
 	QVERIFY(Model.open(QIODevice::WriteOnly));
 	Model.write("0 FILE main.ldr\r\n0 main\r\n" + Locked + "\r\n" + Plain + "\r\n1 4 0 0 0 1 0 0 0 1 0 0 0 1 sub.ldr\r\n0 NOFILE\r\n0 FILE sub.ldr\r\n1 1 0 0 0 1 0 0 0 1 0 0 0 1 3001.dat\r\n0 NOFILE\r\n");
 	Model.close();
 
 	QProcessEnvironment SaveEnvironment = Environment;
-	SaveEnvironment.insert("XDG_CONFIG_HOME", Folder.filePath("config"));
-	SaveEnvironment.insert("XDG_DATA_HOME", Folder.filePath("data"));
-	SaveEnvironment.insert("XDG_CACHE_HOME", Folder.filePath("cache"));
+	SaveEnvironment.insert("XDG_CONFIG_HOME", Directory.filePath("config"));
+	SaveEnvironment.insert("XDG_DATA_HOME", Directory.filePath("data"));
+	SaveEnvironment.insert("XDG_CACHE_HOME", Directory.filePath("cache"));
 	SaveEnvironment.insert("QT_QPA_PLATFORM", "offscreen");
 
 	QProcess Save;
 	Save.setProcessEnvironment(SaveEnvironment);
 	Save.setProcessChannelMode(QProcess::MergedChannels);
-	Save.start(Binary, { "--library", Folder.filePath("library"), Model.fileName(), "--undo", Folder.filePath("saved.mpd") });
+	Save.start(Binary, { "--library", Directory.filePath("library"), Model.fileName(), "--undo", Directory.filePath("saved.mpd") });
 	QVERIFY(Save.waitForFinished(120000));
 	QVERIFY2(Save.exitCode() == 0, Save.readAll().constData());
 
-	QFile Saved(Folder.filePath("saved.mpd"));
+	QFile Saved(Directory.filePath("saved.mpd"));
 	QVERIFY(Saved.open(QIODevice::ReadOnly));
 	const QStringList Lines = QString::fromUtf8(Saved.readAll()).split("\r\n");
 

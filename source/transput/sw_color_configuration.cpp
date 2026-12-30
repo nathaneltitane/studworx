@@ -11,7 +11,7 @@
 static const QString swColorConfigurationStandardName = QStringLiteral("LDConfig.ldr");
 static const QString swColorConfigurationAlternateName = QStringLiteral("LDCfgalt.ldr");
 static const QString swColorConfigurationUrl = QStringLiteral("https://library.ldraw.org/library/official/%1");
-static const QString swColorConfigurationArchiveFolder = QStringLiteral("ldraw/%1");
+static const QString swColorConfigurationArchiveDirectory = QStringLiteral("ldraw/%1");
 static const QString swColorConfigurationStandardResource = QStringLiteral(":/resources/data/ldraw-color-configuration.ldr");
 static const QString swColorConfigurationAlternateResource = QStringLiteral(":/resources/data/ldraw-color-configuration-alternate.ldr");
 
@@ -102,13 +102,13 @@ static QByteArray swReadLibraryColorConfiguration(const QString& OfficialName)
 		swZipFile ZipFile;
 		swMemoryFile ColorFile;
 
-		if (!File->Open(QIODevice::ReadOnly) || !ZipFile.OpenRead(std::move(File)) || !ZipFile.ExtractFile(swColorConfigurationArchiveFolder.arg(OfficialName).toLatin1().constData(), ColorFile))
+		if (!File->Open(QIODevice::ReadOnly) || !ZipFile.OpenRead(std::move(File)) || !ZipFile.ExtractFile(swColorConfigurationArchiveDirectory.arg(OfficialName).toLatin1().constData(), ColorFile))
 			return QByteArray();
 
 		return QByteArray(reinterpret_cast<const char*>(ColorFile.mBuffer), static_cast<int>(ColorFile.GetLength()));
 	}
 
-	// folder libraries may use any case
+	// directory libraries may use any case
 	const QDir LibraryDir(LibraryPath);
 	const QStringList FileNames = LibraryDir.entryList(QStringList(OfficialName), QDir::Files);
 

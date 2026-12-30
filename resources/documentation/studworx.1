@@ -296,7 +296,7 @@ Without it the exceptions file set in the Export BrickLink dialog is used.
 .TP
 \fB\-\-export\-html \fR[\fIpath\fR]
 .br
-Creates HTML instructions in a folder named after the model inside \fIpath\fR, starting at index.html.
+Creates HTML instructions in a directory named after the model inside \fIpath\fR, starting at index.html.
 With Single Page set in the Export HTML dialog, index.html scrolls through the Instructions window pages with #page-N and #step-N links and First, Previous, Next and Last Page arrows on the right, left or bottom edge, laid out for the shape chosen in Display and saved at twice the shown size. Background Color fills the step images, transparent when its alpha is zero, and Override Instructions Settings applies it, the Parts List choices and the Settings Overrides colors to the Single Page export.
 Single Page cards round their corners like the Corner Radius of the step model box, and Edit Style Sheet replaces the CSS of the pages, with comments naming the feature of each block.
 
@@ -318,7 +318,7 @@ Renders the model with POV-Ray 3.7 or newer into a PNG picture, using the POV-Ra
 .TP
 \fB\-\-turntable \fR[\fIpath\fR]
 .br
-Shows the model, or the models of the folder, or without a path the models of the turntable folder set in the preferences, turning full screen on its own without the main window until any key, click or mouse movement, like the idle turntable. The turntable options below default to the Turntable settings of the Views preferences. Prints the name of each model it shows, skips files that show nothing and exits with an error when no model can be shown. It cannot be combined with saving or exporting.
+Shows the model, or the models of the directory, or without a path the models of the turntable directory set in the preferences, turning full screen on its own without the main window until any key, click or mouse movement, like the idle turntable. The turntable options below default to the Turntable settings of the Views preferences. Prints the name of each model it shows, skips files that show nothing and exits with an error when no model can be shown. It cannot be combined with saving or exporting.
 
 .TP
 \fB\-\-turntable\-turn\-time \fIseconds
@@ -331,14 +331,14 @@ Sets how long the model takes for one full turn, between 5 and 600 seconds.
 Sets the axis the model turns around, z turns it upright.
 
 .TP
-\fB\-\-turntable\-folders \fItop|all
+\fB\-\-turntable\-directories \fItop|all
 .br
-Reads the models of the folder only, or of its subfolders too.
+Reads the models of the directory only, or of its subdirectories too.
 
 .TP
 \fB\-\-turntable\-order \fIrandom|name
 .br
-Shows the models of a folder at random, every model once before any repeats, or by name.
+Shows the models of a directory at random, every model once before any repeats, or by name.
 
 .TP
 \fB\-\-turntable\-change \fIseconds
@@ -409,7 +409,7 @@ Output version information and exit.
 Display this help message and exit.
 
 .SH ENVIRONMENT
-``LDRAW_DIRECTORY'' may be set to the parts library folder or archive, and
+``LDRAW_DIRECTORY'' may be set to the parts library directory or archive, and
 overrides the library set in the preferences. ``LDRAWDIR'' is read when
 ``LDRAW_DIRECTORY'' is not set. The same library is passed on to Blender.
 .PP
@@ -429,7 +429,7 @@ This will start StudWorx, load the file "car.ldr", create a png called
 .PP
  $ studworx \-\-turntable ~/Models \-\-turntable\-change 60
 .PP
-This will show a random model of the folder "~/Models" turning full screen on
+This will show a random model of the directory "~/Models" turning full screen on
 every screen, a different one on each, changing every minute until any input.
 
 .SH FILES

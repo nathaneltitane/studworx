@@ -52,7 +52,7 @@ done
 windeployqt --release "${directory_package}/StudWorx.exe"
 cp "$(cygpath -u "${VCToolsRedistDir}")vc_redist.x64.exe" "${directory_package}/"
 
-# list every staged file and folder for the uninstaller, contents before their folder
+# list every staged file and directory for the uninstaller, contents before their directory
 file_uninstall="${directory_build}/uninstall.nsh"
 : > "${file_uninstall}"
 

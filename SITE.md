@@ -62,8 +62,8 @@ Models are plain LDraw text files in LeoCAD's format, so they open in either pro
 - **Print.** File > Print prints the current model view through the system print dialog, with a Preview button where the dialog allows it.
 - **Missing and moved parts.** When a model uses parts the library can't find or has renumbered, StudWorx lists them and offers a replacement for each, swapped everywhere in one click and saved right away, unless you turn that off. Until then a missing part shows as a plain brick with a red outline, and the Steps panel paints it and its submodel red. Closed the list too soon? The File menu brings it back.
 - **Thumbnails.** Model thumbnails in file managers, from a KDE thumbnail plugin or the desktop thumbnailer. In Dolphin, a model spins around when you hover it, or stays still if you choose so in Preferences, and the Information panel shows its title, author and how many parts, steps and models it has.
-- **Parts library.** Downloaded on the first start as the official LDraw complete.zip, or chosen from an archive you already have, and reloaded with File > Reload Library. An unofficial parts folder can be added beside it.
-- **Command line.** Render images, transparent images with --transparent and POV-Ray renders, and import or export settings, shortcuts and categories without opening a window. See man studworx. [L²CU](https://l2cu.app), the LDraw command line utility for Linux based systems, drives these renders and exports for whole folders of models.
+- **Parts library.** Downloaded on the first start as the official LDraw complete.zip, or chosen from an archive you already have, and reloaded with File > Reload Library. An unofficial parts directory can be added beside it.
+- **Command line.** Render images, transparent images with --transparent and POV-Ray renders, and import or export settings, shortcuts and categories without opening a window. See man studworx. [L²CU](https://l2cu.app), the LDraw command line utility for Linux based systems, drives these renders and exports for whole directories of models.
 - **Exit.** File > Exit asks to save each changed model before StudWorx closes.
 
 ### Command line
@@ -89,9 +89,9 @@ studworx model.ldr opens a model. The options below work without opening the mai
 | --export-wavefront, --export-3ds, --export-collada, --export-kmz, --export-csv, --export-bricklink, --export-html, --export-povray | Export Wavefront, 3D Studio, COLLADA, KMZ, CSV, BrickLink, HTML and POV-Ray files, each with an optional file name |
 | --kmz-geometry | Keep every part or only the visible surfaces in KMZ exports |
 | --export-pdf | Print the instruction pages to a PDF file, with an optional file name |
-| --export-pages | Save each instruction page as a picture, with an optional folder |
+| --export-pages | Save each instruction page as a picture, with an optional directory |
 | --render-povray | Render with POV-Ray, with an optional file name |
-| --turntable, --turntable-turn-time, --turntable-axis, --turntable-folders, --turntable-order, --turntable-change, --turntable-screens, --turntable-models, --turntable-frame-rate | Show a model or a folder of models turning full screen on their own until any input, for example as a screen saver, with the turntable settings of the preferences or your own |
+| --turntable, --turntable-turn-time, --turntable-axis, --turntable-directories, --turntable-order, --turntable-change, --turntable-screens, --turntable-models, --turntable-frame-rate | Show a model or a directory of models turning full screen on their own until any input, for example as a screen saver, with the turntable settings of the preferences or your own |
 | --import-settings, --export-settings | Settings as an ini file |
 | --import-keyboard-shortcuts, --export-keyboard-shortcuts, --import-mouse-shortcuts, --export-mouse-shortcuts | Keyboard and mouse shortcuts |
 | --import-categories, --export-categories | Part categories |
@@ -346,8 +346,8 @@ Look at a model from any side, see inside it without changing it, and measure it
 - **Grids.** A base grid under the model and height grids beside it grow with the model, so you can always see how big it is in studs and plates. Turn each grid and axis line on or off.
 - **Grid settings.** Line spacing, stud and line colors, and Height Grids Behind Model to keep the height grids behind the parts.
 - **Idle turntable.** The model turns full screen around the X, Y or Z axis when you leave StudWorx idle. Any input ends it. The idle time and the time for one turn are set in Preferences.
-- **Turntable folder.** Set a folder in Preferences and the turntable shows its models instead of the open model: at random, every model once before any repeats, or by name, from the folder alone or its subfolders too, changing to the next model after a set time. It fills the primary screen or every screen, with the same model or a different one on each, at a frame rate of your choice.
-- **Screen saver.** studworx --turntable with a model or a folder, or the turntable folder of the preferences, shows the turntable on its own, without the main window, until any key, click or mouse movement, so a screen saver or idle program can start it. Every turntable setting has its own option, and the preferences fill in the rest.
+- **Turntable directory.** Set a directory in Preferences and the turntable shows its models instead of the open model: at random, every model once before any repeats, or by name, from the directory alone or its subdirectories too, changing to the next model after a set time. It fills the primary screen or every screen, with the same model or a different one on each, at a frame rate of your choice.
+- **Screen saver.** studworx --turntable with a model or a directory, or the turntable directory of the preferences, shows the turntable on its own, without the main window, until any key, click or mouse movement, so a screen saver or idle program can start it. Every turntable setting has its own option, and the preferences fill in the rest.
 
 ## Steps
 
@@ -394,8 +394,8 @@ Panels dock side by side in any area of the main window, with uniform headers, b
 - **Joints.** The joints of the selected submodel and their axis, a tree of every model with joints, and right-click menus to move, rotate or delete them.
 - **Poses.** The poses of the model picked in the Joints panel with Save, Recall, Rename and Delete.
 - **Keyframes.** A full-width chart of the keys of the selected or all objects per step, with buttons to add or remove keys, Add Keys and playback.
-- **Terminal.** An embedded terminal sized to whole rows and columns, with Open Model Folder.
-- **Terminal folders.** Follow Model Folder moves the terminal to the folder of each model you open, and Go to Model Folder moves it there once.
+- **Terminal.** An embedded terminal sized to whole rows and columns, with Open Model Directory.
+- **Terminal directories.** Follow Model Directory moves the terminal to the directory of each model you open, and Go to Model Directory moves it there once.
 
 [//]: # (gallery scroll)
 

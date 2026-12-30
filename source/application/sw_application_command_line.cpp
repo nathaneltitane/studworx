@@ -656,9 +656,9 @@ swCommandLineOptions swApplication::ParseCommandLineOptions()
 			Options.StdOut += tr("  --bricklink-wanted-list <id|url>: BrickLink wanted list the exported parts are added to, by number or by the address of its page.\n");
 			Options.StdOut += tr("  --bricklink-notify: Ask BrickLink to notify new listings of the exported parts.\n");
 			Options.StdOut += tr("  --bricklink-exceptions <file>: Comma or tab separated file of parts and the BrickLink numbers that replace their mapping in BrickLink exports.\n");
-			Options.StdOut += tr("  --export-html [folder]: Create HTML instructions in a folder named after the model inside the folder.\n");
+			Options.StdOut += tr("  --export-html [directory]: Create HTML instructions in a directory named after the model inside the directory.\n");
 			Options.StdOut += tr("  --export-pdf [outfile.pdf]: Print the instruction pages to a PDF file on the page setup paper.\n");
-			Options.StdOut += tr("  --export-pages [folder]: Save each instruction page as a PNG image at the page setup size, named after the model with its page number, beside the model or in the folder.\n");
+			Options.StdOut += tr("  --export-pages [directory]: Save each instruction page as a PNG image at the page setup size, named after the model with its page number, beside the model or in the directory.\n");
 			Options.StdOut += tr("  --export-povray [outfile.pov]: Export the model to POV-Ray format.\n");
 			Options.StdOut += tr("  --render-povray [outfile.png]: Render the model with POV-Ray using the POV-Ray window settings, the picture width and height, and the transparent background.\n");
 			Options.StdOut += tr("\nTurntable:\n");
@@ -725,14 +725,14 @@ swCommandLineOptions swApplication::ParseCommandLineOptions()
 		Options.StdErr += tr("The '%1' option cannot be combined with saving or exporting.\n").arg(QLatin1String(SW_TURNTABLE_OPTION));
 		Options.ParseOK = false;
 	}
-	else if (Options.Turntable.mPath.isEmpty() && swGetProfileString(SW_PROFILE_TURNTABLE_FOLDER).isEmpty())
+	else if (Options.Turntable.mPath.isEmpty() && swGetProfileString(SW_PROFILE_TURNTABLE_DIRECTORY).isEmpty())
 	{
-		Options.StdErr += tr("The '%1' option needs a model or folder, or a turntable folder set in the preferences.\n").arg(QLatin1String(SW_TURNTABLE_OPTION));
+		Options.StdErr += tr("The '%1' option needs a model or directory, or a turntable directory set in the preferences.\n").arg(QLatin1String(SW_TURNTABLE_OPTION));
 		Options.ParseOK = false;
 	}
-	else if (!QFileInfo::exists(Options.Turntable.mPath.isEmpty() ? swGetProfileString(SW_PROFILE_TURNTABLE_FOLDER) : Options.Turntable.mPath))
+	else if (!QFileInfo::exists(Options.Turntable.mPath.isEmpty() ? swGetProfileString(SW_PROFILE_TURNTABLE_DIRECTORY) : Options.Turntable.mPath))
 	{
-		Options.StdErr += tr("The model or folder '%1' given to the '%2' option does not exist.\n").arg(Options.Turntable.mPath, QLatin1String(SW_TURNTABLE_OPTION));
+		Options.StdErr += tr("The model or directory '%1' given to the '%2' option does not exist.\n").arg(Options.Turntable.mPath, QLatin1String(SW_TURNTABLE_OPTION));
 		Options.ParseOK = false;
 	}
 

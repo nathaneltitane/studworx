@@ -34,7 +34,7 @@ void swTextureManager::RetireLibraryTextures(const QString& LibraryDirectory)
 		const int ArchiveType = Texture->mSource.ArchiveType;
 		const bool Archive = ArchiveType == static_cast<int>(swZipFileType::Official) || ArchiveType == static_cast<int>(swZipFileType::Unofficial);
 
-		// folder textures live under the library
+		// directory textures live under the library
 		if (!Archive && (LibraryDirectory.isEmpty() || !Texture->mSource.FilePath.startsWith(DirectoryPrefix)))
 		{
 			++TextureIt;

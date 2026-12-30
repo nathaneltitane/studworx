@@ -1169,7 +1169,7 @@ bool swInstructions::SaveTemplate(const QString& FileName, bool UseCodes) const
 	return File.error() == QFileDevice::NoError;
 }
 
-// use to make a line fit any model, its details as codes and its files from the model folder
+// use to make a line fit any model, its details as codes and its files from the model directory
 QString swInstructions::GetTemplateLine(const QString& CommandLine) const
 {
 	const swModel* Model = GetMainModel();
@@ -1210,14 +1210,14 @@ QString swInstructions::GetTemplateLine(const QString& CommandLine) const
 		return Text;
 	};
 
-	const QString ModelFolder = mProject && !mProject->GetFileName().isEmpty() ? QFileInfo(mProject->GetFileName()).absolutePath() : QString();
+	const QString ModelDirectory = mProject && !mProject->GetFileName().isEmpty() ? QFileInfo(mProject->GetFileName()).absolutePath() : QString();
 
-	auto RelativeFile = [&ModelFolder](const QString& File)
+	auto RelativeFile = [&ModelDirectory](const QString& File)
 	{
-		if (ModelFolder.isEmpty() || !QFileInfo(File).isAbsolute() || !QDir::cleanPath(File).startsWith(ModelFolder + QLatin1Char('/')))
+		if (ModelDirectory.isEmpty() || !QFileInfo(File).isAbsolute() || !QDir::cleanPath(File).startsWith(ModelDirectory + QLatin1Char('/')))
 			return File;
 
-		return QLatin1String("./") + QDir(ModelFolder).relativeFilePath(File);
+		return QLatin1String("./") + QDir(ModelDirectory).relativeFilePath(File);
 	};
 
 	// texts after TEXT, files in quotes after FILE, free text properties

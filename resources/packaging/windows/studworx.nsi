@@ -18,7 +18,7 @@ InstallDir $PROGRAMFILES64\StudWorx
 
 ; Registry key to check for directory (so if you install again, it will 
 ; overwrite the old one automatically)
-InstallDirRegKey HKLM "Software\StudWorx" "InstallFolder"
+InstallDirRegKey HKLM "Software\StudWorx" "InstallDirectory"
   
 ;  Icon "setup.ico"
 
@@ -81,8 +81,8 @@ Section "Application Files" SecStudWorx
     ExecWait '"$INSTDIR\vc_redist.x64.exe"  /quiet /norestart'
   PastVcRedist64Check:
 
-  ;Store installation folder
-  WriteRegStr HKLM "Software\StudWorx" "InstallFolder" $INSTDIR
+  ;Store installation directory
+  WriteRegStr HKLM "Software\StudWorx" "InstallDirectory" $INSTDIR
   
   CreateShortCut "$SMPROGRAMS\StudWorx.lnk" "$INSTDIR\StudWorx.exe"
 
@@ -125,7 +125,7 @@ Section "Uninstall"
 
   Delete "$SMPROGRAMS\StudWorx.lnk"
 
-  ;Every file and folder the installer placed, listed at build time
+  ;Every file and directory the installer placed, listed at build time
   !include "uninstall.nsh"
 
   Delete "$INSTDIR\Uninstall.exe"
