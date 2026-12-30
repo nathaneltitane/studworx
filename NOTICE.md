@@ -4,6 +4,7 @@
   <summary>2026-12-29</summary>
 
   - Wording: every label, menu, dialog, help text, command line option and document says directory instead of folder, Preferences > Views > Turntable shows Turntable Directory and Turntable Directories, the terminal panel menu Follow Model Directory, Go to Model Directory and Open Model Directory, and the settings keep their values under TurntableDirectory and TurntableDirectories
+  - Site: the Views preferences and HTML export images are taken again with the new labels
 
   </details>
 
