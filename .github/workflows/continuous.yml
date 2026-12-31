@@ -144,7 +144,8 @@ jobs:
         path: build/appimage/studworx-*.appimage
 
   build-macos:
-    runs-on: macos-latest
+    # an intel runner, the arm64 runners went unacquired for days (2026-12-31), the universal build makes both architectures on either
+    runs-on: macos-26-intel
     steps:
     - uses: actions/checkout@v7
     - name: Read version
@@ -191,7 +192,7 @@ jobs:
       if: always()
       uses: actions/upload-artifact@v7
       with:
-        name: test-results-macos-${{ steps.version.outputs.text }}-arm64
+        name: test-results-macos-${{ steps.version.outputs.text }}-${{ runner.arch }}
         path: build/testing/test-results.xml
         if-no-files-found: ignore
     - name: Build package
